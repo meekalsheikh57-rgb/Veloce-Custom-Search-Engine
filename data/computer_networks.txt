@@ -1,0 +1,303 @@
+Original study notes: Computer Networks and Internet Protocols
+Topic overview: Encode messages, route packets, handle loss, and measure delivery.
+
+Core idea: packet switching divides information into packets sent through shared links.
+Purpose: packet switching helps teams make communication resilient to changing routes.
+Context: In Computer Networks and Internet Protocols, packet switching is used while teams encode messages, route packets, handle loss, and measure delivery.
+Example context: a web client communicates with a service across changing network paths. This illustrates how packet switching can help teams make communication resilient to changing routes.
+Inputs: Before using packet switching, identify addresses, packets, protocol state, and available link capacity.
+Evaluation: Review packet switching using latency, throughput, packet loss, availability, and recovery time.
+Risk review: A design involving packet switching should be reviewed for this risk: congestion, misconfiguration, or an exposed network boundary.
+Safeguard: For packet switching, teams can segment trust zones, monitor traffic, and test failure recovery.
+Design contract: State the responsibility of packet switching before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for packet switching.
+Correctness check: Compare the output of packet switching with an independent expected result.
+Performance check: Measure packet switching with realistic input sizes and record the environment.
+Capacity check: Estimate how packet switching behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving packet switching.
+Recovery plan: Decide how to restore a safe state after packet switching encounters a failure.
+Integration note: Document how packet switching exchanges information with neighboring components.
+Data quality: Confirm that records used by packet switching are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near packet switching.
+Privacy review: Collect only information needed for the purpose of packet switching.
+Reliability review: Identify dependencies that could interrupt packet switching and prepare alternatives.
+Maintenance note: Keep configuration and ownership for packet switching visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger packet switching failure.
+Documentation note: Record assumptions that affect how packet switching should be interpreted.
+Trade-off: Compare the benefits of packet switching with its operational cost and added complexity.
+Usability check: Explain the result of packet switching in terms that its intended users can understand.
+Monitoring plan: Track latency, throughput, packet loss, availability, and recovery time so changes in packet switching are noticed before they become incidents.
+Review question: Ask whether packet switching remains appropriate in this scenario: a web client communicates with a service across changing network paths.
+Improvement idea: Use measured evidence to refine packet switching, rather than relying on guesswork.
+Team discussion: Explain how packet switching supports the wider goal of Computer Networks and Internet Protocols.
+Study takeaway: packet switching works best when its purpose, limits, and evidence are understood.
+Core idea: IP addressing identifies network interfaces and supports packet forwarding.
+Purpose: IP addressing helps teams deliver traffic to the correct destination.
+Context: In Computer Networks and Internet Protocols, IP addressing is used while teams encode messages, route packets, handle loss, and measure delivery.
+Example context: a web client communicates with a service across changing network paths. This illustrates how IP addressing can help teams deliver traffic to the correct destination.
+Inputs: Before using IP addressing, identify addresses, packets, protocol state, and available link capacity.
+Evaluation: Review IP addressing using latency, throughput, packet loss, availability, and recovery time.
+Risk review: A design involving IP addressing should be reviewed for this risk: congestion, misconfiguration, or an exposed network boundary.
+Safeguard: For IP addressing, teams can segment trust zones, monitor traffic, and test failure recovery.
+Design contract: State the responsibility of IP addressing before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for IP addressing.
+Correctness check: Compare the output of IP addressing with an independent expected result.
+Performance check: Measure IP addressing with realistic input sizes and record the environment.
+Capacity check: Estimate how IP addressing behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving IP addressing.
+Recovery plan: Decide how to restore a safe state after IP addressing encounters a failure.
+Integration note: Document how IP addressing exchanges information with neighboring components.
+Data quality: Confirm that records used by IP addressing are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near IP addressing.
+Privacy review: Collect only information needed for the purpose of IP addressing.
+Reliability review: Identify dependencies that could interrupt IP addressing and prepare alternatives.
+Maintenance note: Keep configuration and ownership for IP addressing visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger IP addressing failure.
+Documentation note: Record assumptions that affect how IP addressing should be interpreted.
+Trade-off: Compare the benefits of IP addressing with its operational cost and added complexity.
+Usability check: Explain the result of IP addressing in terms that its intended users can understand.
+Monitoring plan: Track latency, throughput, packet loss, availability, and recovery time so changes in IP addressing are noticed before they become incidents.
+Review question: Ask whether IP addressing remains appropriate in this scenario: a web client communicates with a service across changing network paths.
+Improvement idea: Use measured evidence to refine IP addressing, rather than relying on guesswork.
+Team discussion: Explain how IP addressing supports the wider goal of Computer Networks and Internet Protocols.
+Study takeaway: IP addressing works best when its purpose, limits, and evidence are understood.
+Core idea: routing selects a next hop for traffic moving between networks.
+Purpose: routing helps teams adapt paths when links or policies change.
+Context: In Computer Networks and Internet Protocols, routing is used while teams encode messages, route packets, handle loss, and measure delivery.
+Example context: a web client communicates with a service across changing network paths. This illustrates how routing can help teams adapt paths when links or policies change.
+Inputs: Before using routing, identify addresses, packets, protocol state, and available link capacity.
+Evaluation: Review routing using latency, throughput, packet loss, availability, and recovery time.
+Risk review: A design involving routing should be reviewed for this risk: congestion, misconfiguration, or an exposed network boundary.
+Safeguard: For routing, teams can segment trust zones, monitor traffic, and test failure recovery.
+Design contract: State the responsibility of routing before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for routing.
+Correctness check: Compare the output of routing with an independent expected result.
+Performance check: Measure routing with realistic input sizes and record the environment.
+Capacity check: Estimate how routing behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving routing.
+Recovery plan: Decide how to restore a safe state after routing encounters a failure.
+Integration note: Document how routing exchanges information with neighboring components.
+Data quality: Confirm that records used by routing are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near routing.
+Privacy review: Collect only information needed for the purpose of routing.
+Reliability review: Identify dependencies that could interrupt routing and prepare alternatives.
+Maintenance note: Keep configuration and ownership for routing visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger routing failure.
+Documentation note: Record assumptions that affect how routing should be interpreted.
+Trade-off: Compare the benefits of routing with its operational cost and added complexity.
+Usability check: Explain the result of routing in terms that its intended users can understand.
+Monitoring plan: Track latency, throughput, packet loss, availability, and recovery time so changes in routing are noticed before they become incidents.
+Review question: Ask whether routing remains appropriate in this scenario: a web client communicates with a service across changing network paths.
+Improvement idea: Use measured evidence to refine routing, rather than relying on guesswork.
+Team discussion: Explain how routing supports the wider goal of Computer Networks and Internet Protocols.
+Study takeaway: routing works best when its purpose, limits, and evidence are understood.
+Core idea: TCP provides ordered reliable delivery using acknowledgments and retransmission.
+Purpose: TCP helps teams detect missing data and control transmission.
+Context: In Computer Networks and Internet Protocols, TCP is used while teams encode messages, route packets, handle loss, and measure delivery.
+Example context: a web client communicates with a service across changing network paths. This illustrates how TCP can help teams detect missing data and control transmission.
+Inputs: Before using TCP, identify addresses, packets, protocol state, and available link capacity.
+Evaluation: Review TCP using latency, throughput, packet loss, availability, and recovery time.
+Risk review: A design involving TCP should be reviewed for this risk: congestion, misconfiguration, or an exposed network boundary.
+Safeguard: For TCP, teams can segment trust zones, monitor traffic, and test failure recovery.
+Design contract: State the responsibility of TCP before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for TCP.
+Correctness check: Compare the output of TCP with an independent expected result.
+Performance check: Measure TCP with realistic input sizes and record the environment.
+Capacity check: Estimate how TCP behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving TCP.
+Recovery plan: Decide how to restore a safe state after TCP encounters a failure.
+Integration note: Document how TCP exchanges information with neighboring components.
+Data quality: Confirm that records used by TCP are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near TCP.
+Privacy review: Collect only information needed for the purpose of TCP.
+Reliability review: Identify dependencies that could interrupt TCP and prepare alternatives.
+Maintenance note: Keep configuration and ownership for TCP visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger TCP failure.
+Documentation note: Record assumptions that affect how TCP should be interpreted.
+Trade-off: Compare the benefits of TCP with its operational cost and added complexity.
+Usability check: Explain the result of TCP in terms that its intended users can understand.
+Monitoring plan: Track latency, throughput, packet loss, availability, and recovery time so changes in TCP are noticed before they become incidents.
+Review question: Ask whether TCP remains appropriate in this scenario: a web client communicates with a service across changing network paths.
+Improvement idea: Use measured evidence to refine TCP, rather than relying on guesswork.
+Team discussion: Explain how TCP supports the wider goal of Computer Networks and Internet Protocols.
+Study takeaway: TCP works best when its purpose, limits, and evidence are understood.
+Core idea: DNS maps human-readable names to network records.
+Purpose: DNS helps teams locate services without memorizing numeric addresses.
+Context: In Computer Networks and Internet Protocols, DNS is used while teams encode messages, route packets, handle loss, and measure delivery.
+Example context: a web client communicates with a service across changing network paths. This illustrates how DNS can help teams locate services without memorizing numeric addresses.
+Inputs: Before using DNS, identify addresses, packets, protocol state, and available link capacity.
+Evaluation: Review DNS using latency, throughput, packet loss, availability, and recovery time.
+Risk review: A design involving DNS should be reviewed for this risk: congestion, misconfiguration, or an exposed network boundary.
+Safeguard: For DNS, teams can segment trust zones, monitor traffic, and test failure recovery.
+Design contract: State the responsibility of DNS before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for DNS.
+Correctness check: Compare the output of DNS with an independent expected result.
+Performance check: Measure DNS with realistic input sizes and record the environment.
+Capacity check: Estimate how DNS behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving DNS.
+Recovery plan: Decide how to restore a safe state after DNS encounters a failure.
+Integration note: Document how DNS exchanges information with neighboring components.
+Data quality: Confirm that records used by DNS are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near DNS.
+Privacy review: Collect only information needed for the purpose of DNS.
+Reliability review: Identify dependencies that could interrupt DNS and prepare alternatives.
+Maintenance note: Keep configuration and ownership for DNS visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger DNS failure.
+Documentation note: Record assumptions that affect how DNS should be interpreted.
+Trade-off: Compare the benefits of DNS with its operational cost and added complexity.
+Usability check: Explain the result of DNS in terms that its intended users can understand.
+Monitoring plan: Track latency, throughput, packet loss, availability, and recovery time so changes in DNS are noticed before they become incidents.
+Review question: Ask whether DNS remains appropriate in this scenario: a web client communicates with a service across changing network paths.
+Improvement idea: Use measured evidence to refine DNS, rather than relying on guesswork.
+Team discussion: Explain how DNS supports the wider goal of Computer Networks and Internet Protocols.
+Study takeaway: DNS works best when its purpose, limits, and evidence are understood.
+Core idea: HTTP defines request and response conventions for web communication.
+Purpose: HTTP helps teams make client and server responsibilities interoperable.
+Context: In Computer Networks and Internet Protocols, HTTP is used while teams encode messages, route packets, handle loss, and measure delivery.
+Example context: a web client communicates with a service across changing network paths. This illustrates how HTTP can help teams make client and server responsibilities interoperable.
+Inputs: Before using HTTP, identify addresses, packets, protocol state, and available link capacity.
+Evaluation: Review HTTP using latency, throughput, packet loss, availability, and recovery time.
+Risk review: A design involving HTTP should be reviewed for this risk: congestion, misconfiguration, or an exposed network boundary.
+Safeguard: For HTTP, teams can segment trust zones, monitor traffic, and test failure recovery.
+Design contract: State the responsibility of HTTP before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for HTTP.
+Correctness check: Compare the output of HTTP with an independent expected result.
+Performance check: Measure HTTP with realistic input sizes and record the environment.
+Capacity check: Estimate how HTTP behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving HTTP.
+Recovery plan: Decide how to restore a safe state after HTTP encounters a failure.
+Integration note: Document how HTTP exchanges information with neighboring components.
+Data quality: Confirm that records used by HTTP are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near HTTP.
+Privacy review: Collect only information needed for the purpose of HTTP.
+Reliability review: Identify dependencies that could interrupt HTTP and prepare alternatives.
+Maintenance note: Keep configuration and ownership for HTTP visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger HTTP failure.
+Documentation note: Record assumptions that affect how HTTP should be interpreted.
+Trade-off: Compare the benefits of HTTP with its operational cost and added complexity.
+Usability check: Explain the result of HTTP in terms that its intended users can understand.
+Monitoring plan: Track latency, throughput, packet loss, availability, and recovery time so changes in HTTP are noticed before they become incidents.
+Review question: Ask whether HTTP remains appropriate in this scenario: a web client communicates with a service across changing network paths.
+Improvement idea: Use measured evidence to refine HTTP, rather than relying on guesswork.
+Team discussion: Explain how HTTP supports the wider goal of Computer Networks and Internet Protocols.
+Study takeaway: HTTP works best when its purpose, limits, and evidence are understood.
+Core idea: congestion control adjusts sending behavior when network capacity is constrained.
+Purpose: congestion control helps teams limit overload and reduce avoidable packet loss.
+Context: In Computer Networks and Internet Protocols, congestion control is used while teams encode messages, route packets, handle loss, and measure delivery.
+Example context: a web client communicates with a service across changing network paths. This illustrates how congestion control can help teams limit overload and reduce avoidable packet loss.
+Inputs: Before using congestion control, identify addresses, packets, protocol state, and available link capacity.
+Evaluation: Review congestion control using latency, throughput, packet loss, availability, and recovery time.
+Risk review: A design involving congestion control should be reviewed for this risk: congestion, misconfiguration, or an exposed network boundary.
+Safeguard: For congestion control, teams can segment trust zones, monitor traffic, and test failure recovery.
+Design contract: State the responsibility of congestion control before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for congestion control.
+Correctness check: Compare the output of congestion control with an independent expected result.
+Performance check: Measure congestion control with realistic input sizes and record the environment.
+Capacity check: Estimate how congestion control behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving congestion control.
+Recovery plan: Decide how to restore a safe state after congestion control encounters a failure.
+Integration note: Document how congestion control exchanges information with neighboring components.
+Data quality: Confirm that records used by congestion control are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near congestion control.
+Privacy review: Collect only information needed for the purpose of congestion control.
+Reliability review: Identify dependencies that could interrupt congestion control and prepare alternatives.
+Maintenance note: Keep configuration and ownership for congestion control visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger congestion control failure.
+Documentation note: Record assumptions that affect how congestion control should be interpreted.
+Trade-off: Compare the benefits of congestion control with its operational cost and added complexity.
+Usability check: Explain the result of congestion control in terms that its intended users can understand.
+Monitoring plan: Track latency, throughput, packet loss, availability, and recovery time so changes in congestion control are noticed before they become incidents.
+Review question: Ask whether congestion control remains appropriate in this scenario: a web client communicates with a service across changing network paths.
+Improvement idea: Use measured evidence to refine congestion control, rather than relying on guesswork.
+Team discussion: Explain how congestion control supports the wider goal of Computer Networks and Internet Protocols.
+Study takeaway: congestion control works best when its purpose, limits, and evidence are understood.
+Core idea: wireless networking shares radio channels among mobile devices and access points.
+Purpose: wireless networking helps teams balance coverage, interference, and capacity.
+Context: In Computer Networks and Internet Protocols, wireless networking is used while teams encode messages, route packets, handle loss, and measure delivery.
+Example context: a web client communicates with a service across changing network paths. This illustrates how wireless networking can help teams balance coverage, interference, and capacity.
+Inputs: Before using wireless networking, identify addresses, packets, protocol state, and available link capacity.
+Evaluation: Review wireless networking using latency, throughput, packet loss, availability, and recovery time.
+Risk review: A design involving wireless networking should be reviewed for this risk: congestion, misconfiguration, or an exposed network boundary.
+Safeguard: For wireless networking, teams can segment trust zones, monitor traffic, and test failure recovery.
+Design contract: State the responsibility of wireless networking before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for wireless networking.
+Correctness check: Compare the output of wireless networking with an independent expected result.
+Performance check: Measure wireless networking with realistic input sizes and record the environment.
+Capacity check: Estimate how wireless networking behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving wireless networking.
+Recovery plan: Decide how to restore a safe state after wireless networking encounters a failure.
+Integration note: Document how wireless networking exchanges information with neighboring components.
+Data quality: Confirm that records used by wireless networking are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near wireless networking.
+Privacy review: Collect only information needed for the purpose of wireless networking.
+Reliability review: Identify dependencies that could interrupt wireless networking and prepare alternatives.
+Maintenance note: Keep configuration and ownership for wireless networking visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger wireless networking failure.
+Documentation note: Record assumptions that affect how wireless networking should be interpreted.
+Trade-off: Compare the benefits of wireless networking with its operational cost and added complexity.
+Usability check: Explain the result of wireless networking in terms that its intended users can understand.
+Monitoring plan: Track latency, throughput, packet loss, availability, and recovery time so changes in wireless networking are noticed before they become incidents.
+Review question: Ask whether wireless networking remains appropriate in this scenario: a web client communicates with a service across changing network paths.
+Improvement idea: Use measured evidence to refine wireless networking, rather than relying on guesswork.
+Team discussion: Explain how wireless networking supports the wider goal of Computer Networks and Internet Protocols.
+Study takeaway: wireless networking works best when its purpose, limits, and evidence are understood.
+Core idea: network security protects communication paths, identities, and service boundaries.
+Purpose: network security helps teams reduce unauthorized access and data exposure.
+Context: In Computer Networks and Internet Protocols, network security is used while teams encode messages, route packets, handle loss, and measure delivery.
+Example context: a web client communicates with a service across changing network paths. This illustrates how network security can help teams reduce unauthorized access and data exposure.
+Inputs: Before using network security, identify addresses, packets, protocol state, and available link capacity.
+Evaluation: Review network security using latency, throughput, packet loss, availability, and recovery time.
+Risk review: A design involving network security should be reviewed for this risk: congestion, misconfiguration, or an exposed network boundary.
+Safeguard: For network security, teams can segment trust zones, monitor traffic, and test failure recovery.
+Design contract: State the responsibility of network security before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for network security.
+Correctness check: Compare the output of network security with an independent expected result.
+Performance check: Measure network security with realistic input sizes and record the environment.
+Capacity check: Estimate how network security behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving network security.
+Recovery plan: Decide how to restore a safe state after network security encounters a failure.
+Integration note: Document how network security exchanges information with neighboring components.
+Data quality: Confirm that records used by network security are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near network security.
+Privacy review: Collect only information needed for the purpose of network security.
+Reliability review: Identify dependencies that could interrupt network security and prepare alternatives.
+Maintenance note: Keep configuration and ownership for network security visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger network security failure.
+Documentation note: Record assumptions that affect how network security should be interpreted.
+Trade-off: Compare the benefits of network security with its operational cost and added complexity.
+Usability check: Explain the result of network security in terms that its intended users can understand.
+Monitoring plan: Track latency, throughput, packet loss, availability, and recovery time so changes in network security are noticed before they become incidents.
+Review question: Ask whether network security remains appropriate in this scenario: a web client communicates with a service across changing network paths.
+Improvement idea: Use measured evidence to refine network security, rather than relying on guesswork.
+Team discussion: Explain how network security supports the wider goal of Computer Networks and Internet Protocols.
+Study takeaway: network security works best when its purpose, limits, and evidence are understood.
+Core idea: observability uses logs, metrics, and traces to explain network behavior.
+Purpose: observability helps teams separate client, server, and path-related failures.
+Context: In Computer Networks and Internet Protocols, observability is used while teams encode messages, route packets, handle loss, and measure delivery.
+Example context: a web client communicates with a service across changing network paths. This illustrates how observability can help teams separate client, server, and path-related failures.
+Inputs: Before using observability, identify addresses, packets, protocol state, and available link capacity.
+Evaluation: Review observability using latency, throughput, packet loss, availability, and recovery time.
+Risk review: A design involving observability should be reviewed for this risk: congestion, misconfiguration, or an exposed network boundary.
+Safeguard: For observability, teams can segment trust zones, monitor traffic, and test failure recovery.
+Design contract: State the responsibility of observability before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for observability.
+Correctness check: Compare the output of observability with an independent expected result.
+Performance check: Measure observability with realistic input sizes and record the environment.
+Capacity check: Estimate how observability behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving observability.
+Recovery plan: Decide how to restore a safe state after observability encounters a failure.
+Integration note: Document how observability exchanges information with neighboring components.
+Data quality: Confirm that records used by observability are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near observability.
+Privacy review: Collect only information needed for the purpose of observability.
+Reliability review: Identify dependencies that could interrupt observability and prepare alternatives.
+Maintenance note: Keep configuration and ownership for observability visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger observability failure.
+Documentation note: Record assumptions that affect how observability should be interpreted.
+Trade-off: Compare the benefits of observability with its operational cost and added complexity.
+Usability check: Explain the result of observability in terms that its intended users can understand.
+Monitoring plan: Track latency, throughput, packet loss, availability, and recovery time so changes in observability are noticed before they become incidents.
+Review question: Ask whether observability remains appropriate in this scenario: a web client communicates with a service across changing network paths.
+Improvement idea: Use measured evidence to refine observability, rather than relying on guesswork.
+Team discussion: Explain how observability supports the wider goal of Computer Networks and Internet Protocols.
+Study takeaway: observability works best when its purpose, limits, and evidence are understood.

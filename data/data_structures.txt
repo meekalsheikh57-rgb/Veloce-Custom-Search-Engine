@@ -1,0 +1,303 @@
+Original study notes: Data Structures for Search Applications
+Topic overview: Choose a representation, define operations, maintain invariants, and measure costs.
+
+Core idea: arrays store indexed values in contiguous positions.
+Purpose: arrays helps teams provide direct access when position is known.
+Context: In Data Structures for Search Applications, arrays is used while teams choose a representation, define operations, maintain invariants, and measure costs.
+Example context: a local search engine maps terms to documents and suggests word prefixes. This illustrates how arrays can help teams provide direct access when position is known.
+Inputs: Before using arrays, identify records, keys, ordering rules, and the operations a program must support.
+Evaluation: Review arrays using lookup cost, update cost, memory use, and behavior under collisions.
+Risk review: A design involving arrays should be reviewed for this risk: a convenient representation may become slow as the collection grows.
+Safeguard: For arrays, teams can analyze operations and test structure invariants after updates.
+Design contract: State the responsibility of arrays before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for arrays.
+Correctness check: Compare the output of arrays with an independent expected result.
+Performance check: Measure arrays with realistic input sizes and record the environment.
+Capacity check: Estimate how arrays behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving arrays.
+Recovery plan: Decide how to restore a safe state after arrays encounters a failure.
+Integration note: Document how arrays exchanges information with neighboring components.
+Data quality: Confirm that records used by arrays are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near arrays.
+Privacy review: Collect only information needed for the purpose of arrays.
+Reliability review: Identify dependencies that could interrupt arrays and prepare alternatives.
+Maintenance note: Keep configuration and ownership for arrays visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger arrays failure.
+Documentation note: Record assumptions that affect how arrays should be interpreted.
+Trade-off: Compare the benefits of arrays with its operational cost and added complexity.
+Usability check: Explain the result of arrays in terms that its intended users can understand.
+Monitoring plan: Track lookup cost, update cost, memory use, and behavior under collisions so changes in arrays are noticed before they become incidents.
+Review question: Ask whether arrays remains appropriate in this scenario: a local search engine maps terms to documents and suggests word prefixes.
+Improvement idea: Use measured evidence to refine arrays, rather than relying on guesswork.
+Team discussion: Explain how arrays supports the wider goal of Data Structures for Search Applications.
+Study takeaway: arrays works best when its purpose, limits, and evidence are understood.
+Core idea: linked lists connect nodes through references instead of neighboring positions.
+Purpose: linked lists helps teams support simple growth and sequential traversal.
+Context: In Data Structures for Search Applications, linked lists is used while teams choose a representation, define operations, maintain invariants, and measure costs.
+Example context: a local search engine maps terms to documents and suggests word prefixes. This illustrates how linked lists can help teams support simple growth and sequential traversal.
+Inputs: Before using linked lists, identify records, keys, ordering rules, and the operations a program must support.
+Evaluation: Review linked lists using lookup cost, update cost, memory use, and behavior under collisions.
+Risk review: A design involving linked lists should be reviewed for this risk: a convenient representation may become slow as the collection grows.
+Safeguard: For linked lists, teams can analyze operations and test structure invariants after updates.
+Design contract: State the responsibility of linked lists before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for linked lists.
+Correctness check: Compare the output of linked lists with an independent expected result.
+Performance check: Measure linked lists with realistic input sizes and record the environment.
+Capacity check: Estimate how linked lists behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving linked lists.
+Recovery plan: Decide how to restore a safe state after linked lists encounters a failure.
+Integration note: Document how linked lists exchanges information with neighboring components.
+Data quality: Confirm that records used by linked lists are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near linked lists.
+Privacy review: Collect only information needed for the purpose of linked lists.
+Reliability review: Identify dependencies that could interrupt linked lists and prepare alternatives.
+Maintenance note: Keep configuration and ownership for linked lists visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger linked lists failure.
+Documentation note: Record assumptions that affect how linked lists should be interpreted.
+Trade-off: Compare the benefits of linked lists with its operational cost and added complexity.
+Usability check: Explain the result of linked lists in terms that its intended users can understand.
+Monitoring plan: Track lookup cost, update cost, memory use, and behavior under collisions so changes in linked lists are noticed before they become incidents.
+Review question: Ask whether linked lists remains appropriate in this scenario: a local search engine maps terms to documents and suggests word prefixes.
+Improvement idea: Use measured evidence to refine linked lists, rather than relying on guesswork.
+Team discussion: Explain how linked lists supports the wider goal of Data Structures for Search Applications.
+Study takeaway: linked lists works best when its purpose, limits, and evidence are understood.
+Core idea: hash tables use a hash function and buckets to locate keyed values.
+Purpose: hash tables helps teams provide fast average lookup while handling collisions.
+Context: In Data Structures for Search Applications, hash tables is used while teams choose a representation, define operations, maintain invariants, and measure costs.
+Example context: a local search engine maps terms to documents and suggests word prefixes. This illustrates how hash tables can help teams provide fast average lookup while handling collisions.
+Inputs: Before using hash tables, identify records, keys, ordering rules, and the operations a program must support.
+Evaluation: Review hash tables using lookup cost, update cost, memory use, and behavior under collisions.
+Risk review: A design involving hash tables should be reviewed for this risk: a convenient representation may become slow as the collection grows.
+Safeguard: For hash tables, teams can analyze operations and test structure invariants after updates.
+Design contract: State the responsibility of hash tables before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for hash tables.
+Correctness check: Compare the output of hash tables with an independent expected result.
+Performance check: Measure hash tables with realistic input sizes and record the environment.
+Capacity check: Estimate how hash tables behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving hash tables.
+Recovery plan: Decide how to restore a safe state after hash tables encounters a failure.
+Integration note: Document how hash tables exchanges information with neighboring components.
+Data quality: Confirm that records used by hash tables are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near hash tables.
+Privacy review: Collect only information needed for the purpose of hash tables.
+Reliability review: Identify dependencies that could interrupt hash tables and prepare alternatives.
+Maintenance note: Keep configuration and ownership for hash tables visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger hash tables failure.
+Documentation note: Record assumptions that affect how hash tables should be interpreted.
+Trade-off: Compare the benefits of hash tables with its operational cost and added complexity.
+Usability check: Explain the result of hash tables in terms that its intended users can understand.
+Monitoring plan: Track lookup cost, update cost, memory use, and behavior under collisions so changes in hash tables are noticed before they become incidents.
+Review question: Ask whether hash tables remains appropriate in this scenario: a local search engine maps terms to documents and suggests word prefixes.
+Improvement idea: Use measured evidence to refine hash tables, rather than relying on guesswork.
+Team discussion: Explain how hash tables supports the wider goal of Data Structures for Search Applications.
+Study takeaway: hash tables works best when its purpose, limits, and evidence are understood.
+Core idea: tries share character prefixes along paths from a root.
+Purpose: tries helps teams answer prefix queries without scanning every term.
+Context: In Data Structures for Search Applications, tries is used while teams choose a representation, define operations, maintain invariants, and measure costs.
+Example context: a local search engine maps terms to documents and suggests word prefixes. This illustrates how tries can help teams answer prefix queries without scanning every term.
+Inputs: Before using tries, identify records, keys, ordering rules, and the operations a program must support.
+Evaluation: Review tries using lookup cost, update cost, memory use, and behavior under collisions.
+Risk review: A design involving tries should be reviewed for this risk: a convenient representation may become slow as the collection grows.
+Safeguard: For tries, teams can analyze operations and test structure invariants after updates.
+Design contract: State the responsibility of tries before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for tries.
+Correctness check: Compare the output of tries with an independent expected result.
+Performance check: Measure tries with realistic input sizes and record the environment.
+Capacity check: Estimate how tries behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving tries.
+Recovery plan: Decide how to restore a safe state after tries encounters a failure.
+Integration note: Document how tries exchanges information with neighboring components.
+Data quality: Confirm that records used by tries are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near tries.
+Privacy review: Collect only information needed for the purpose of tries.
+Reliability review: Identify dependencies that could interrupt tries and prepare alternatives.
+Maintenance note: Keep configuration and ownership for tries visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger tries failure.
+Documentation note: Record assumptions that affect how tries should be interpreted.
+Trade-off: Compare the benefits of tries with its operational cost and added complexity.
+Usability check: Explain the result of tries in terms that its intended users can understand.
+Monitoring plan: Track lookup cost, update cost, memory use, and behavior under collisions so changes in tries are noticed before they become incidents.
+Review question: Ask whether tries remains appropriate in this scenario: a local search engine maps terms to documents and suggests word prefixes.
+Improvement idea: Use measured evidence to refine tries, rather than relying on guesswork.
+Team discussion: Explain how tries supports the wider goal of Data Structures for Search Applications.
+Study takeaway: tries works best when its purpose, limits, and evidence are understood.
+Core idea: binary heaps maintain a partial order in an array-backed tree.
+Purpose: binary heaps helps teams retrieve a highest-priority item efficiently.
+Context: In Data Structures for Search Applications, binary heaps is used while teams choose a representation, define operations, maintain invariants, and measure costs.
+Example context: a local search engine maps terms to documents and suggests word prefixes. This illustrates how binary heaps can help teams retrieve a highest-priority item efficiently.
+Inputs: Before using binary heaps, identify records, keys, ordering rules, and the operations a program must support.
+Evaluation: Review binary heaps using lookup cost, update cost, memory use, and behavior under collisions.
+Risk review: A design involving binary heaps should be reviewed for this risk: a convenient representation may become slow as the collection grows.
+Safeguard: For binary heaps, teams can analyze operations and test structure invariants after updates.
+Design contract: State the responsibility of binary heaps before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for binary heaps.
+Correctness check: Compare the output of binary heaps with an independent expected result.
+Performance check: Measure binary heaps with realistic input sizes and record the environment.
+Capacity check: Estimate how binary heaps behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving binary heaps.
+Recovery plan: Decide how to restore a safe state after binary heaps encounters a failure.
+Integration note: Document how binary heaps exchanges information with neighboring components.
+Data quality: Confirm that records used by binary heaps are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near binary heaps.
+Privacy review: Collect only information needed for the purpose of binary heaps.
+Reliability review: Identify dependencies that could interrupt binary heaps and prepare alternatives.
+Maintenance note: Keep configuration and ownership for binary heaps visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger binary heaps failure.
+Documentation note: Record assumptions that affect how binary heaps should be interpreted.
+Trade-off: Compare the benefits of binary heaps with its operational cost and added complexity.
+Usability check: Explain the result of binary heaps in terms that its intended users can understand.
+Monitoring plan: Track lookup cost, update cost, memory use, and behavior under collisions so changes in binary heaps are noticed before they become incidents.
+Review question: Ask whether binary heaps remains appropriate in this scenario: a local search engine maps terms to documents and suggests word prefixes.
+Improvement idea: Use measured evidence to refine binary heaps, rather than relying on guesswork.
+Team discussion: Explain how binary heaps supports the wider goal of Data Structures for Search Applications.
+Study takeaway: binary heaps works best when its purpose, limits, and evidence are understood.
+Core idea: graphs model entities and their relationships as vertices and edges.
+Purpose: graphs helps teams represent routes, dependencies, and networks.
+Context: In Data Structures for Search Applications, graphs is used while teams choose a representation, define operations, maintain invariants, and measure costs.
+Example context: a local search engine maps terms to documents and suggests word prefixes. This illustrates how graphs can help teams represent routes, dependencies, and networks.
+Inputs: Before using graphs, identify records, keys, ordering rules, and the operations a program must support.
+Evaluation: Review graphs using lookup cost, update cost, memory use, and behavior under collisions.
+Risk review: A design involving graphs should be reviewed for this risk: a convenient representation may become slow as the collection grows.
+Safeguard: For graphs, teams can analyze operations and test structure invariants after updates.
+Design contract: State the responsibility of graphs before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for graphs.
+Correctness check: Compare the output of graphs with an independent expected result.
+Performance check: Measure graphs with realistic input sizes and record the environment.
+Capacity check: Estimate how graphs behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving graphs.
+Recovery plan: Decide how to restore a safe state after graphs encounters a failure.
+Integration note: Document how graphs exchanges information with neighboring components.
+Data quality: Confirm that records used by graphs are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near graphs.
+Privacy review: Collect only information needed for the purpose of graphs.
+Reliability review: Identify dependencies that could interrupt graphs and prepare alternatives.
+Maintenance note: Keep configuration and ownership for graphs visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger graphs failure.
+Documentation note: Record assumptions that affect how graphs should be interpreted.
+Trade-off: Compare the benefits of graphs with its operational cost and added complexity.
+Usability check: Explain the result of graphs in terms that its intended users can understand.
+Monitoring plan: Track lookup cost, update cost, memory use, and behavior under collisions so changes in graphs are noticed before they become incidents.
+Review question: Ask whether graphs remains appropriate in this scenario: a local search engine maps terms to documents and suggests word prefixes.
+Improvement idea: Use measured evidence to refine graphs, rather than relying on guesswork.
+Team discussion: Explain how graphs supports the wider goal of Data Structures for Search Applications.
+Study takeaway: graphs works best when its purpose, limits, and evidence are understood.
+Core idea: stacks follow last-in-first-out access.
+Purpose: stacks helps teams manage nested work such as parsing and undo operations.
+Context: In Data Structures for Search Applications, stacks is used while teams choose a representation, define operations, maintain invariants, and measure costs.
+Example context: a local search engine maps terms to documents and suggests word prefixes. This illustrates how stacks can help teams manage nested work such as parsing and undo operations.
+Inputs: Before using stacks, identify records, keys, ordering rules, and the operations a program must support.
+Evaluation: Review stacks using lookup cost, update cost, memory use, and behavior under collisions.
+Risk review: A design involving stacks should be reviewed for this risk: a convenient representation may become slow as the collection grows.
+Safeguard: For stacks, teams can analyze operations and test structure invariants after updates.
+Design contract: State the responsibility of stacks before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for stacks.
+Correctness check: Compare the output of stacks with an independent expected result.
+Performance check: Measure stacks with realistic input sizes and record the environment.
+Capacity check: Estimate how stacks behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving stacks.
+Recovery plan: Decide how to restore a safe state after stacks encounters a failure.
+Integration note: Document how stacks exchanges information with neighboring components.
+Data quality: Confirm that records used by stacks are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near stacks.
+Privacy review: Collect only information needed for the purpose of stacks.
+Reliability review: Identify dependencies that could interrupt stacks and prepare alternatives.
+Maintenance note: Keep configuration and ownership for stacks visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger stacks failure.
+Documentation note: Record assumptions that affect how stacks should be interpreted.
+Trade-off: Compare the benefits of stacks with its operational cost and added complexity.
+Usability check: Explain the result of stacks in terms that its intended users can understand.
+Monitoring plan: Track lookup cost, update cost, memory use, and behavior under collisions so changes in stacks are noticed before they become incidents.
+Review question: Ask whether stacks remains appropriate in this scenario: a local search engine maps terms to documents and suggests word prefixes.
+Improvement idea: Use measured evidence to refine stacks, rather than relying on guesswork.
+Team discussion: Explain how stacks supports the wider goal of Data Structures for Search Applications.
+Study takeaway: stacks works best when its purpose, limits, and evidence are understood.
+Core idea: queues follow first-in-first-out access.
+Purpose: queues helps teams schedule requests fairly and process work in arrival order.
+Context: In Data Structures for Search Applications, queues is used while teams choose a representation, define operations, maintain invariants, and measure costs.
+Example context: a local search engine maps terms to documents and suggests word prefixes. This illustrates how queues can help teams schedule requests fairly and process work in arrival order.
+Inputs: Before using queues, identify records, keys, ordering rules, and the operations a program must support.
+Evaluation: Review queues using lookup cost, update cost, memory use, and behavior under collisions.
+Risk review: A design involving queues should be reviewed for this risk: a convenient representation may become slow as the collection grows.
+Safeguard: For queues, teams can analyze operations and test structure invariants after updates.
+Design contract: State the responsibility of queues before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for queues.
+Correctness check: Compare the output of queues with an independent expected result.
+Performance check: Measure queues with realistic input sizes and record the environment.
+Capacity check: Estimate how queues behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving queues.
+Recovery plan: Decide how to restore a safe state after queues encounters a failure.
+Integration note: Document how queues exchanges information with neighboring components.
+Data quality: Confirm that records used by queues are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near queues.
+Privacy review: Collect only information needed for the purpose of queues.
+Reliability review: Identify dependencies that could interrupt queues and prepare alternatives.
+Maintenance note: Keep configuration and ownership for queues visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger queues failure.
+Documentation note: Record assumptions that affect how queues should be interpreted.
+Trade-off: Compare the benefits of queues with its operational cost and added complexity.
+Usability check: Explain the result of queues in terms that its intended users can understand.
+Monitoring plan: Track lookup cost, update cost, memory use, and behavior under collisions so changes in queues are noticed before they become incidents.
+Review question: Ask whether queues remains appropriate in this scenario: a local search engine maps terms to documents and suggests word prefixes.
+Improvement idea: Use measured evidence to refine queues, rather than relying on guesswork.
+Team discussion: Explain how queues supports the wider goal of Data Structures for Search Applications.
+Study takeaway: queues works best when its purpose, limits, and evidence are understood.
+Core idea: trees organize values in parent-child relationships.
+Purpose: trees helps teams support hierarchical data and structured search.
+Context: In Data Structures for Search Applications, trees is used while teams choose a representation, define operations, maintain invariants, and measure costs.
+Example context: a local search engine maps terms to documents and suggests word prefixes. This illustrates how trees can help teams support hierarchical data and structured search.
+Inputs: Before using trees, identify records, keys, ordering rules, and the operations a program must support.
+Evaluation: Review trees using lookup cost, update cost, memory use, and behavior under collisions.
+Risk review: A design involving trees should be reviewed for this risk: a convenient representation may become slow as the collection grows.
+Safeguard: For trees, teams can analyze operations and test structure invariants after updates.
+Design contract: State the responsibility of trees before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for trees.
+Correctness check: Compare the output of trees with an independent expected result.
+Performance check: Measure trees with realistic input sizes and record the environment.
+Capacity check: Estimate how trees behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving trees.
+Recovery plan: Decide how to restore a safe state after trees encounters a failure.
+Integration note: Document how trees exchanges information with neighboring components.
+Data quality: Confirm that records used by trees are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near trees.
+Privacy review: Collect only information needed for the purpose of trees.
+Reliability review: Identify dependencies that could interrupt trees and prepare alternatives.
+Maintenance note: Keep configuration and ownership for trees visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger trees failure.
+Documentation note: Record assumptions that affect how trees should be interpreted.
+Trade-off: Compare the benefits of trees with its operational cost and added complexity.
+Usability check: Explain the result of trees in terms that its intended users can understand.
+Monitoring plan: Track lookup cost, update cost, memory use, and behavior under collisions so changes in trees are noticed before they become incidents.
+Review question: Ask whether trees remains appropriate in this scenario: a local search engine maps terms to documents and suggests word prefixes.
+Improvement idea: Use measured evidence to refine trees, rather than relying on guesswork.
+Team discussion: Explain how trees supports the wider goal of Data Structures for Search Applications.
+Study takeaway: trees works best when its purpose, limits, and evidence are understood.
+Core idea: invariants state structural properties that updates must preserve.
+Purpose: invariants helps teams make implementation correctness easier to test.
+Context: In Data Structures for Search Applications, invariants is used while teams choose a representation, define operations, maintain invariants, and measure costs.
+Example context: a local search engine maps terms to documents and suggests word prefixes. This illustrates how invariants can help teams make implementation correctness easier to test.
+Inputs: Before using invariants, identify records, keys, ordering rules, and the operations a program must support.
+Evaluation: Review invariants using lookup cost, update cost, memory use, and behavior under collisions.
+Risk review: A design involving invariants should be reviewed for this risk: a convenient representation may become slow as the collection grows.
+Safeguard: For invariants, teams can analyze operations and test structure invariants after updates.
+Design contract: State the responsibility of invariants before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for invariants.
+Correctness check: Compare the output of invariants with an independent expected result.
+Performance check: Measure invariants with realistic input sizes and record the environment.
+Capacity check: Estimate how invariants behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving invariants.
+Recovery plan: Decide how to restore a safe state after invariants encounters a failure.
+Integration note: Document how invariants exchanges information with neighboring components.
+Data quality: Confirm that records used by invariants are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near invariants.
+Privacy review: Collect only information needed for the purpose of invariants.
+Reliability review: Identify dependencies that could interrupt invariants and prepare alternatives.
+Maintenance note: Keep configuration and ownership for invariants visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger invariants failure.
+Documentation note: Record assumptions that affect how invariants should be interpreted.
+Trade-off: Compare the benefits of invariants with its operational cost and added complexity.
+Usability check: Explain the result of invariants in terms that its intended users can understand.
+Monitoring plan: Track lookup cost, update cost, memory use, and behavior under collisions so changes in invariants are noticed before they become incidents.
+Review question: Ask whether invariants remains appropriate in this scenario: a local search engine maps terms to documents and suggests word prefixes.
+Improvement idea: Use measured evidence to refine invariants, rather than relying on guesswork.
+Team discussion: Explain how invariants supports the wider goal of Data Structures for Search Applications.
+Study takeaway: invariants works best when its purpose, limits, and evidence are understood.

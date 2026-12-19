@@ -1,0 +1,303 @@
+Original study notes: Information Retrieval and Search Engines
+Topic overview: Normalize documents, build an index, process a query, rank matches, and show evidence.
+
+Core idea: tokenization splits normalized text into terms that an index can address.
+Purpose: tokenization helps teams define consistent rules for documents and queries.
+Context: In Information Retrieval and Search Engines, tokenization is used while teams normalize documents, build an index, process a query, rank matches, and show evidence.
+Example context: a local engine searches notes and PDFs and returns useful excerpts. This illustrates how tokenization can help teams define consistent rules for documents and queries.
+Inputs: Before using tokenization, identify document text, tokens, query terms, and collection statistics.
+Evaluation: Review tokenization using precision, recall, ranking quality, and response time.
+Risk review: A design involving tokenization should be reviewed for this risk: poor normalization or misleading snippets can hide relevant material.
+Safeguard: For tokenization, teams can test queries, inspect rankings, and keep source context visible.
+Design contract: State the responsibility of tokenization before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for tokenization.
+Correctness check: Compare the output of tokenization with an independent expected result.
+Performance check: Measure tokenization with realistic input sizes and record the environment.
+Capacity check: Estimate how tokenization behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving tokenization.
+Recovery plan: Decide how to restore a safe state after tokenization encounters a failure.
+Integration note: Document how tokenization exchanges information with neighboring components.
+Data quality: Confirm that records used by tokenization are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near tokenization.
+Privacy review: Collect only information needed for the purpose of tokenization.
+Reliability review: Identify dependencies that could interrupt tokenization and prepare alternatives.
+Maintenance note: Keep configuration and ownership for tokenization visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger tokenization failure.
+Documentation note: Record assumptions that affect how tokenization should be interpreted.
+Trade-off: Compare the benefits of tokenization with its operational cost and added complexity.
+Usability check: Explain the result of tokenization in terms that its intended users can understand.
+Monitoring plan: Track precision, recall, ranking quality, and response time so changes in tokenization are noticed before they become incidents.
+Review question: Ask whether tokenization remains appropriate in this scenario: a local engine searches notes and PDFs and returns useful excerpts.
+Improvement idea: Use measured evidence to refine tokenization, rather than relying on guesswork.
+Team discussion: Explain how tokenization supports the wider goal of Information Retrieval and Search Engines.
+Study takeaway: tokenization works best when its purpose, limits, and evidence are understood.
+Core idea: inverted indexes map terms to the documents and positions where they occur.
+Purpose: inverted indexes helps teams avoid scanning every document for every query.
+Context: In Information Retrieval and Search Engines, inverted indexes is used while teams normalize documents, build an index, process a query, rank matches, and show evidence.
+Example context: a local engine searches notes and PDFs and returns useful excerpts. This illustrates how inverted indexes can help teams avoid scanning every document for every query.
+Inputs: Before using inverted indexes, identify document text, tokens, query terms, and collection statistics.
+Evaluation: Review inverted indexes using precision, recall, ranking quality, and response time.
+Risk review: A design involving inverted indexes should be reviewed for this risk: poor normalization or misleading snippets can hide relevant material.
+Safeguard: For inverted indexes, teams can test queries, inspect rankings, and keep source context visible.
+Design contract: State the responsibility of inverted indexes before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for inverted indexes.
+Correctness check: Compare the output of inverted indexes with an independent expected result.
+Performance check: Measure inverted indexes with realistic input sizes and record the environment.
+Capacity check: Estimate how inverted indexes behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving inverted indexes.
+Recovery plan: Decide how to restore a safe state after inverted indexes encounters a failure.
+Integration note: Document how inverted indexes exchanges information with neighboring components.
+Data quality: Confirm that records used by inverted indexes are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near inverted indexes.
+Privacy review: Collect only information needed for the purpose of inverted indexes.
+Reliability review: Identify dependencies that could interrupt inverted indexes and prepare alternatives.
+Maintenance note: Keep configuration and ownership for inverted indexes visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger inverted indexes failure.
+Documentation note: Record assumptions that affect how inverted indexes should be interpreted.
+Trade-off: Compare the benefits of inverted indexes with its operational cost and added complexity.
+Usability check: Explain the result of inverted indexes in terms that its intended users can understand.
+Monitoring plan: Track precision, recall, ranking quality, and response time so changes in inverted indexes are noticed before they become incidents.
+Review question: Ask whether inverted indexes remains appropriate in this scenario: a local engine searches notes and PDFs and returns useful excerpts.
+Improvement idea: Use measured evidence to refine inverted indexes, rather than relying on guesswork.
+Team discussion: Explain how inverted indexes supports the wider goal of Information Retrieval and Search Engines.
+Study takeaway: inverted indexes works best when its purpose, limits, and evidence are understood.
+Core idea: document frequency counts how many documents contain a selected term.
+Purpose: document frequency helps teams estimate how widely a query term is distributed.
+Context: In Information Retrieval and Search Engines, document frequency is used while teams normalize documents, build an index, process a query, rank matches, and show evidence.
+Example context: a local engine searches notes and PDFs and returns useful excerpts. This illustrates how document frequency can help teams estimate how widely a query term is distributed.
+Inputs: Before using document frequency, identify document text, tokens, query terms, and collection statistics.
+Evaluation: Review document frequency using precision, recall, ranking quality, and response time.
+Risk review: A design involving document frequency should be reviewed for this risk: poor normalization or misleading snippets can hide relevant material.
+Safeguard: For document frequency, teams can test queries, inspect rankings, and keep source context visible.
+Design contract: State the responsibility of document frequency before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for document frequency.
+Correctness check: Compare the output of document frequency with an independent expected result.
+Performance check: Measure document frequency with realistic input sizes and record the environment.
+Capacity check: Estimate how document frequency behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving document frequency.
+Recovery plan: Decide how to restore a safe state after document frequency encounters a failure.
+Integration note: Document how document frequency exchanges information with neighboring components.
+Data quality: Confirm that records used by document frequency are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near document frequency.
+Privacy review: Collect only information needed for the purpose of document frequency.
+Reliability review: Identify dependencies that could interrupt document frequency and prepare alternatives.
+Maintenance note: Keep configuration and ownership for document frequency visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger document frequency failure.
+Documentation note: Record assumptions that affect how document frequency should be interpreted.
+Trade-off: Compare the benefits of document frequency with its operational cost and added complexity.
+Usability check: Explain the result of document frequency in terms that its intended users can understand.
+Monitoring plan: Track precision, recall, ranking quality, and response time so changes in document frequency are noticed before they become incidents.
+Review question: Ask whether document frequency remains appropriate in this scenario: a local engine searches notes and PDFs and returns useful excerpts.
+Improvement idea: Use measured evidence to refine document frequency, rather than relying on guesswork.
+Team discussion: Explain how document frequency supports the wider goal of Information Retrieval and Search Engines.
+Study takeaway: document frequency works best when its purpose, limits, and evidence are understood.
+Core idea: TF-IDF weights term frequency using inverse document frequency.
+Purpose: TF-IDF helps teams prioritize terms frequent in a document but less common overall.
+Context: In Information Retrieval and Search Engines, TF-IDF is used while teams normalize documents, build an index, process a query, rank matches, and show evidence.
+Example context: a local engine searches notes and PDFs and returns useful excerpts. This illustrates how TF-IDF can help teams prioritize terms frequent in a document but less common overall.
+Inputs: Before using TF-IDF, identify document text, tokens, query terms, and collection statistics.
+Evaluation: Review TF-IDF using precision, recall, ranking quality, and response time.
+Risk review: A design involving TF-IDF should be reviewed for this risk: poor normalization or misleading snippets can hide relevant material.
+Safeguard: For TF-IDF, teams can test queries, inspect rankings, and keep source context visible.
+Design contract: State the responsibility of TF-IDF before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for TF-IDF.
+Correctness check: Compare the output of TF-IDF with an independent expected result.
+Performance check: Measure TF-IDF with realistic input sizes and record the environment.
+Capacity check: Estimate how TF-IDF behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving TF-IDF.
+Recovery plan: Decide how to restore a safe state after TF-IDF encounters a failure.
+Integration note: Document how TF-IDF exchanges information with neighboring components.
+Data quality: Confirm that records used by TF-IDF are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near TF-IDF.
+Privacy review: Collect only information needed for the purpose of TF-IDF.
+Reliability review: Identify dependencies that could interrupt TF-IDF and prepare alternatives.
+Maintenance note: Keep configuration and ownership for TF-IDF visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger TF-IDF failure.
+Documentation note: Record assumptions that affect how TF-IDF should be interpreted.
+Trade-off: Compare the benefits of TF-IDF with its operational cost and added complexity.
+Usability check: Explain the result of TF-IDF in terms that its intended users can understand.
+Monitoring plan: Track precision, recall, ranking quality, and response time so changes in TF-IDF are noticed before they become incidents.
+Review question: Ask whether TF-IDF remains appropriate in this scenario: a local engine searches notes and PDFs and returns useful excerpts.
+Improvement idea: Use measured evidence to refine TF-IDF, rather than relying on guesswork.
+Team discussion: Explain how TF-IDF supports the wider goal of Information Retrieval and Search Engines.
+Study takeaway: TF-IDF works best when its purpose, limits, and evidence are understood.
+Core idea: prefix tries store vocabulary paths that share leading characters.
+Purpose: prefix tries helps teams return completions without checking every word individually.
+Context: In Information Retrieval and Search Engines, prefix tries is used while teams normalize documents, build an index, process a query, rank matches, and show evidence.
+Example context: a local engine searches notes and PDFs and returns useful excerpts. This illustrates how prefix tries can help teams return completions without checking every word individually.
+Inputs: Before using prefix tries, identify document text, tokens, query terms, and collection statistics.
+Evaluation: Review prefix tries using precision, recall, ranking quality, and response time.
+Risk review: A design involving prefix tries should be reviewed for this risk: poor normalization or misleading snippets can hide relevant material.
+Safeguard: For prefix tries, teams can test queries, inspect rankings, and keep source context visible.
+Design contract: State the responsibility of prefix tries before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for prefix tries.
+Correctness check: Compare the output of prefix tries with an independent expected result.
+Performance check: Measure prefix tries with realistic input sizes and record the environment.
+Capacity check: Estimate how prefix tries behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving prefix tries.
+Recovery plan: Decide how to restore a safe state after prefix tries encounters a failure.
+Integration note: Document how prefix tries exchanges information with neighboring components.
+Data quality: Confirm that records used by prefix tries are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near prefix tries.
+Privacy review: Collect only information needed for the purpose of prefix tries.
+Reliability review: Identify dependencies that could interrupt prefix tries and prepare alternatives.
+Maintenance note: Keep configuration and ownership for prefix tries visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger prefix tries failure.
+Documentation note: Record assumptions that affect how prefix tries should be interpreted.
+Trade-off: Compare the benefits of prefix tries with its operational cost and added complexity.
+Usability check: Explain the result of prefix tries in terms that its intended users can understand.
+Monitoring plan: Track precision, recall, ranking quality, and response time so changes in prefix tries are noticed before they become incidents.
+Review question: Ask whether prefix tries remains appropriate in this scenario: a local engine searches notes and PDFs and returns useful excerpts.
+Improvement idea: Use measured evidence to refine prefix tries, rather than relying on guesswork.
+Team discussion: Explain how prefix tries supports the wider goal of Information Retrieval and Search Engines.
+Study takeaway: prefix tries works best when its purpose, limits, and evidence are understood.
+Core idea: edit distance counts insertions, deletions, and substitutions between terms.
+Purpose: edit distance helps teams suggest likely corrections for a misspelled query.
+Context: In Information Retrieval and Search Engines, edit distance is used while teams normalize documents, build an index, process a query, rank matches, and show evidence.
+Example context: a local engine searches notes and PDFs and returns useful excerpts. This illustrates how edit distance can help teams suggest likely corrections for a misspelled query.
+Inputs: Before using edit distance, identify document text, tokens, query terms, and collection statistics.
+Evaluation: Review edit distance using precision, recall, ranking quality, and response time.
+Risk review: A design involving edit distance should be reviewed for this risk: poor normalization or misleading snippets can hide relevant material.
+Safeguard: For edit distance, teams can test queries, inspect rankings, and keep source context visible.
+Design contract: State the responsibility of edit distance before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for edit distance.
+Correctness check: Compare the output of edit distance with an independent expected result.
+Performance check: Measure edit distance with realistic input sizes and record the environment.
+Capacity check: Estimate how edit distance behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving edit distance.
+Recovery plan: Decide how to restore a safe state after edit distance encounters a failure.
+Integration note: Document how edit distance exchanges information with neighboring components.
+Data quality: Confirm that records used by edit distance are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near edit distance.
+Privacy review: Collect only information needed for the purpose of edit distance.
+Reliability review: Identify dependencies that could interrupt edit distance and prepare alternatives.
+Maintenance note: Keep configuration and ownership for edit distance visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger edit distance failure.
+Documentation note: Record assumptions that affect how edit distance should be interpreted.
+Trade-off: Compare the benefits of edit distance with its operational cost and added complexity.
+Usability check: Explain the result of edit distance in terms that its intended users can understand.
+Monitoring plan: Track precision, recall, ranking quality, and response time so changes in edit distance are noticed before they become incidents.
+Review question: Ask whether edit distance remains appropriate in this scenario: a local engine searches notes and PDFs and returns useful excerpts.
+Improvement idea: Use measured evidence to refine edit distance, rather than relying on guesswork.
+Team discussion: Explain how edit distance supports the wider goal of Information Retrieval and Search Engines.
+Study takeaway: edit distance works best when its purpose, limits, and evidence are understood.
+Core idea: result ranking orders matching documents according to a scoring rule.
+Purpose: result ranking helps teams make relevance and tie-breaking behavior inspectable.
+Context: In Information Retrieval and Search Engines, result ranking is used while teams normalize documents, build an index, process a query, rank matches, and show evidence.
+Example context: a local engine searches notes and PDFs and returns useful excerpts. This illustrates how result ranking can help teams make relevance and tie-breaking behavior inspectable.
+Inputs: Before using result ranking, identify document text, tokens, query terms, and collection statistics.
+Evaluation: Review result ranking using precision, recall, ranking quality, and response time.
+Risk review: A design involving result ranking should be reviewed for this risk: poor normalization or misleading snippets can hide relevant material.
+Safeguard: For result ranking, teams can test queries, inspect rankings, and keep source context visible.
+Design contract: State the responsibility of result ranking before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for result ranking.
+Correctness check: Compare the output of result ranking with an independent expected result.
+Performance check: Measure result ranking with realistic input sizes and record the environment.
+Capacity check: Estimate how result ranking behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving result ranking.
+Recovery plan: Decide how to restore a safe state after result ranking encounters a failure.
+Integration note: Document how result ranking exchanges information with neighboring components.
+Data quality: Confirm that records used by result ranking are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near result ranking.
+Privacy review: Collect only information needed for the purpose of result ranking.
+Reliability review: Identify dependencies that could interrupt result ranking and prepare alternatives.
+Maintenance note: Keep configuration and ownership for result ranking visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger result ranking failure.
+Documentation note: Record assumptions that affect how result ranking should be interpreted.
+Trade-off: Compare the benefits of result ranking with its operational cost and added complexity.
+Usability check: Explain the result of result ranking in terms that its intended users can understand.
+Monitoring plan: Track precision, recall, ranking quality, and response time so changes in result ranking are noticed before they become incidents.
+Review question: Ask whether result ranking remains appropriate in this scenario: a local engine searches notes and PDFs and returns useful excerpts.
+Improvement idea: Use measured evidence to refine result ranking, rather than relying on guesswork.
+Team discussion: Explain how result ranking supports the wider goal of Information Retrieval and Search Engines.
+Study takeaway: result ranking works best when its purpose, limits, and evidence are understood.
+Core idea: snippets show short excerpts around matched query terms.
+Purpose: snippets helps teams help people judge a result before opening it.
+Context: In Information Retrieval and Search Engines, snippets is used while teams normalize documents, build an index, process a query, rank matches, and show evidence.
+Example context: a local engine searches notes and PDFs and returns useful excerpts. This illustrates how snippets can help teams help people judge a result before opening it.
+Inputs: Before using snippets, identify document text, tokens, query terms, and collection statistics.
+Evaluation: Review snippets using precision, recall, ranking quality, and response time.
+Risk review: A design involving snippets should be reviewed for this risk: poor normalization or misleading snippets can hide relevant material.
+Safeguard: For snippets, teams can test queries, inspect rankings, and keep source context visible.
+Design contract: State the responsibility of snippets before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for snippets.
+Correctness check: Compare the output of snippets with an independent expected result.
+Performance check: Measure snippets with realistic input sizes and record the environment.
+Capacity check: Estimate how snippets behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving snippets.
+Recovery plan: Decide how to restore a safe state after snippets encounters a failure.
+Integration note: Document how snippets exchanges information with neighboring components.
+Data quality: Confirm that records used by snippets are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near snippets.
+Privacy review: Collect only information needed for the purpose of snippets.
+Reliability review: Identify dependencies that could interrupt snippets and prepare alternatives.
+Maintenance note: Keep configuration and ownership for snippets visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger snippets failure.
+Documentation note: Record assumptions that affect how snippets should be interpreted.
+Trade-off: Compare the benefits of snippets with its operational cost and added complexity.
+Usability check: Explain the result of snippets in terms that its intended users can understand.
+Monitoring plan: Track precision, recall, ranking quality, and response time so changes in snippets are noticed before they become incidents.
+Review question: Ask whether snippets remains appropriate in this scenario: a local engine searches notes and PDFs and returns useful excerpts.
+Improvement idea: Use measured evidence to refine snippets, rather than relying on guesswork.
+Team discussion: Explain how snippets supports the wider goal of Information Retrieval and Search Engines.
+Study takeaway: snippets works best when its purpose, limits, and evidence are understood.
+Core idea: evaluation queries provide test searches with expected useful results.
+Purpose: evaluation queries helps teams compare ranking changes against realistic needs.
+Context: In Information Retrieval and Search Engines, evaluation queries is used while teams normalize documents, build an index, process a query, rank matches, and show evidence.
+Example context: a local engine searches notes and PDFs and returns useful excerpts. This illustrates how evaluation queries can help teams compare ranking changes against realistic needs.
+Inputs: Before using evaluation queries, identify document text, tokens, query terms, and collection statistics.
+Evaluation: Review evaluation queries using precision, recall, ranking quality, and response time.
+Risk review: A design involving evaluation queries should be reviewed for this risk: poor normalization or misleading snippets can hide relevant material.
+Safeguard: For evaluation queries, teams can test queries, inspect rankings, and keep source context visible.
+Design contract: State the responsibility of evaluation queries before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for evaluation queries.
+Correctness check: Compare the output of evaluation queries with an independent expected result.
+Performance check: Measure evaluation queries with realistic input sizes and record the environment.
+Capacity check: Estimate how evaluation queries behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving evaluation queries.
+Recovery plan: Decide how to restore a safe state after evaluation queries encounters a failure.
+Integration note: Document how evaluation queries exchanges information with neighboring components.
+Data quality: Confirm that records used by evaluation queries are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near evaluation queries.
+Privacy review: Collect only information needed for the purpose of evaluation queries.
+Reliability review: Identify dependencies that could interrupt evaluation queries and prepare alternatives.
+Maintenance note: Keep configuration and ownership for evaluation queries visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger evaluation queries failure.
+Documentation note: Record assumptions that affect how evaluation queries should be interpreted.
+Trade-off: Compare the benefits of evaluation queries with its operational cost and added complexity.
+Usability check: Explain the result of evaluation queries in terms that its intended users can understand.
+Monitoring plan: Track precision, recall, ranking quality, and response time so changes in evaluation queries are noticed before they become incidents.
+Review question: Ask whether evaluation queries remains appropriate in this scenario: a local engine searches notes and PDFs and returns useful excerpts.
+Improvement idea: Use measured evidence to refine evaluation queries, rather than relying on guesswork.
+Team discussion: Explain how evaluation queries supports the wider goal of Information Retrieval and Search Engines.
+Study takeaway: evaluation queries works best when its purpose, limits, and evidence are understood.
+Core idea: document readers open a complete source while preserving its search context.
+Purpose: document readers helps teams connect a ranked result to its full content.
+Context: In Information Retrieval and Search Engines, document readers is used while teams normalize documents, build an index, process a query, rank matches, and show evidence.
+Example context: a local engine searches notes and PDFs and returns useful excerpts. This illustrates how document readers can help teams connect a ranked result to its full content.
+Inputs: Before using document readers, identify document text, tokens, query terms, and collection statistics.
+Evaluation: Review document readers using precision, recall, ranking quality, and response time.
+Risk review: A design involving document readers should be reviewed for this risk: poor normalization or misleading snippets can hide relevant material.
+Safeguard: For document readers, teams can test queries, inspect rankings, and keep source context visible.
+Design contract: State the responsibility of document readers before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for document readers.
+Correctness check: Compare the output of document readers with an independent expected result.
+Performance check: Measure document readers with realistic input sizes and record the environment.
+Capacity check: Estimate how document readers behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving document readers.
+Recovery plan: Decide how to restore a safe state after document readers encounters a failure.
+Integration note: Document how document readers exchanges information with neighboring components.
+Data quality: Confirm that records used by document readers are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near document readers.
+Privacy review: Collect only information needed for the purpose of document readers.
+Reliability review: Identify dependencies that could interrupt document readers and prepare alternatives.
+Maintenance note: Keep configuration and ownership for document readers visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger document readers failure.
+Documentation note: Record assumptions that affect how document readers should be interpreted.
+Trade-off: Compare the benefits of document readers with its operational cost and added complexity.
+Usability check: Explain the result of document readers in terms that its intended users can understand.
+Monitoring plan: Track precision, recall, ranking quality, and response time so changes in document readers are noticed before they become incidents.
+Review question: Ask whether document readers remains appropriate in this scenario: a local engine searches notes and PDFs and returns useful excerpts.
+Improvement idea: Use measured evidence to refine document readers, rather than relying on guesswork.
+Team discussion: Explain how document readers supports the wider goal of Information Retrieval and Search Engines.
+Study takeaway: document readers works best when its purpose, limits, and evidence are understood.

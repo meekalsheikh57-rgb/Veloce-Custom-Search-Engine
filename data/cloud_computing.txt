@@ -1,0 +1,303 @@
+Original study notes: Cloud Computing and Distributed Services
+Topic overview: Provision resources, deploy services, observe behavior, and control cost.
+
+Core idea: virtual machines provide isolated computing environments on shared physical hosts.
+Purpose: virtual machines helps teams allocate compatible compute for existing applications.
+Context: In Cloud Computing and Distributed Services, virtual machines is used while teams provision resources, deploy services, observe behavior, and control cost.
+Example context: a web application scales capacity during a sudden increase in demand. This illustrates how virtual machines can help teams allocate compatible compute for existing applications.
+Inputs: Before using virtual machines, identify service requirements, traffic patterns, data sensitivity, and budget limits.
+Evaluation: Review virtual machines using availability, latency, resource utilization, and monthly cost.
+Risk review: A design involving virtual machines should be reviewed for this risk: misconfiguration or uncontrolled usage can increase exposure and expense.
+Safeguard: For virtual machines, teams can use scoped permissions, budgets, monitoring, and repeatable deployments.
+Design contract: State the responsibility of virtual machines before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for virtual machines.
+Correctness check: Compare the output of virtual machines with an independent expected result.
+Performance check: Measure virtual machines with realistic input sizes and record the environment.
+Capacity check: Estimate how virtual machines behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving virtual machines.
+Recovery plan: Decide how to restore a safe state after virtual machines encounters a failure.
+Integration note: Document how virtual machines exchanges information with neighboring components.
+Data quality: Confirm that records used by virtual machines are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near virtual machines.
+Privacy review: Collect only information needed for the purpose of virtual machines.
+Reliability review: Identify dependencies that could interrupt virtual machines and prepare alternatives.
+Maintenance note: Keep configuration and ownership for virtual machines visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger virtual machines failure.
+Documentation note: Record assumptions that affect how virtual machines should be interpreted.
+Trade-off: Compare the benefits of virtual machines with its operational cost and added complexity.
+Usability check: Explain the result of virtual machines in terms that its intended users can understand.
+Monitoring plan: Track availability, latency, resource utilization, and monthly cost so changes in virtual machines are noticed before they become incidents.
+Review question: Ask whether virtual machines remains appropriate in this scenario: a web application scales capacity during a sudden increase in demand.
+Improvement idea: Use measured evidence to refine virtual machines, rather than relying on guesswork.
+Team discussion: Explain how virtual machines supports the wider goal of Cloud Computing and Distributed Services.
+Study takeaway: virtual machines works best when its purpose, limits, and evidence are understood.
+Core idea: containers package applications and dependencies in portable images.
+Purpose: containers helps teams make deployment environments more consistent.
+Context: In Cloud Computing and Distributed Services, containers is used while teams provision resources, deploy services, observe behavior, and control cost.
+Example context: a web application scales capacity during a sudden increase in demand. This illustrates how containers can help teams make deployment environments more consistent.
+Inputs: Before using containers, identify service requirements, traffic patterns, data sensitivity, and budget limits.
+Evaluation: Review containers using availability, latency, resource utilization, and monthly cost.
+Risk review: A design involving containers should be reviewed for this risk: misconfiguration or uncontrolled usage can increase exposure and expense.
+Safeguard: For containers, teams can use scoped permissions, budgets, monitoring, and repeatable deployments.
+Design contract: State the responsibility of containers before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for containers.
+Correctness check: Compare the output of containers with an independent expected result.
+Performance check: Measure containers with realistic input sizes and record the environment.
+Capacity check: Estimate how containers behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving containers.
+Recovery plan: Decide how to restore a safe state after containers encounters a failure.
+Integration note: Document how containers exchanges information with neighboring components.
+Data quality: Confirm that records used by containers are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near containers.
+Privacy review: Collect only information needed for the purpose of containers.
+Reliability review: Identify dependencies that could interrupt containers and prepare alternatives.
+Maintenance note: Keep configuration and ownership for containers visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger containers failure.
+Documentation note: Record assumptions that affect how containers should be interpreted.
+Trade-off: Compare the benefits of containers with its operational cost and added complexity.
+Usability check: Explain the result of containers in terms that its intended users can understand.
+Monitoring plan: Track availability, latency, resource utilization, and monthly cost so changes in containers are noticed before they become incidents.
+Review question: Ask whether containers remains appropriate in this scenario: a web application scales capacity during a sudden increase in demand.
+Improvement idea: Use measured evidence to refine containers, rather than relying on guesswork.
+Team discussion: Explain how containers supports the wider goal of Cloud Computing and Distributed Services.
+Study takeaway: containers works best when its purpose, limits, and evidence are understood.
+Core idea: object storage stores data as named objects with associated metadata.
+Purpose: object storage helps teams serve durable files and large unstructured collections.
+Context: In Cloud Computing and Distributed Services, object storage is used while teams provision resources, deploy services, observe behavior, and control cost.
+Example context: a web application scales capacity during a sudden increase in demand. This illustrates how object storage can help teams serve durable files and large unstructured collections.
+Inputs: Before using object storage, identify service requirements, traffic patterns, data sensitivity, and budget limits.
+Evaluation: Review object storage using availability, latency, resource utilization, and monthly cost.
+Risk review: A design involving object storage should be reviewed for this risk: misconfiguration or uncontrolled usage can increase exposure and expense.
+Safeguard: For object storage, teams can use scoped permissions, budgets, monitoring, and repeatable deployments.
+Design contract: State the responsibility of object storage before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for object storage.
+Correctness check: Compare the output of object storage with an independent expected result.
+Performance check: Measure object storage with realistic input sizes and record the environment.
+Capacity check: Estimate how object storage behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving object storage.
+Recovery plan: Decide how to restore a safe state after object storage encounters a failure.
+Integration note: Document how object storage exchanges information with neighboring components.
+Data quality: Confirm that records used by object storage are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near object storage.
+Privacy review: Collect only information needed for the purpose of object storage.
+Reliability review: Identify dependencies that could interrupt object storage and prepare alternatives.
+Maintenance note: Keep configuration and ownership for object storage visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger object storage failure.
+Documentation note: Record assumptions that affect how object storage should be interpreted.
+Trade-off: Compare the benefits of object storage with its operational cost and added complexity.
+Usability check: Explain the result of object storage in terms that its intended users can understand.
+Monitoring plan: Track availability, latency, resource utilization, and monthly cost so changes in object storage are noticed before they become incidents.
+Review question: Ask whether object storage remains appropriate in this scenario: a web application scales capacity during a sudden increase in demand.
+Improvement idea: Use measured evidence to refine object storage, rather than relying on guesswork.
+Team discussion: Explain how object storage supports the wider goal of Cloud Computing and Distributed Services.
+Study takeaway: object storage works best when its purpose, limits, and evidence are understood.
+Core idea: serverless computing runs selected code without managing a long-lived server directly.
+Purpose: serverless computing helps teams match event-driven tasks with bounded execution needs.
+Context: In Cloud Computing and Distributed Services, serverless computing is used while teams provision resources, deploy services, observe behavior, and control cost.
+Example context: a web application scales capacity during a sudden increase in demand. This illustrates how serverless computing can help teams match event-driven tasks with bounded execution needs.
+Inputs: Before using serverless computing, identify service requirements, traffic patterns, data sensitivity, and budget limits.
+Evaluation: Review serverless computing using availability, latency, resource utilization, and monthly cost.
+Risk review: A design involving serverless computing should be reviewed for this risk: misconfiguration or uncontrolled usage can increase exposure and expense.
+Safeguard: For serverless computing, teams can use scoped permissions, budgets, monitoring, and repeatable deployments.
+Design contract: State the responsibility of serverless computing before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for serverless computing.
+Correctness check: Compare the output of serverless computing with an independent expected result.
+Performance check: Measure serverless computing with realistic input sizes and record the environment.
+Capacity check: Estimate how serverless computing behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving serverless computing.
+Recovery plan: Decide how to restore a safe state after serverless computing encounters a failure.
+Integration note: Document how serverless computing exchanges information with neighboring components.
+Data quality: Confirm that records used by serverless computing are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near serverless computing.
+Privacy review: Collect only information needed for the purpose of serverless computing.
+Reliability review: Identify dependencies that could interrupt serverless computing and prepare alternatives.
+Maintenance note: Keep configuration and ownership for serverless computing visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger serverless computing failure.
+Documentation note: Record assumptions that affect how serverless computing should be interpreted.
+Trade-off: Compare the benefits of serverless computing with its operational cost and added complexity.
+Usability check: Explain the result of serverless computing in terms that its intended users can understand.
+Monitoring plan: Track availability, latency, resource utilization, and monthly cost so changes in serverless computing are noticed before they become incidents.
+Review question: Ask whether serverless computing remains appropriate in this scenario: a web application scales capacity during a sudden increase in demand.
+Improvement idea: Use measured evidence to refine serverless computing, rather than relying on guesswork.
+Team discussion: Explain how serverless computing supports the wider goal of Cloud Computing and Distributed Services.
+Study takeaway: serverless computing works best when its purpose, limits, and evidence are understood.
+Core idea: load balancing distributes requests among healthy service instances.
+Purpose: load balancing helps teams improve capacity and isolate failing instances.
+Context: In Cloud Computing and Distributed Services, load balancing is used while teams provision resources, deploy services, observe behavior, and control cost.
+Example context: a web application scales capacity during a sudden increase in demand. This illustrates how load balancing can help teams improve capacity and isolate failing instances.
+Inputs: Before using load balancing, identify service requirements, traffic patterns, data sensitivity, and budget limits.
+Evaluation: Review load balancing using availability, latency, resource utilization, and monthly cost.
+Risk review: A design involving load balancing should be reviewed for this risk: misconfiguration or uncontrolled usage can increase exposure and expense.
+Safeguard: For load balancing, teams can use scoped permissions, budgets, monitoring, and repeatable deployments.
+Design contract: State the responsibility of load balancing before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for load balancing.
+Correctness check: Compare the output of load balancing with an independent expected result.
+Performance check: Measure load balancing with realistic input sizes and record the environment.
+Capacity check: Estimate how load balancing behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving load balancing.
+Recovery plan: Decide how to restore a safe state after load balancing encounters a failure.
+Integration note: Document how load balancing exchanges information with neighboring components.
+Data quality: Confirm that records used by load balancing are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near load balancing.
+Privacy review: Collect only information needed for the purpose of load balancing.
+Reliability review: Identify dependencies that could interrupt load balancing and prepare alternatives.
+Maintenance note: Keep configuration and ownership for load balancing visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger load balancing failure.
+Documentation note: Record assumptions that affect how load balancing should be interpreted.
+Trade-off: Compare the benefits of load balancing with its operational cost and added complexity.
+Usability check: Explain the result of load balancing in terms that its intended users can understand.
+Monitoring plan: Track availability, latency, resource utilization, and monthly cost so changes in load balancing are noticed before they become incidents.
+Review question: Ask whether load balancing remains appropriate in this scenario: a web application scales capacity during a sudden increase in demand.
+Improvement idea: Use measured evidence to refine load balancing, rather than relying on guesswork.
+Team discussion: Explain how load balancing supports the wider goal of Cloud Computing and Distributed Services.
+Study takeaway: load balancing works best when its purpose, limits, and evidence are understood.
+Core idea: autoscaling adjusts resource counts in response to configured signals.
+Purpose: autoscaling helps teams match capacity to demand while limiting cost.
+Context: In Cloud Computing and Distributed Services, autoscaling is used while teams provision resources, deploy services, observe behavior, and control cost.
+Example context: a web application scales capacity during a sudden increase in demand. This illustrates how autoscaling can help teams match capacity to demand while limiting cost.
+Inputs: Before using autoscaling, identify service requirements, traffic patterns, data sensitivity, and budget limits.
+Evaluation: Review autoscaling using availability, latency, resource utilization, and monthly cost.
+Risk review: A design involving autoscaling should be reviewed for this risk: misconfiguration or uncontrolled usage can increase exposure and expense.
+Safeguard: For autoscaling, teams can use scoped permissions, budgets, monitoring, and repeatable deployments.
+Design contract: State the responsibility of autoscaling before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for autoscaling.
+Correctness check: Compare the output of autoscaling with an independent expected result.
+Performance check: Measure autoscaling with realistic input sizes and record the environment.
+Capacity check: Estimate how autoscaling behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving autoscaling.
+Recovery plan: Decide how to restore a safe state after autoscaling encounters a failure.
+Integration note: Document how autoscaling exchanges information with neighboring components.
+Data quality: Confirm that records used by autoscaling are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near autoscaling.
+Privacy review: Collect only information needed for the purpose of autoscaling.
+Reliability review: Identify dependencies that could interrupt autoscaling and prepare alternatives.
+Maintenance note: Keep configuration and ownership for autoscaling visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger autoscaling failure.
+Documentation note: Record assumptions that affect how autoscaling should be interpreted.
+Trade-off: Compare the benefits of autoscaling with its operational cost and added complexity.
+Usability check: Explain the result of autoscaling in terms that its intended users can understand.
+Monitoring plan: Track availability, latency, resource utilization, and monthly cost so changes in autoscaling are noticed before they become incidents.
+Review question: Ask whether autoscaling remains appropriate in this scenario: a web application scales capacity during a sudden increase in demand.
+Improvement idea: Use measured evidence to refine autoscaling, rather than relying on guesswork.
+Team discussion: Explain how autoscaling supports the wider goal of Cloud Computing and Distributed Services.
+Study takeaway: autoscaling works best when its purpose, limits, and evidence are understood.
+Core idea: cloud networking connects services through virtual networks and policies.
+Purpose: cloud networking helps teams separate public endpoints from internal resources.
+Context: In Cloud Computing and Distributed Services, cloud networking is used while teams provision resources, deploy services, observe behavior, and control cost.
+Example context: a web application scales capacity during a sudden increase in demand. This illustrates how cloud networking can help teams separate public endpoints from internal resources.
+Inputs: Before using cloud networking, identify service requirements, traffic patterns, data sensitivity, and budget limits.
+Evaluation: Review cloud networking using availability, latency, resource utilization, and monthly cost.
+Risk review: A design involving cloud networking should be reviewed for this risk: misconfiguration or uncontrolled usage can increase exposure and expense.
+Safeguard: For cloud networking, teams can use scoped permissions, budgets, monitoring, and repeatable deployments.
+Design contract: State the responsibility of cloud networking before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for cloud networking.
+Correctness check: Compare the output of cloud networking with an independent expected result.
+Performance check: Measure cloud networking with realistic input sizes and record the environment.
+Capacity check: Estimate how cloud networking behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving cloud networking.
+Recovery plan: Decide how to restore a safe state after cloud networking encounters a failure.
+Integration note: Document how cloud networking exchanges information with neighboring components.
+Data quality: Confirm that records used by cloud networking are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near cloud networking.
+Privacy review: Collect only information needed for the purpose of cloud networking.
+Reliability review: Identify dependencies that could interrupt cloud networking and prepare alternatives.
+Maintenance note: Keep configuration and ownership for cloud networking visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger cloud networking failure.
+Documentation note: Record assumptions that affect how cloud networking should be interpreted.
+Trade-off: Compare the benefits of cloud networking with its operational cost and added complexity.
+Usability check: Explain the result of cloud networking in terms that its intended users can understand.
+Monitoring plan: Track availability, latency, resource utilization, and monthly cost so changes in cloud networking are noticed before they become incidents.
+Review question: Ask whether cloud networking remains appropriate in this scenario: a web application scales capacity during a sudden increase in demand.
+Improvement idea: Use measured evidence to refine cloud networking, rather than relying on guesswork.
+Team discussion: Explain how cloud networking supports the wider goal of Cloud Computing and Distributed Services.
+Study takeaway: cloud networking works best when its purpose, limits, and evidence are understood.
+Core idea: identity and permissions assigns cloud actions to users and service identities.
+Purpose: identity and permissions helps teams scope access and rotate credentials.
+Context: In Cloud Computing and Distributed Services, identity and permissions is used while teams provision resources, deploy services, observe behavior, and control cost.
+Example context: a web application scales capacity during a sudden increase in demand. This illustrates how identity and permissions can help teams scope access and rotate credentials.
+Inputs: Before using identity and permissions, identify service requirements, traffic patterns, data sensitivity, and budget limits.
+Evaluation: Review identity and permissions using availability, latency, resource utilization, and monthly cost.
+Risk review: A design involving identity and permissions should be reviewed for this risk: misconfiguration or uncontrolled usage can increase exposure and expense.
+Safeguard: For identity and permissions, teams can use scoped permissions, budgets, monitoring, and repeatable deployments.
+Design contract: State the responsibility of identity and permissions before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for identity and permissions.
+Correctness check: Compare the output of identity and permissions with an independent expected result.
+Performance check: Measure identity and permissions with realistic input sizes and record the environment.
+Capacity check: Estimate how identity and permissions behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving identity and permissions.
+Recovery plan: Decide how to restore a safe state after identity and permissions encounters a failure.
+Integration note: Document how identity and permissions exchanges information with neighboring components.
+Data quality: Confirm that records used by identity and permissions are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near identity and permissions.
+Privacy review: Collect only information needed for the purpose of identity and permissions.
+Reliability review: Identify dependencies that could interrupt identity and permissions and prepare alternatives.
+Maintenance note: Keep configuration and ownership for identity and permissions visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger identity and permissions failure.
+Documentation note: Record assumptions that affect how identity and permissions should be interpreted.
+Trade-off: Compare the benefits of identity and permissions with its operational cost and added complexity.
+Usability check: Explain the result of identity and permissions in terms that its intended users can understand.
+Monitoring plan: Track availability, latency, resource utilization, and monthly cost so changes in identity and permissions are noticed before they become incidents.
+Review question: Ask whether identity and permissions remains appropriate in this scenario: a web application scales capacity during a sudden increase in demand.
+Improvement idea: Use measured evidence to refine identity and permissions, rather than relying on guesswork.
+Team discussion: Explain how identity and permissions supports the wider goal of Cloud Computing and Distributed Services.
+Study takeaway: identity and permissions works best when its purpose, limits, and evidence are understood.
+Core idea: observability combines metrics, logs, and traces for deployed services.
+Purpose: observability helps teams diagnose behavior across service boundaries.
+Context: In Cloud Computing and Distributed Services, observability is used while teams provision resources, deploy services, observe behavior, and control cost.
+Example context: a web application scales capacity during a sudden increase in demand. This illustrates how observability can help teams diagnose behavior across service boundaries.
+Inputs: Before using observability, identify service requirements, traffic patterns, data sensitivity, and budget limits.
+Evaluation: Review observability using availability, latency, resource utilization, and monthly cost.
+Risk review: A design involving observability should be reviewed for this risk: misconfiguration or uncontrolled usage can increase exposure and expense.
+Safeguard: For observability, teams can use scoped permissions, budgets, monitoring, and repeatable deployments.
+Design contract: State the responsibility of observability before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for observability.
+Correctness check: Compare the output of observability with an independent expected result.
+Performance check: Measure observability with realistic input sizes and record the environment.
+Capacity check: Estimate how observability behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving observability.
+Recovery plan: Decide how to restore a safe state after observability encounters a failure.
+Integration note: Document how observability exchanges information with neighboring components.
+Data quality: Confirm that records used by observability are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near observability.
+Privacy review: Collect only information needed for the purpose of observability.
+Reliability review: Identify dependencies that could interrupt observability and prepare alternatives.
+Maintenance note: Keep configuration and ownership for observability visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger observability failure.
+Documentation note: Record assumptions that affect how observability should be interpreted.
+Trade-off: Compare the benefits of observability with its operational cost and added complexity.
+Usability check: Explain the result of observability in terms that its intended users can understand.
+Monitoring plan: Track availability, latency, resource utilization, and monthly cost so changes in observability are noticed before they become incidents.
+Review question: Ask whether observability remains appropriate in this scenario: a web application scales capacity during a sudden increase in demand.
+Improvement idea: Use measured evidence to refine observability, rather than relying on guesswork.
+Team discussion: Explain how observability supports the wider goal of Cloud Computing and Distributed Services.
+Study takeaway: observability works best when its purpose, limits, and evidence are understood.
+Core idea: cost governance tracks usage and sets policies for resource spending.
+Purpose: cost governance helps teams make cost visible to teams and owners.
+Context: In Cloud Computing and Distributed Services, cost governance is used while teams provision resources, deploy services, observe behavior, and control cost.
+Example context: a web application scales capacity during a sudden increase in demand. This illustrates how cost governance can help teams make cost visible to teams and owners.
+Inputs: Before using cost governance, identify service requirements, traffic patterns, data sensitivity, and budget limits.
+Evaluation: Review cost governance using availability, latency, resource utilization, and monthly cost.
+Risk review: A design involving cost governance should be reviewed for this risk: misconfiguration or uncontrolled usage can increase exposure and expense.
+Safeguard: For cost governance, teams can use scoped permissions, budgets, monitoring, and repeatable deployments.
+Design contract: State the responsibility of cost governance before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for cost governance.
+Correctness check: Compare the output of cost governance with an independent expected result.
+Performance check: Measure cost governance with realistic input sizes and record the environment.
+Capacity check: Estimate how cost governance behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving cost governance.
+Recovery plan: Decide how to restore a safe state after cost governance encounters a failure.
+Integration note: Document how cost governance exchanges information with neighboring components.
+Data quality: Confirm that records used by cost governance are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near cost governance.
+Privacy review: Collect only information needed for the purpose of cost governance.
+Reliability review: Identify dependencies that could interrupt cost governance and prepare alternatives.
+Maintenance note: Keep configuration and ownership for cost governance visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger cost governance failure.
+Documentation note: Record assumptions that affect how cost governance should be interpreted.
+Trade-off: Compare the benefits of cost governance with its operational cost and added complexity.
+Usability check: Explain the result of cost governance in terms that its intended users can understand.
+Monitoring plan: Track availability, latency, resource utilization, and monthly cost so changes in cost governance are noticed before they become incidents.
+Review question: Ask whether cost governance remains appropriate in this scenario: a web application scales capacity during a sudden increase in demand.
+Improvement idea: Use measured evidence to refine cost governance, rather than relying on guesswork.
+Team discussion: Explain how cost governance supports the wider goal of Cloud Computing and Distributed Services.
+Study takeaway: cost governance works best when its purpose, limits, and evidence are understood.

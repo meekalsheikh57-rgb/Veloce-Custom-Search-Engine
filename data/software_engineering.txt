@@ -1,0 +1,303 @@
+Original study notes: Software Engineering and Maintainable Projects
+Topic overview: Understand requirements, design modules, implement changes, test, and maintain releases.
+
+Core idea: requirements state observable behaviors and constraints a system must satisfy.
+Purpose: requirements helps teams turn stakeholder needs into verifiable checks.
+Context: In Software Engineering and Maintainable Projects, requirements is used while teams understand requirements, design modules, implement changes, test, and maintain releases.
+Example context: a student team divides a search application into clear responsibilities. This illustrates how requirements can help teams turn stakeholder needs into verifiable checks.
+Inputs: Before using requirements, identify user needs, constraints, existing code, and validation expectations.
+Evaluation: Review requirements using correctness, maintainability, test coverage of behavior, and change risk.
+Risk review: A design involving requirements should be reviewed for this risk: unclear requirements or tightly coupled code can make changes fragile.
+Safeguard: For requirements, teams can use small interfaces, review changes, and automate focused tests.
+Design contract: State the responsibility of requirements before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for requirements.
+Correctness check: Compare the output of requirements with an independent expected result.
+Performance check: Measure requirements with realistic input sizes and record the environment.
+Capacity check: Estimate how requirements behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving requirements.
+Recovery plan: Decide how to restore a safe state after requirements encounters a failure.
+Integration note: Document how requirements exchanges information with neighboring components.
+Data quality: Confirm that records used by requirements are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near requirements.
+Privacy review: Collect only information needed for the purpose of requirements.
+Reliability review: Identify dependencies that could interrupt requirements and prepare alternatives.
+Maintenance note: Keep configuration and ownership for requirements visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger requirements failure.
+Documentation note: Record assumptions that affect how requirements should be interpreted.
+Trade-off: Compare the benefits of requirements with its operational cost and added complexity.
+Usability check: Explain the result of requirements in terms that its intended users can understand.
+Monitoring plan: Track correctness, maintainability, test coverage of behavior, and change risk so changes in requirements are noticed before they become incidents.
+Review question: Ask whether requirements remains appropriate in this scenario: a student team divides a search application into clear responsibilities.
+Improvement idea: Use measured evidence to refine requirements, rather than relying on guesswork.
+Team discussion: Explain how requirements supports the wider goal of Software Engineering and Maintainable Projects.
+Study takeaway: requirements works best when its purpose, limits, and evidence are understood.
+Core idea: modular design separates responsibilities behind understandable interfaces.
+Purpose: modular design helps teams localize changes and support explanation.
+Context: In Software Engineering and Maintainable Projects, modular design is used while teams understand requirements, design modules, implement changes, test, and maintain releases.
+Example context: a student team divides a search application into clear responsibilities. This illustrates how modular design can help teams localize changes and support explanation.
+Inputs: Before using modular design, identify user needs, constraints, existing code, and validation expectations.
+Evaluation: Review modular design using correctness, maintainability, test coverage of behavior, and change risk.
+Risk review: A design involving modular design should be reviewed for this risk: unclear requirements or tightly coupled code can make changes fragile.
+Safeguard: For modular design, teams can use small interfaces, review changes, and automate focused tests.
+Design contract: State the responsibility of modular design before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for modular design.
+Correctness check: Compare the output of modular design with an independent expected result.
+Performance check: Measure modular design with realistic input sizes and record the environment.
+Capacity check: Estimate how modular design behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving modular design.
+Recovery plan: Decide how to restore a safe state after modular design encounters a failure.
+Integration note: Document how modular design exchanges information with neighboring components.
+Data quality: Confirm that records used by modular design are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near modular design.
+Privacy review: Collect only information needed for the purpose of modular design.
+Reliability review: Identify dependencies that could interrupt modular design and prepare alternatives.
+Maintenance note: Keep configuration and ownership for modular design visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger modular design failure.
+Documentation note: Record assumptions that affect how modular design should be interpreted.
+Trade-off: Compare the benefits of modular design with its operational cost and added complexity.
+Usability check: Explain the result of modular design in terms that its intended users can understand.
+Monitoring plan: Track correctness, maintainability, test coverage of behavior, and change risk so changes in modular design are noticed before they become incidents.
+Review question: Ask whether modular design remains appropriate in this scenario: a student team divides a search application into clear responsibilities.
+Improvement idea: Use measured evidence to refine modular design, rather than relying on guesswork.
+Team discussion: Explain how modular design supports the wider goal of Software Engineering and Maintainable Projects.
+Study takeaway: modular design works best when its purpose, limits, and evidence are understood.
+Core idea: version control records source changes and supports collaboration.
+Purpose: version control helps teams review history and recover from mistakes.
+Context: In Software Engineering and Maintainable Projects, version control is used while teams understand requirements, design modules, implement changes, test, and maintain releases.
+Example context: a student team divides a search application into clear responsibilities. This illustrates how version control can help teams review history and recover from mistakes.
+Inputs: Before using version control, identify user needs, constraints, existing code, and validation expectations.
+Evaluation: Review version control using correctness, maintainability, test coverage of behavior, and change risk.
+Risk review: A design involving version control should be reviewed for this risk: unclear requirements or tightly coupled code can make changes fragile.
+Safeguard: For version control, teams can use small interfaces, review changes, and automate focused tests.
+Design contract: State the responsibility of version control before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for version control.
+Correctness check: Compare the output of version control with an independent expected result.
+Performance check: Measure version control with realistic input sizes and record the environment.
+Capacity check: Estimate how version control behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving version control.
+Recovery plan: Decide how to restore a safe state after version control encounters a failure.
+Integration note: Document how version control exchanges information with neighboring components.
+Data quality: Confirm that records used by version control are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near version control.
+Privacy review: Collect only information needed for the purpose of version control.
+Reliability review: Identify dependencies that could interrupt version control and prepare alternatives.
+Maintenance note: Keep configuration and ownership for version control visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger version control failure.
+Documentation note: Record assumptions that affect how version control should be interpreted.
+Trade-off: Compare the benefits of version control with its operational cost and added complexity.
+Usability check: Explain the result of version control in terms that its intended users can understand.
+Monitoring plan: Track correctness, maintainability, test coverage of behavior, and change risk so changes in version control are noticed before they become incidents.
+Review question: Ask whether version control remains appropriate in this scenario: a student team divides a search application into clear responsibilities.
+Improvement idea: Use measured evidence to refine version control, rather than relying on guesswork.
+Team discussion: Explain how version control supports the wider goal of Software Engineering and Maintainable Projects.
+Study takeaway: version control works best when its purpose, limits, and evidence are understood.
+Core idea: testing strategy chooses checks at unit, integration, and user-flow levels.
+Purpose: testing strategy helps teams match effort to the impact of failure.
+Context: In Software Engineering and Maintainable Projects, testing strategy is used while teams understand requirements, design modules, implement changes, test, and maintain releases.
+Example context: a student team divides a search application into clear responsibilities. This illustrates how testing strategy can help teams match effort to the impact of failure.
+Inputs: Before using testing strategy, identify user needs, constraints, existing code, and validation expectations.
+Evaluation: Review testing strategy using correctness, maintainability, test coverage of behavior, and change risk.
+Risk review: A design involving testing strategy should be reviewed for this risk: unclear requirements or tightly coupled code can make changes fragile.
+Safeguard: For testing strategy, teams can use small interfaces, review changes, and automate focused tests.
+Design contract: State the responsibility of testing strategy before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for testing strategy.
+Correctness check: Compare the output of testing strategy with an independent expected result.
+Performance check: Measure testing strategy with realistic input sizes and record the environment.
+Capacity check: Estimate how testing strategy behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving testing strategy.
+Recovery plan: Decide how to restore a safe state after testing strategy encounters a failure.
+Integration note: Document how testing strategy exchanges information with neighboring components.
+Data quality: Confirm that records used by testing strategy are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near testing strategy.
+Privacy review: Collect only information needed for the purpose of testing strategy.
+Reliability review: Identify dependencies that could interrupt testing strategy and prepare alternatives.
+Maintenance note: Keep configuration and ownership for testing strategy visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger testing strategy failure.
+Documentation note: Record assumptions that affect how testing strategy should be interpreted.
+Trade-off: Compare the benefits of testing strategy with its operational cost and added complexity.
+Usability check: Explain the result of testing strategy in terms that its intended users can understand.
+Monitoring plan: Track correctness, maintainability, test coverage of behavior, and change risk so changes in testing strategy are noticed before they become incidents.
+Review question: Ask whether testing strategy remains appropriate in this scenario: a student team divides a search application into clear responsibilities.
+Improvement idea: Use measured evidence to refine testing strategy, rather than relying on guesswork.
+Team discussion: Explain how testing strategy supports the wider goal of Software Engineering and Maintainable Projects.
+Study takeaway: testing strategy works best when its purpose, limits, and evidence are understood.
+Core idea: code review examines proposed changes for correctness and clarity.
+Purpose: code review helps teams share knowledge and catch risky assumptions.
+Context: In Software Engineering and Maintainable Projects, code review is used while teams understand requirements, design modules, implement changes, test, and maintain releases.
+Example context: a student team divides a search application into clear responsibilities. This illustrates how code review can help teams share knowledge and catch risky assumptions.
+Inputs: Before using code review, identify user needs, constraints, existing code, and validation expectations.
+Evaluation: Review code review using correctness, maintainability, test coverage of behavior, and change risk.
+Risk review: A design involving code review should be reviewed for this risk: unclear requirements or tightly coupled code can make changes fragile.
+Safeguard: For code review, teams can use small interfaces, review changes, and automate focused tests.
+Design contract: State the responsibility of code review before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for code review.
+Correctness check: Compare the output of code review with an independent expected result.
+Performance check: Measure code review with realistic input sizes and record the environment.
+Capacity check: Estimate how code review behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving code review.
+Recovery plan: Decide how to restore a safe state after code review encounters a failure.
+Integration note: Document how code review exchanges information with neighboring components.
+Data quality: Confirm that records used by code review are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near code review.
+Privacy review: Collect only information needed for the purpose of code review.
+Reliability review: Identify dependencies that could interrupt code review and prepare alternatives.
+Maintenance note: Keep configuration and ownership for code review visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger code review failure.
+Documentation note: Record assumptions that affect how code review should be interpreted.
+Trade-off: Compare the benefits of code review with its operational cost and added complexity.
+Usability check: Explain the result of code review in terms that its intended users can understand.
+Monitoring plan: Track correctness, maintainability, test coverage of behavior, and change risk so changes in code review are noticed before they become incidents.
+Review question: Ask whether code review remains appropriate in this scenario: a student team divides a search application into clear responsibilities.
+Improvement idea: Use measured evidence to refine code review, rather than relying on guesswork.
+Team discussion: Explain how code review supports the wider goal of Software Engineering and Maintainable Projects.
+Study takeaway: code review works best when its purpose, limits, and evidence are understood.
+Core idea: continuous integration runs automated checks on proposed code changes.
+Purpose: continuous integration helps teams find regressions before release.
+Context: In Software Engineering and Maintainable Projects, continuous integration is used while teams understand requirements, design modules, implement changes, test, and maintain releases.
+Example context: a student team divides a search application into clear responsibilities. This illustrates how continuous integration can help teams find regressions before release.
+Inputs: Before using continuous integration, identify user needs, constraints, existing code, and validation expectations.
+Evaluation: Review continuous integration using correctness, maintainability, test coverage of behavior, and change risk.
+Risk review: A design involving continuous integration should be reviewed for this risk: unclear requirements or tightly coupled code can make changes fragile.
+Safeguard: For continuous integration, teams can use small interfaces, review changes, and automate focused tests.
+Design contract: State the responsibility of continuous integration before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for continuous integration.
+Correctness check: Compare the output of continuous integration with an independent expected result.
+Performance check: Measure continuous integration with realistic input sizes and record the environment.
+Capacity check: Estimate how continuous integration behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving continuous integration.
+Recovery plan: Decide how to restore a safe state after continuous integration encounters a failure.
+Integration note: Document how continuous integration exchanges information with neighboring components.
+Data quality: Confirm that records used by continuous integration are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near continuous integration.
+Privacy review: Collect only information needed for the purpose of continuous integration.
+Reliability review: Identify dependencies that could interrupt continuous integration and prepare alternatives.
+Maintenance note: Keep configuration and ownership for continuous integration visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger continuous integration failure.
+Documentation note: Record assumptions that affect how continuous integration should be interpreted.
+Trade-off: Compare the benefits of continuous integration with its operational cost and added complexity.
+Usability check: Explain the result of continuous integration in terms that its intended users can understand.
+Monitoring plan: Track correctness, maintainability, test coverage of behavior, and change risk so changes in continuous integration are noticed before they become incidents.
+Review question: Ask whether continuous integration remains appropriate in this scenario: a student team divides a search application into clear responsibilities.
+Improvement idea: Use measured evidence to refine continuous integration, rather than relying on guesswork.
+Team discussion: Explain how continuous integration supports the wider goal of Software Engineering and Maintainable Projects.
+Study takeaway: continuous integration works best when its purpose, limits, and evidence are understood.
+Core idea: technical debt describes future cost created by expedient design choices.
+Purpose: technical debt helps teams make trade-offs explicit and schedule improvements.
+Context: In Software Engineering and Maintainable Projects, technical debt is used while teams understand requirements, design modules, implement changes, test, and maintain releases.
+Example context: a student team divides a search application into clear responsibilities. This illustrates how technical debt can help teams make trade-offs explicit and schedule improvements.
+Inputs: Before using technical debt, identify user needs, constraints, existing code, and validation expectations.
+Evaluation: Review technical debt using correctness, maintainability, test coverage of behavior, and change risk.
+Risk review: A design involving technical debt should be reviewed for this risk: unclear requirements or tightly coupled code can make changes fragile.
+Safeguard: For technical debt, teams can use small interfaces, review changes, and automate focused tests.
+Design contract: State the responsibility of technical debt before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for technical debt.
+Correctness check: Compare the output of technical debt with an independent expected result.
+Performance check: Measure technical debt with realistic input sizes and record the environment.
+Capacity check: Estimate how technical debt behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving technical debt.
+Recovery plan: Decide how to restore a safe state after technical debt encounters a failure.
+Integration note: Document how technical debt exchanges information with neighboring components.
+Data quality: Confirm that records used by technical debt are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near technical debt.
+Privacy review: Collect only information needed for the purpose of technical debt.
+Reliability review: Identify dependencies that could interrupt technical debt and prepare alternatives.
+Maintenance note: Keep configuration and ownership for technical debt visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger technical debt failure.
+Documentation note: Record assumptions that affect how technical debt should be interpreted.
+Trade-off: Compare the benefits of technical debt with its operational cost and added complexity.
+Usability check: Explain the result of technical debt in terms that its intended users can understand.
+Monitoring plan: Track correctness, maintainability, test coverage of behavior, and change risk so changes in technical debt are noticed before they become incidents.
+Review question: Ask whether technical debt remains appropriate in this scenario: a student team divides a search application into clear responsibilities.
+Improvement idea: Use measured evidence to refine technical debt, rather than relying on guesswork.
+Team discussion: Explain how technical debt supports the wider goal of Software Engineering and Maintainable Projects.
+Study takeaway: technical debt works best when its purpose, limits, and evidence are understood.
+Core idea: release management coordinates versions, changes, and delivery.
+Purpose: release management helps teams make deployment repeatable and reversible.
+Context: In Software Engineering and Maintainable Projects, release management is used while teams understand requirements, design modules, implement changes, test, and maintain releases.
+Example context: a student team divides a search application into clear responsibilities. This illustrates how release management can help teams make deployment repeatable and reversible.
+Inputs: Before using release management, identify user needs, constraints, existing code, and validation expectations.
+Evaluation: Review release management using correctness, maintainability, test coverage of behavior, and change risk.
+Risk review: A design involving release management should be reviewed for this risk: unclear requirements or tightly coupled code can make changes fragile.
+Safeguard: For release management, teams can use small interfaces, review changes, and automate focused tests.
+Design contract: State the responsibility of release management before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for release management.
+Correctness check: Compare the output of release management with an independent expected result.
+Performance check: Measure release management with realistic input sizes and record the environment.
+Capacity check: Estimate how release management behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving release management.
+Recovery plan: Decide how to restore a safe state after release management encounters a failure.
+Integration note: Document how release management exchanges information with neighboring components.
+Data quality: Confirm that records used by release management are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near release management.
+Privacy review: Collect only information needed for the purpose of release management.
+Reliability review: Identify dependencies that could interrupt release management and prepare alternatives.
+Maintenance note: Keep configuration and ownership for release management visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger release management failure.
+Documentation note: Record assumptions that affect how release management should be interpreted.
+Trade-off: Compare the benefits of release management with its operational cost and added complexity.
+Usability check: Explain the result of release management in terms that its intended users can understand.
+Monitoring plan: Track correctness, maintainability, test coverage of behavior, and change risk so changes in release management are noticed before they become incidents.
+Review question: Ask whether release management remains appropriate in this scenario: a student team divides a search application into clear responsibilities.
+Improvement idea: Use measured evidence to refine release management, rather than relying on guesswork.
+Team discussion: Explain how release management supports the wider goal of Software Engineering and Maintainable Projects.
+Study takeaway: release management works best when its purpose, limits, and evidence are understood.
+Core idea: documentation records usage, decisions, and system boundaries.
+Purpose: documentation helps teams help new readers operate and extend the project.
+Context: In Software Engineering and Maintainable Projects, documentation is used while teams understand requirements, design modules, implement changes, test, and maintain releases.
+Example context: a student team divides a search application into clear responsibilities. This illustrates how documentation can help teams help new readers operate and extend the project.
+Inputs: Before using documentation, identify user needs, constraints, existing code, and validation expectations.
+Evaluation: Review documentation using correctness, maintainability, test coverage of behavior, and change risk.
+Risk review: A design involving documentation should be reviewed for this risk: unclear requirements or tightly coupled code can make changes fragile.
+Safeguard: For documentation, teams can use small interfaces, review changes, and automate focused tests.
+Design contract: State the responsibility of documentation before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for documentation.
+Correctness check: Compare the output of documentation with an independent expected result.
+Performance check: Measure documentation with realistic input sizes and record the environment.
+Capacity check: Estimate how documentation behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving documentation.
+Recovery plan: Decide how to restore a safe state after documentation encounters a failure.
+Integration note: Document how documentation exchanges information with neighboring components.
+Data quality: Confirm that records used by documentation are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near documentation.
+Privacy review: Collect only information needed for the purpose of documentation.
+Reliability review: Identify dependencies that could interrupt documentation and prepare alternatives.
+Maintenance note: Keep configuration and ownership for documentation visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger documentation failure.
+Documentation note: Record assumptions that affect how documentation should be interpreted.
+Trade-off: Compare the benefits of documentation with its operational cost and added complexity.
+Usability check: Explain the result of documentation in terms that its intended users can understand.
+Monitoring plan: Track correctness, maintainability, test coverage of behavior, and change risk so changes in documentation are noticed before they become incidents.
+Review question: Ask whether documentation remains appropriate in this scenario: a student team divides a search application into clear responsibilities.
+Improvement idea: Use measured evidence to refine documentation, rather than relying on guesswork.
+Team discussion: Explain how documentation supports the wider goal of Software Engineering and Maintainable Projects.
+Study takeaway: documentation works best when its purpose, limits, and evidence are understood.
+Core idea: maintenance keeps software useful as requirements and environments change.
+Purpose: maintenance helps teams monitor issues and prioritize sustainable fixes.
+Context: In Software Engineering and Maintainable Projects, maintenance is used while teams understand requirements, design modules, implement changes, test, and maintain releases.
+Example context: a student team divides a search application into clear responsibilities. This illustrates how maintenance can help teams monitor issues and prioritize sustainable fixes.
+Inputs: Before using maintenance, identify user needs, constraints, existing code, and validation expectations.
+Evaluation: Review maintenance using correctness, maintainability, test coverage of behavior, and change risk.
+Risk review: A design involving maintenance should be reviewed for this risk: unclear requirements or tightly coupled code can make changes fragile.
+Safeguard: For maintenance, teams can use small interfaces, review changes, and automate focused tests.
+Design contract: State the responsibility of maintenance before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for maintenance.
+Correctness check: Compare the output of maintenance with an independent expected result.
+Performance check: Measure maintenance with realistic input sizes and record the environment.
+Capacity check: Estimate how maintenance behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving maintenance.
+Recovery plan: Decide how to restore a safe state after maintenance encounters a failure.
+Integration note: Document how maintenance exchanges information with neighboring components.
+Data quality: Confirm that records used by maintenance are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near maintenance.
+Privacy review: Collect only information needed for the purpose of maintenance.
+Reliability review: Identify dependencies that could interrupt maintenance and prepare alternatives.
+Maintenance note: Keep configuration and ownership for maintenance visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger maintenance failure.
+Documentation note: Record assumptions that affect how maintenance should be interpreted.
+Trade-off: Compare the benefits of maintenance with its operational cost and added complexity.
+Usability check: Explain the result of maintenance in terms that its intended users can understand.
+Monitoring plan: Track correctness, maintainability, test coverage of behavior, and change risk so changes in maintenance are noticed before they become incidents.
+Review question: Ask whether maintenance remains appropriate in this scenario: a student team divides a search application into clear responsibilities.
+Improvement idea: Use measured evidence to refine maintenance, rather than relying on guesswork.
+Team discussion: Explain how maintenance supports the wider goal of Software Engineering and Maintainable Projects.
+Study takeaway: maintenance works best when its purpose, limits, and evidence are understood.

@@ -1,0 +1,303 @@
+Original study notes: Cybersecurity Fundamentals and Defensive Design
+Topic overview: Identify assets, reduce exposure, monitor activity, and recover from incidents.
+
+Core idea: threat modeling lists assets, trust boundaries, possible threats, and controls.
+Purpose: threat modeling helps teams prioritize defensive work using system context.
+Context: In Cybersecurity Fundamentals and Defensive Design, threat modeling is used while teams identify assets, reduce exposure, monitor activity, and recover from incidents.
+Example context: a small service protects user accounts and limits access to stored files. This illustrates how threat modeling can help teams prioritize defensive work using system context.
+Inputs: Before using threat modeling, identify assets, identities, trust boundaries, threats, and recovery needs.
+Evaluation: Review threat modeling using patch time, detection coverage, incident impact, and recovery readiness.
+Risk review: A design involving threat modeling should be reviewed for this risk: a missed weakness can expose accounts, systems, or private information.
+Safeguard: For threat modeling, teams can use least privilege, secure updates, monitoring, and tested recovery plans.
+Design contract: State the responsibility of threat modeling before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for threat modeling.
+Correctness check: Compare the output of threat modeling with an independent expected result.
+Performance check: Measure threat modeling with realistic input sizes and record the environment.
+Capacity check: Estimate how threat modeling behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving threat modeling.
+Recovery plan: Decide how to restore a safe state after threat modeling encounters a failure.
+Integration note: Document how threat modeling exchanges information with neighboring components.
+Data quality: Confirm that records used by threat modeling are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near threat modeling.
+Privacy review: Collect only information needed for the purpose of threat modeling.
+Reliability review: Identify dependencies that could interrupt threat modeling and prepare alternatives.
+Maintenance note: Keep configuration and ownership for threat modeling visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger threat modeling failure.
+Documentation note: Record assumptions that affect how threat modeling should be interpreted.
+Trade-off: Compare the benefits of threat modeling with its operational cost and added complexity.
+Usability check: Explain the result of threat modeling in terms that its intended users can understand.
+Monitoring plan: Track patch time, detection coverage, incident impact, and recovery readiness so changes in threat modeling are noticed before they become incidents.
+Review question: Ask whether threat modeling remains appropriate in this scenario: a small service protects user accounts and limits access to stored files.
+Improvement idea: Use measured evidence to refine threat modeling, rather than relying on guesswork.
+Team discussion: Explain how threat modeling supports the wider goal of Cybersecurity Fundamentals and Defensive Design.
+Study takeaway: threat modeling works best when its purpose, limits, and evidence are understood.
+Core idea: authentication checks evidence that a user or service is an expected identity.
+Purpose: authentication helps teams resist impersonation and protect account access.
+Context: In Cybersecurity Fundamentals and Defensive Design, authentication is used while teams identify assets, reduce exposure, monitor activity, and recover from incidents.
+Example context: a small service protects user accounts and limits access to stored files. This illustrates how authentication can help teams resist impersonation and protect account access.
+Inputs: Before using authentication, identify assets, identities, trust boundaries, threats, and recovery needs.
+Evaluation: Review authentication using patch time, detection coverage, incident impact, and recovery readiness.
+Risk review: A design involving authentication should be reviewed for this risk: a missed weakness can expose accounts, systems, or private information.
+Safeguard: For authentication, teams can use least privilege, secure updates, monitoring, and tested recovery plans.
+Design contract: State the responsibility of authentication before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for authentication.
+Correctness check: Compare the output of authentication with an independent expected result.
+Performance check: Measure authentication with realistic input sizes and record the environment.
+Capacity check: Estimate how authentication behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving authentication.
+Recovery plan: Decide how to restore a safe state after authentication encounters a failure.
+Integration note: Document how authentication exchanges information with neighboring components.
+Data quality: Confirm that records used by authentication are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near authentication.
+Privacy review: Collect only information needed for the purpose of authentication.
+Reliability review: Identify dependencies that could interrupt authentication and prepare alternatives.
+Maintenance note: Keep configuration and ownership for authentication visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger authentication failure.
+Documentation note: Record assumptions that affect how authentication should be interpreted.
+Trade-off: Compare the benefits of authentication with its operational cost and added complexity.
+Usability check: Explain the result of authentication in terms that its intended users can understand.
+Monitoring plan: Track patch time, detection coverage, incident impact, and recovery readiness so changes in authentication are noticed before they become incidents.
+Review question: Ask whether authentication remains appropriate in this scenario: a small service protects user accounts and limits access to stored files.
+Improvement idea: Use measured evidence to refine authentication, rather than relying on guesswork.
+Team discussion: Explain how authentication supports the wider goal of Cybersecurity Fundamentals and Defensive Design.
+Study takeaway: authentication works best when its purpose, limits, and evidence are understood.
+Core idea: authorization decides which actions an authenticated identity may perform.
+Purpose: authorization helps teams apply least privilege to data and operations.
+Context: In Cybersecurity Fundamentals and Defensive Design, authorization is used while teams identify assets, reduce exposure, monitor activity, and recover from incidents.
+Example context: a small service protects user accounts and limits access to stored files. This illustrates how authorization can help teams apply least privilege to data and operations.
+Inputs: Before using authorization, identify assets, identities, trust boundaries, threats, and recovery needs.
+Evaluation: Review authorization using patch time, detection coverage, incident impact, and recovery readiness.
+Risk review: A design involving authorization should be reviewed for this risk: a missed weakness can expose accounts, systems, or private information.
+Safeguard: For authorization, teams can use least privilege, secure updates, monitoring, and tested recovery plans.
+Design contract: State the responsibility of authorization before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for authorization.
+Correctness check: Compare the output of authorization with an independent expected result.
+Performance check: Measure authorization with realistic input sizes and record the environment.
+Capacity check: Estimate how authorization behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving authorization.
+Recovery plan: Decide how to restore a safe state after authorization encounters a failure.
+Integration note: Document how authorization exchanges information with neighboring components.
+Data quality: Confirm that records used by authorization are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near authorization.
+Privacy review: Collect only information needed for the purpose of authorization.
+Reliability review: Identify dependencies that could interrupt authorization and prepare alternatives.
+Maintenance note: Keep configuration and ownership for authorization visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger authorization failure.
+Documentation note: Record assumptions that affect how authorization should be interpreted.
+Trade-off: Compare the benefits of authorization with its operational cost and added complexity.
+Usability check: Explain the result of authorization in terms that its intended users can understand.
+Monitoring plan: Track patch time, detection coverage, incident impact, and recovery readiness so changes in authorization are noticed before they become incidents.
+Review question: Ask whether authorization remains appropriate in this scenario: a small service protects user accounts and limits access to stored files.
+Improvement idea: Use measured evidence to refine authorization, rather than relying on guesswork.
+Team discussion: Explain how authorization supports the wider goal of Cybersecurity Fundamentals and Defensive Design.
+Study takeaway: authorization works best when its purpose, limits, and evidence are understood.
+Core idea: encryption uses cryptographic methods to protect information confidentiality.
+Purpose: encryption helps teams select approved algorithms and manage keys safely.
+Context: In Cybersecurity Fundamentals and Defensive Design, encryption is used while teams identify assets, reduce exposure, monitor activity, and recover from incidents.
+Example context: a small service protects user accounts and limits access to stored files. This illustrates how encryption can help teams select approved algorithms and manage keys safely.
+Inputs: Before using encryption, identify assets, identities, trust boundaries, threats, and recovery needs.
+Evaluation: Review encryption using patch time, detection coverage, incident impact, and recovery readiness.
+Risk review: A design involving encryption should be reviewed for this risk: a missed weakness can expose accounts, systems, or private information.
+Safeguard: For encryption, teams can use least privilege, secure updates, monitoring, and tested recovery plans.
+Design contract: State the responsibility of encryption before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for encryption.
+Correctness check: Compare the output of encryption with an independent expected result.
+Performance check: Measure encryption with realistic input sizes and record the environment.
+Capacity check: Estimate how encryption behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving encryption.
+Recovery plan: Decide how to restore a safe state after encryption encounters a failure.
+Integration note: Document how encryption exchanges information with neighboring components.
+Data quality: Confirm that records used by encryption are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near encryption.
+Privacy review: Collect only information needed for the purpose of encryption.
+Reliability review: Identify dependencies that could interrupt encryption and prepare alternatives.
+Maintenance note: Keep configuration and ownership for encryption visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger encryption failure.
+Documentation note: Record assumptions that affect how encryption should be interpreted.
+Trade-off: Compare the benefits of encryption with its operational cost and added complexity.
+Usability check: Explain the result of encryption in terms that its intended users can understand.
+Monitoring plan: Track patch time, detection coverage, incident impact, and recovery readiness so changes in encryption are noticed before they become incidents.
+Review question: Ask whether encryption remains appropriate in this scenario: a small service protects user accounts and limits access to stored files.
+Improvement idea: Use measured evidence to refine encryption, rather than relying on guesswork.
+Team discussion: Explain how encryption supports the wider goal of Cybersecurity Fundamentals and Defensive Design.
+Study takeaway: encryption works best when its purpose, limits, and evidence are understood.
+Core idea: secure configuration sets services and devices to reduce unnecessary exposure.
+Purpose: secure configuration helps teams disable unused functions and review defaults.
+Context: In Cybersecurity Fundamentals and Defensive Design, secure configuration is used while teams identify assets, reduce exposure, monitor activity, and recover from incidents.
+Example context: a small service protects user accounts and limits access to stored files. This illustrates how secure configuration can help teams disable unused functions and review defaults.
+Inputs: Before using secure configuration, identify assets, identities, trust boundaries, threats, and recovery needs.
+Evaluation: Review secure configuration using patch time, detection coverage, incident impact, and recovery readiness.
+Risk review: A design involving secure configuration should be reviewed for this risk: a missed weakness can expose accounts, systems, or private information.
+Safeguard: For secure configuration, teams can use least privilege, secure updates, monitoring, and tested recovery plans.
+Design contract: State the responsibility of secure configuration before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for secure configuration.
+Correctness check: Compare the output of secure configuration with an independent expected result.
+Performance check: Measure secure configuration with realistic input sizes and record the environment.
+Capacity check: Estimate how secure configuration behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving secure configuration.
+Recovery plan: Decide how to restore a safe state after secure configuration encounters a failure.
+Integration note: Document how secure configuration exchanges information with neighboring components.
+Data quality: Confirm that records used by secure configuration are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near secure configuration.
+Privacy review: Collect only information needed for the purpose of secure configuration.
+Reliability review: Identify dependencies that could interrupt secure configuration and prepare alternatives.
+Maintenance note: Keep configuration and ownership for secure configuration visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger secure configuration failure.
+Documentation note: Record assumptions that affect how secure configuration should be interpreted.
+Trade-off: Compare the benefits of secure configuration with its operational cost and added complexity.
+Usability check: Explain the result of secure configuration in terms that its intended users can understand.
+Monitoring plan: Track patch time, detection coverage, incident impact, and recovery readiness so changes in secure configuration are noticed before they become incidents.
+Review question: Ask whether secure configuration remains appropriate in this scenario: a small service protects user accounts and limits access to stored files.
+Improvement idea: Use measured evidence to refine secure configuration, rather than relying on guesswork.
+Team discussion: Explain how secure configuration supports the wider goal of Cybersecurity Fundamentals and Defensive Design.
+Study takeaway: secure configuration works best when its purpose, limits, and evidence are understood.
+Core idea: software updates replace vulnerable or unsupported components with maintained versions.
+Purpose: software updates helps teams plan patching and verify compatibility.
+Context: In Cybersecurity Fundamentals and Defensive Design, software updates is used while teams identify assets, reduce exposure, monitor activity, and recover from incidents.
+Example context: a small service protects user accounts and limits access to stored files. This illustrates how software updates can help teams plan patching and verify compatibility.
+Inputs: Before using software updates, identify assets, identities, trust boundaries, threats, and recovery needs.
+Evaluation: Review software updates using patch time, detection coverage, incident impact, and recovery readiness.
+Risk review: A design involving software updates should be reviewed for this risk: a missed weakness can expose accounts, systems, or private information.
+Safeguard: For software updates, teams can use least privilege, secure updates, monitoring, and tested recovery plans.
+Design contract: State the responsibility of software updates before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for software updates.
+Correctness check: Compare the output of software updates with an independent expected result.
+Performance check: Measure software updates with realistic input sizes and record the environment.
+Capacity check: Estimate how software updates behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving software updates.
+Recovery plan: Decide how to restore a safe state after software updates encounters a failure.
+Integration note: Document how software updates exchanges information with neighboring components.
+Data quality: Confirm that records used by software updates are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near software updates.
+Privacy review: Collect only information needed for the purpose of software updates.
+Reliability review: Identify dependencies that could interrupt software updates and prepare alternatives.
+Maintenance note: Keep configuration and ownership for software updates visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger software updates failure.
+Documentation note: Record assumptions that affect how software updates should be interpreted.
+Trade-off: Compare the benefits of software updates with its operational cost and added complexity.
+Usability check: Explain the result of software updates in terms that its intended users can understand.
+Monitoring plan: Track patch time, detection coverage, incident impact, and recovery readiness so changes in software updates are noticed before they become incidents.
+Review question: Ask whether software updates remains appropriate in this scenario: a small service protects user accounts and limits access to stored files.
+Improvement idea: Use measured evidence to refine software updates, rather than relying on guesswork.
+Team discussion: Explain how software updates supports the wider goal of Cybersecurity Fundamentals and Defensive Design.
+Study takeaway: software updates works best when its purpose, limits, and evidence are understood.
+Core idea: logging and detection collects signals that help identify suspicious or faulty activity.
+Purpose: logging and detection helps teams protect logs and define response ownership.
+Context: In Cybersecurity Fundamentals and Defensive Design, logging and detection is used while teams identify assets, reduce exposure, monitor activity, and recover from incidents.
+Example context: a small service protects user accounts and limits access to stored files. This illustrates how logging and detection can help teams protect logs and define response ownership.
+Inputs: Before using logging and detection, identify assets, identities, trust boundaries, threats, and recovery needs.
+Evaluation: Review logging and detection using patch time, detection coverage, incident impact, and recovery readiness.
+Risk review: A design involving logging and detection should be reviewed for this risk: a missed weakness can expose accounts, systems, or private information.
+Safeguard: For logging and detection, teams can use least privilege, secure updates, monitoring, and tested recovery plans.
+Design contract: State the responsibility of logging and detection before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for logging and detection.
+Correctness check: Compare the output of logging and detection with an independent expected result.
+Performance check: Measure logging and detection with realistic input sizes and record the environment.
+Capacity check: Estimate how logging and detection behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving logging and detection.
+Recovery plan: Decide how to restore a safe state after logging and detection encounters a failure.
+Integration note: Document how logging and detection exchanges information with neighboring components.
+Data quality: Confirm that records used by logging and detection are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near logging and detection.
+Privacy review: Collect only information needed for the purpose of logging and detection.
+Reliability review: Identify dependencies that could interrupt logging and detection and prepare alternatives.
+Maintenance note: Keep configuration and ownership for logging and detection visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger logging and detection failure.
+Documentation note: Record assumptions that affect how logging and detection should be interpreted.
+Trade-off: Compare the benefits of logging and detection with its operational cost and added complexity.
+Usability check: Explain the result of logging and detection in terms that its intended users can understand.
+Monitoring plan: Track patch time, detection coverage, incident impact, and recovery readiness so changes in logging and detection are noticed before they become incidents.
+Review question: Ask whether logging and detection remains appropriate in this scenario: a small service protects user accounts and limits access to stored files.
+Improvement idea: Use measured evidence to refine logging and detection, rather than relying on guesswork.
+Team discussion: Explain how logging and detection supports the wider goal of Cybersecurity Fundamentals and Defensive Design.
+Study takeaway: logging and detection works best when its purpose, limits, and evidence are understood.
+Core idea: backup recovery keeps restorable copies and procedures for service disruption.
+Purpose: backup recovery helps teams test restoration and isolate backup access.
+Context: In Cybersecurity Fundamentals and Defensive Design, backup recovery is used while teams identify assets, reduce exposure, monitor activity, and recover from incidents.
+Example context: a small service protects user accounts and limits access to stored files. This illustrates how backup recovery can help teams test restoration and isolate backup access.
+Inputs: Before using backup recovery, identify assets, identities, trust boundaries, threats, and recovery needs.
+Evaluation: Review backup recovery using patch time, detection coverage, incident impact, and recovery readiness.
+Risk review: A design involving backup recovery should be reviewed for this risk: a missed weakness can expose accounts, systems, or private information.
+Safeguard: For backup recovery, teams can use least privilege, secure updates, monitoring, and tested recovery plans.
+Design contract: State the responsibility of backup recovery before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for backup recovery.
+Correctness check: Compare the output of backup recovery with an independent expected result.
+Performance check: Measure backup recovery with realistic input sizes and record the environment.
+Capacity check: Estimate how backup recovery behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving backup recovery.
+Recovery plan: Decide how to restore a safe state after backup recovery encounters a failure.
+Integration note: Document how backup recovery exchanges information with neighboring components.
+Data quality: Confirm that records used by backup recovery are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near backup recovery.
+Privacy review: Collect only information needed for the purpose of backup recovery.
+Reliability review: Identify dependencies that could interrupt backup recovery and prepare alternatives.
+Maintenance note: Keep configuration and ownership for backup recovery visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger backup recovery failure.
+Documentation note: Record assumptions that affect how backup recovery should be interpreted.
+Trade-off: Compare the benefits of backup recovery with its operational cost and added complexity.
+Usability check: Explain the result of backup recovery in terms that its intended users can understand.
+Monitoring plan: Track patch time, detection coverage, incident impact, and recovery readiness so changes in backup recovery are noticed before they become incidents.
+Review question: Ask whether backup recovery remains appropriate in this scenario: a small service protects user accounts and limits access to stored files.
+Improvement idea: Use measured evidence to refine backup recovery, rather than relying on guesswork.
+Team discussion: Explain how backup recovery supports the wider goal of Cybersecurity Fundamentals and Defensive Design.
+Study takeaway: backup recovery works best when its purpose, limits, and evidence are understood.
+Core idea: incident response coordinates containment, investigation, communication, and recovery.
+Purpose: incident response helps teams prepare roles before an event occurs.
+Context: In Cybersecurity Fundamentals and Defensive Design, incident response is used while teams identify assets, reduce exposure, monitor activity, and recover from incidents.
+Example context: a small service protects user accounts and limits access to stored files. This illustrates how incident response can help teams prepare roles before an event occurs.
+Inputs: Before using incident response, identify assets, identities, trust boundaries, threats, and recovery needs.
+Evaluation: Review incident response using patch time, detection coverage, incident impact, and recovery readiness.
+Risk review: A design involving incident response should be reviewed for this risk: a missed weakness can expose accounts, systems, or private information.
+Safeguard: For incident response, teams can use least privilege, secure updates, monitoring, and tested recovery plans.
+Design contract: State the responsibility of incident response before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for incident response.
+Correctness check: Compare the output of incident response with an independent expected result.
+Performance check: Measure incident response with realistic input sizes and record the environment.
+Capacity check: Estimate how incident response behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving incident response.
+Recovery plan: Decide how to restore a safe state after incident response encounters a failure.
+Integration note: Document how incident response exchanges information with neighboring components.
+Data quality: Confirm that records used by incident response are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near incident response.
+Privacy review: Collect only information needed for the purpose of incident response.
+Reliability review: Identify dependencies that could interrupt incident response and prepare alternatives.
+Maintenance note: Keep configuration and ownership for incident response visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger incident response failure.
+Documentation note: Record assumptions that affect how incident response should be interpreted.
+Trade-off: Compare the benefits of incident response with its operational cost and added complexity.
+Usability check: Explain the result of incident response in terms that its intended users can understand.
+Monitoring plan: Track patch time, detection coverage, incident impact, and recovery readiness so changes in incident response are noticed before they become incidents.
+Review question: Ask whether incident response remains appropriate in this scenario: a small service protects user accounts and limits access to stored files.
+Improvement idea: Use measured evidence to refine incident response, rather than relying on guesswork.
+Team discussion: Explain how incident response supports the wider goal of Cybersecurity Fundamentals and Defensive Design.
+Study takeaway: incident response works best when its purpose, limits, and evidence are understood.
+Core idea: security education helps people recognize risk and follow safe procedures.
+Purpose: security education helps teams design usable guidance instead of relying on blame.
+Context: In Cybersecurity Fundamentals and Defensive Design, security education is used while teams identify assets, reduce exposure, monitor activity, and recover from incidents.
+Example context: a small service protects user accounts and limits access to stored files. This illustrates how security education can help teams design usable guidance instead of relying on blame.
+Inputs: Before using security education, identify assets, identities, trust boundaries, threats, and recovery needs.
+Evaluation: Review security education using patch time, detection coverage, incident impact, and recovery readiness.
+Risk review: A design involving security education should be reviewed for this risk: a missed weakness can expose accounts, systems, or private information.
+Safeguard: For security education, teams can use least privilege, secure updates, monitoring, and tested recovery plans.
+Design contract: State the responsibility of security education before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for security education.
+Correctness check: Compare the output of security education with an independent expected result.
+Performance check: Measure security education with realistic input sizes and record the environment.
+Capacity check: Estimate how security education behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving security education.
+Recovery plan: Decide how to restore a safe state after security education encounters a failure.
+Integration note: Document how security education exchanges information with neighboring components.
+Data quality: Confirm that records used by security education are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near security education.
+Privacy review: Collect only information needed for the purpose of security education.
+Reliability review: Identify dependencies that could interrupt security education and prepare alternatives.
+Maintenance note: Keep configuration and ownership for security education visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger security education failure.
+Documentation note: Record assumptions that affect how security education should be interpreted.
+Trade-off: Compare the benefits of security education with its operational cost and added complexity.
+Usability check: Explain the result of security education in terms that its intended users can understand.
+Monitoring plan: Track patch time, detection coverage, incident impact, and recovery readiness so changes in security education are noticed before they become incidents.
+Review question: Ask whether security education remains appropriate in this scenario: a small service protects user accounts and limits access to stored files.
+Improvement idea: Use measured evidence to refine security education, rather than relying on guesswork.
+Team discussion: Explain how security education supports the wider goal of Cybersecurity Fundamentals and Defensive Design.
+Study takeaway: security education works best when its purpose, limits, and evidence are understood.

@@ -1,0 +1,303 @@
+Original study notes: Distributed Systems and Reliable Services
+Topic overview: Split work across machines, communicate over networks, detect failures, and coordinate state.
+
+Core idea: remote procedure calls let one service request work from another over a network.
+Purpose: remote procedure calls helps teams define timeouts and failure responses.
+Context: In Distributed Systems and Reliable Services, remote procedure calls is used while teams split work across machines, communicate over networks, detect failures, and coordinate state.
+Example context: several service instances process requests while a node becomes unavailable. This illustrates how remote procedure calls can help teams define timeouts and failure responses.
+Inputs: Before using remote procedure calls, identify messages, replicas, service state, network delays, and failure assumptions.
+Evaluation: Review remote procedure calls using availability, consistency, latency, recovery time, and operational cost.
+Risk review: A design involving remote procedure calls should be reviewed for this risk: partial failure can leave components with different views of system state.
+Safeguard: For remote procedure calls, teams can design retries, idempotency, monitoring, and tested recovery behavior.
+Design contract: State the responsibility of remote procedure calls before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for remote procedure calls.
+Correctness check: Compare the output of remote procedure calls with an independent expected result.
+Performance check: Measure remote procedure calls with realistic input sizes and record the environment.
+Capacity check: Estimate how remote procedure calls behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving remote procedure calls.
+Recovery plan: Decide how to restore a safe state after remote procedure calls encounters a failure.
+Integration note: Document how remote procedure calls exchanges information with neighboring components.
+Data quality: Confirm that records used by remote procedure calls are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near remote procedure calls.
+Privacy review: Collect only information needed for the purpose of remote procedure calls.
+Reliability review: Identify dependencies that could interrupt remote procedure calls and prepare alternatives.
+Maintenance note: Keep configuration and ownership for remote procedure calls visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger remote procedure calls failure.
+Documentation note: Record assumptions that affect how remote procedure calls should be interpreted.
+Trade-off: Compare the benefits of remote procedure calls with its operational cost and added complexity.
+Usability check: Explain the result of remote procedure calls in terms that its intended users can understand.
+Monitoring plan: Track availability, consistency, latency, recovery time, and operational cost so changes in remote procedure calls are noticed before they become incidents.
+Review question: Ask whether remote procedure calls remains appropriate in this scenario: several service instances process requests while a node becomes unavailable.
+Improvement idea: Use measured evidence to refine remote procedure calls, rather than relying on guesswork.
+Team discussion: Explain how remote procedure calls supports the wider goal of Distributed Systems and Reliable Services.
+Study takeaway: remote procedure calls works best when its purpose, limits, and evidence are understood.
+Core idea: replication keeps copies of data or services on multiple nodes.
+Purpose: replication helps teams improve availability while managing consistency.
+Context: In Distributed Systems and Reliable Services, replication is used while teams split work across machines, communicate over networks, detect failures, and coordinate state.
+Example context: several service instances process requests while a node becomes unavailable. This illustrates how replication can help teams improve availability while managing consistency.
+Inputs: Before using replication, identify messages, replicas, service state, network delays, and failure assumptions.
+Evaluation: Review replication using availability, consistency, latency, recovery time, and operational cost.
+Risk review: A design involving replication should be reviewed for this risk: partial failure can leave components with different views of system state.
+Safeguard: For replication, teams can design retries, idempotency, monitoring, and tested recovery behavior.
+Design contract: State the responsibility of replication before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for replication.
+Correctness check: Compare the output of replication with an independent expected result.
+Performance check: Measure replication with realistic input sizes and record the environment.
+Capacity check: Estimate how replication behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving replication.
+Recovery plan: Decide how to restore a safe state after replication encounters a failure.
+Integration note: Document how replication exchanges information with neighboring components.
+Data quality: Confirm that records used by replication are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near replication.
+Privacy review: Collect only information needed for the purpose of replication.
+Reliability review: Identify dependencies that could interrupt replication and prepare alternatives.
+Maintenance note: Keep configuration and ownership for replication visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger replication failure.
+Documentation note: Record assumptions that affect how replication should be interpreted.
+Trade-off: Compare the benefits of replication with its operational cost and added complexity.
+Usability check: Explain the result of replication in terms that its intended users can understand.
+Monitoring plan: Track availability, consistency, latency, recovery time, and operational cost so changes in replication are noticed before they become incidents.
+Review question: Ask whether replication remains appropriate in this scenario: several service instances process requests while a node becomes unavailable.
+Improvement idea: Use measured evidence to refine replication, rather than relying on guesswork.
+Team discussion: Explain how replication supports the wider goal of Distributed Systems and Reliable Services.
+Study takeaway: replication works best when its purpose, limits, and evidence are understood.
+Core idea: consensus helps distributed participants agree on selected state or decisions.
+Purpose: consensus helps teams state assumptions about membership and failures.
+Context: In Distributed Systems and Reliable Services, consensus is used while teams split work across machines, communicate over networks, detect failures, and coordinate state.
+Example context: several service instances process requests while a node becomes unavailable. This illustrates how consensus can help teams state assumptions about membership and failures.
+Inputs: Before using consensus, identify messages, replicas, service state, network delays, and failure assumptions.
+Evaluation: Review consensus using availability, consistency, latency, recovery time, and operational cost.
+Risk review: A design involving consensus should be reviewed for this risk: partial failure can leave components with different views of system state.
+Safeguard: For consensus, teams can design retries, idempotency, monitoring, and tested recovery behavior.
+Design contract: State the responsibility of consensus before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for consensus.
+Correctness check: Compare the output of consensus with an independent expected result.
+Performance check: Measure consensus with realistic input sizes and record the environment.
+Capacity check: Estimate how consensus behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving consensus.
+Recovery plan: Decide how to restore a safe state after consensus encounters a failure.
+Integration note: Document how consensus exchanges information with neighboring components.
+Data quality: Confirm that records used by consensus are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near consensus.
+Privacy review: Collect only information needed for the purpose of consensus.
+Reliability review: Identify dependencies that could interrupt consensus and prepare alternatives.
+Maintenance note: Keep configuration and ownership for consensus visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger consensus failure.
+Documentation note: Record assumptions that affect how consensus should be interpreted.
+Trade-off: Compare the benefits of consensus with its operational cost and added complexity.
+Usability check: Explain the result of consensus in terms that its intended users can understand.
+Monitoring plan: Track availability, consistency, latency, recovery time, and operational cost so changes in consensus are noticed before they become incidents.
+Review question: Ask whether consensus remains appropriate in this scenario: several service instances process requests while a node becomes unavailable.
+Improvement idea: Use measured evidence to refine consensus, rather than relying on guesswork.
+Team discussion: Explain how consensus supports the wider goal of Distributed Systems and Reliable Services.
+Study takeaway: consensus works best when its purpose, limits, and evidence are understood.
+Core idea: partitioning divides data or workload among multiple nodes.
+Purpose: partitioning helps teams choose placement and handle uneven demand.
+Context: In Distributed Systems and Reliable Services, partitioning is used while teams split work across machines, communicate over networks, detect failures, and coordinate state.
+Example context: several service instances process requests while a node becomes unavailable. This illustrates how partitioning can help teams choose placement and handle uneven demand.
+Inputs: Before using partitioning, identify messages, replicas, service state, network delays, and failure assumptions.
+Evaluation: Review partitioning using availability, consistency, latency, recovery time, and operational cost.
+Risk review: A design involving partitioning should be reviewed for this risk: partial failure can leave components with different views of system state.
+Safeguard: For partitioning, teams can design retries, idempotency, monitoring, and tested recovery behavior.
+Design contract: State the responsibility of partitioning before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for partitioning.
+Correctness check: Compare the output of partitioning with an independent expected result.
+Performance check: Measure partitioning with realistic input sizes and record the environment.
+Capacity check: Estimate how partitioning behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving partitioning.
+Recovery plan: Decide how to restore a safe state after partitioning encounters a failure.
+Integration note: Document how partitioning exchanges information with neighboring components.
+Data quality: Confirm that records used by partitioning are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near partitioning.
+Privacy review: Collect only information needed for the purpose of partitioning.
+Reliability review: Identify dependencies that could interrupt partitioning and prepare alternatives.
+Maintenance note: Keep configuration and ownership for partitioning visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger partitioning failure.
+Documentation note: Record assumptions that affect how partitioning should be interpreted.
+Trade-off: Compare the benefits of partitioning with its operational cost and added complexity.
+Usability check: Explain the result of partitioning in terms that its intended users can understand.
+Monitoring plan: Track availability, consistency, latency, recovery time, and operational cost so changes in partitioning are noticed before they become incidents.
+Review question: Ask whether partitioning remains appropriate in this scenario: several service instances process requests while a node becomes unavailable.
+Improvement idea: Use measured evidence to refine partitioning, rather than relying on guesswork.
+Team discussion: Explain how partitioning supports the wider goal of Distributed Systems and Reliable Services.
+Study takeaway: partitioning works best when its purpose, limits, and evidence are understood.
+Core idea: message queues store work for asynchronous processing by consumers.
+Purpose: message queues helps teams separate request timing from background work.
+Context: In Distributed Systems and Reliable Services, message queues is used while teams split work across machines, communicate over networks, detect failures, and coordinate state.
+Example context: several service instances process requests while a node becomes unavailable. This illustrates how message queues can help teams separate request timing from background work.
+Inputs: Before using message queues, identify messages, replicas, service state, network delays, and failure assumptions.
+Evaluation: Review message queues using availability, consistency, latency, recovery time, and operational cost.
+Risk review: A design involving message queues should be reviewed for this risk: partial failure can leave components with different views of system state.
+Safeguard: For message queues, teams can design retries, idempotency, monitoring, and tested recovery behavior.
+Design contract: State the responsibility of message queues before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for message queues.
+Correctness check: Compare the output of message queues with an independent expected result.
+Performance check: Measure message queues with realistic input sizes and record the environment.
+Capacity check: Estimate how message queues behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving message queues.
+Recovery plan: Decide how to restore a safe state after message queues encounters a failure.
+Integration note: Document how message queues exchanges information with neighboring components.
+Data quality: Confirm that records used by message queues are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near message queues.
+Privacy review: Collect only information needed for the purpose of message queues.
+Reliability review: Identify dependencies that could interrupt message queues and prepare alternatives.
+Maintenance note: Keep configuration and ownership for message queues visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger message queues failure.
+Documentation note: Record assumptions that affect how message queues should be interpreted.
+Trade-off: Compare the benefits of message queues with its operational cost and added complexity.
+Usability check: Explain the result of message queues in terms that its intended users can understand.
+Monitoring plan: Track availability, consistency, latency, recovery time, and operational cost so changes in message queues are noticed before they become incidents.
+Review question: Ask whether message queues remains appropriate in this scenario: several service instances process requests while a node becomes unavailable.
+Improvement idea: Use measured evidence to refine message queues, rather than relying on guesswork.
+Team discussion: Explain how message queues supports the wider goal of Distributed Systems and Reliable Services.
+Study takeaway: message queues works best when its purpose, limits, and evidence are understood.
+Core idea: idempotency makes repeated equivalent operations safe to apply.
+Purpose: idempotency helps teams avoid duplicate effects after retries.
+Context: In Distributed Systems and Reliable Services, idempotency is used while teams split work across machines, communicate over networks, detect failures, and coordinate state.
+Example context: several service instances process requests while a node becomes unavailable. This illustrates how idempotency can help teams avoid duplicate effects after retries.
+Inputs: Before using idempotency, identify messages, replicas, service state, network delays, and failure assumptions.
+Evaluation: Review idempotency using availability, consistency, latency, recovery time, and operational cost.
+Risk review: A design involving idempotency should be reviewed for this risk: partial failure can leave components with different views of system state.
+Safeguard: For idempotency, teams can design retries, idempotency, monitoring, and tested recovery behavior.
+Design contract: State the responsibility of idempotency before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for idempotency.
+Correctness check: Compare the output of idempotency with an independent expected result.
+Performance check: Measure idempotency with realistic input sizes and record the environment.
+Capacity check: Estimate how idempotency behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving idempotency.
+Recovery plan: Decide how to restore a safe state after idempotency encounters a failure.
+Integration note: Document how idempotency exchanges information with neighboring components.
+Data quality: Confirm that records used by idempotency are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near idempotency.
+Privacy review: Collect only information needed for the purpose of idempotency.
+Reliability review: Identify dependencies that could interrupt idempotency and prepare alternatives.
+Maintenance note: Keep configuration and ownership for idempotency visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger idempotency failure.
+Documentation note: Record assumptions that affect how idempotency should be interpreted.
+Trade-off: Compare the benefits of idempotency with its operational cost and added complexity.
+Usability check: Explain the result of idempotency in terms that its intended users can understand.
+Monitoring plan: Track availability, consistency, latency, recovery time, and operational cost so changes in idempotency are noticed before they become incidents.
+Review question: Ask whether idempotency remains appropriate in this scenario: several service instances process requests while a node becomes unavailable.
+Improvement idea: Use measured evidence to refine idempotency, rather than relying on guesswork.
+Team discussion: Explain how idempotency supports the wider goal of Distributed Systems and Reliable Services.
+Study takeaway: idempotency works best when its purpose, limits, and evidence are understood.
+Core idea: timeouts and retries bound waiting and repeat selected failed requests.
+Purpose: timeouts and retries helps teams use backoff and avoid amplifying overload.
+Context: In Distributed Systems and Reliable Services, timeouts and retries is used while teams split work across machines, communicate over networks, detect failures, and coordinate state.
+Example context: several service instances process requests while a node becomes unavailable. This illustrates how timeouts and retries can help teams use backoff and avoid amplifying overload.
+Inputs: Before using timeouts and retries, identify messages, replicas, service state, network delays, and failure assumptions.
+Evaluation: Review timeouts and retries using availability, consistency, latency, recovery time, and operational cost.
+Risk review: A design involving timeouts and retries should be reviewed for this risk: partial failure can leave components with different views of system state.
+Safeguard: For timeouts and retries, teams can design retries, idempotency, monitoring, and tested recovery behavior.
+Design contract: State the responsibility of timeouts and retries before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for timeouts and retries.
+Correctness check: Compare the output of timeouts and retries with an independent expected result.
+Performance check: Measure timeouts and retries with realistic input sizes and record the environment.
+Capacity check: Estimate how timeouts and retries behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving timeouts and retries.
+Recovery plan: Decide how to restore a safe state after timeouts and retries encounters a failure.
+Integration note: Document how timeouts and retries exchanges information with neighboring components.
+Data quality: Confirm that records used by timeouts and retries are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near timeouts and retries.
+Privacy review: Collect only information needed for the purpose of timeouts and retries.
+Reliability review: Identify dependencies that could interrupt timeouts and retries and prepare alternatives.
+Maintenance note: Keep configuration and ownership for timeouts and retries visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger timeouts and retries failure.
+Documentation note: Record assumptions that affect how timeouts and retries should be interpreted.
+Trade-off: Compare the benefits of timeouts and retries with its operational cost and added complexity.
+Usability check: Explain the result of timeouts and retries in terms that its intended users can understand.
+Monitoring plan: Track availability, consistency, latency, recovery time, and operational cost so changes in timeouts and retries are noticed before they become incidents.
+Review question: Ask whether timeouts and retries remains appropriate in this scenario: several service instances process requests while a node becomes unavailable.
+Improvement idea: Use measured evidence to refine timeouts and retries, rather than relying on guesswork.
+Team discussion: Explain how timeouts and retries supports the wider goal of Distributed Systems and Reliable Services.
+Study takeaway: timeouts and retries works best when its purpose, limits, and evidence are understood.
+Core idea: consistency models describe when updates become visible to readers.
+Purpose: consistency models helps teams match guarantees to user expectations.
+Context: In Distributed Systems and Reliable Services, consistency models is used while teams split work across machines, communicate over networks, detect failures, and coordinate state.
+Example context: several service instances process requests while a node becomes unavailable. This illustrates how consistency models can help teams match guarantees to user expectations.
+Inputs: Before using consistency models, identify messages, replicas, service state, network delays, and failure assumptions.
+Evaluation: Review consistency models using availability, consistency, latency, recovery time, and operational cost.
+Risk review: A design involving consistency models should be reviewed for this risk: partial failure can leave components with different views of system state.
+Safeguard: For consistency models, teams can design retries, idempotency, monitoring, and tested recovery behavior.
+Design contract: State the responsibility of consistency models before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for consistency models.
+Correctness check: Compare the output of consistency models with an independent expected result.
+Performance check: Measure consistency models with realistic input sizes and record the environment.
+Capacity check: Estimate how consistency models behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving consistency models.
+Recovery plan: Decide how to restore a safe state after consistency models encounters a failure.
+Integration note: Document how consistency models exchanges information with neighboring components.
+Data quality: Confirm that records used by consistency models are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near consistency models.
+Privacy review: Collect only information needed for the purpose of consistency models.
+Reliability review: Identify dependencies that could interrupt consistency models and prepare alternatives.
+Maintenance note: Keep configuration and ownership for consistency models visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger consistency models failure.
+Documentation note: Record assumptions that affect how consistency models should be interpreted.
+Trade-off: Compare the benefits of consistency models with its operational cost and added complexity.
+Usability check: Explain the result of consistency models in terms that its intended users can understand.
+Monitoring plan: Track availability, consistency, latency, recovery time, and operational cost so changes in consistency models are noticed before they become incidents.
+Review question: Ask whether consistency models remains appropriate in this scenario: several service instances process requests while a node becomes unavailable.
+Improvement idea: Use measured evidence to refine consistency models, rather than relying on guesswork.
+Team discussion: Explain how consistency models supports the wider goal of Distributed Systems and Reliable Services.
+Study takeaway: consistency models works best when its purpose, limits, and evidence are understood.
+Core idea: service discovery lets components locate available service instances.
+Purpose: service discovery helps teams handle changing addresses and health.
+Context: In Distributed Systems and Reliable Services, service discovery is used while teams split work across machines, communicate over networks, detect failures, and coordinate state.
+Example context: several service instances process requests while a node becomes unavailable. This illustrates how service discovery can help teams handle changing addresses and health.
+Inputs: Before using service discovery, identify messages, replicas, service state, network delays, and failure assumptions.
+Evaluation: Review service discovery using availability, consistency, latency, recovery time, and operational cost.
+Risk review: A design involving service discovery should be reviewed for this risk: partial failure can leave components with different views of system state.
+Safeguard: For service discovery, teams can design retries, idempotency, monitoring, and tested recovery behavior.
+Design contract: State the responsibility of service discovery before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for service discovery.
+Correctness check: Compare the output of service discovery with an independent expected result.
+Performance check: Measure service discovery with realistic input sizes and record the environment.
+Capacity check: Estimate how service discovery behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving service discovery.
+Recovery plan: Decide how to restore a safe state after service discovery encounters a failure.
+Integration note: Document how service discovery exchanges information with neighboring components.
+Data quality: Confirm that records used by service discovery are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near service discovery.
+Privacy review: Collect only information needed for the purpose of service discovery.
+Reliability review: Identify dependencies that could interrupt service discovery and prepare alternatives.
+Maintenance note: Keep configuration and ownership for service discovery visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger service discovery failure.
+Documentation note: Record assumptions that affect how service discovery should be interpreted.
+Trade-off: Compare the benefits of service discovery with its operational cost and added complexity.
+Usability check: Explain the result of service discovery in terms that its intended users can understand.
+Monitoring plan: Track availability, consistency, latency, recovery time, and operational cost so changes in service discovery are noticed before they become incidents.
+Review question: Ask whether service discovery remains appropriate in this scenario: several service instances process requests while a node becomes unavailable.
+Improvement idea: Use measured evidence to refine service discovery, rather than relying on guesswork.
+Team discussion: Explain how service discovery supports the wider goal of Distributed Systems and Reliable Services.
+Study takeaway: service discovery works best when its purpose, limits, and evidence are understood.
+Core idea: disaster recovery restores service and data after severe disruption.
+Purpose: disaster recovery helps teams practice recovery objectives and procedures.
+Context: In Distributed Systems and Reliable Services, disaster recovery is used while teams split work across machines, communicate over networks, detect failures, and coordinate state.
+Example context: several service instances process requests while a node becomes unavailable. This illustrates how disaster recovery can help teams practice recovery objectives and procedures.
+Inputs: Before using disaster recovery, identify messages, replicas, service state, network delays, and failure assumptions.
+Evaluation: Review disaster recovery using availability, consistency, latency, recovery time, and operational cost.
+Risk review: A design involving disaster recovery should be reviewed for this risk: partial failure can leave components with different views of system state.
+Safeguard: For disaster recovery, teams can design retries, idempotency, monitoring, and tested recovery behavior.
+Design contract: State the responsibility of disaster recovery before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for disaster recovery.
+Correctness check: Compare the output of disaster recovery with an independent expected result.
+Performance check: Measure disaster recovery with realistic input sizes and record the environment.
+Capacity check: Estimate how disaster recovery behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving disaster recovery.
+Recovery plan: Decide how to restore a safe state after disaster recovery encounters a failure.
+Integration note: Document how disaster recovery exchanges information with neighboring components.
+Data quality: Confirm that records used by disaster recovery are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near disaster recovery.
+Privacy review: Collect only information needed for the purpose of disaster recovery.
+Reliability review: Identify dependencies that could interrupt disaster recovery and prepare alternatives.
+Maintenance note: Keep configuration and ownership for disaster recovery visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger disaster recovery failure.
+Documentation note: Record assumptions that affect how disaster recovery should be interpreted.
+Trade-off: Compare the benefits of disaster recovery with its operational cost and added complexity.
+Usability check: Explain the result of disaster recovery in terms that its intended users can understand.
+Monitoring plan: Track availability, consistency, latency, recovery time, and operational cost so changes in disaster recovery are noticed before they become incidents.
+Review question: Ask whether disaster recovery remains appropriate in this scenario: several service instances process requests while a node becomes unavailable.
+Improvement idea: Use measured evidence to refine disaster recovery, rather than relying on guesswork.
+Team discussion: Explain how disaster recovery supports the wider goal of Distributed Systems and Reliable Services.
+Study takeaway: disaster recovery works best when its purpose, limits, and evidence are understood.

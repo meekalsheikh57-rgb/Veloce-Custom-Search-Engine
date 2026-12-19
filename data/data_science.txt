@@ -1,0 +1,303 @@
+Original study notes: Data Science and Responsible Analysis
+Topic overview: Ask a question, inspect data, choose a method, validate results, and communicate limits.
+
+Core idea: data collection gathers observations according to a defined process.
+Purpose: data collection helps teams record who or what is represented and missing.
+Context: In Data Science and Responsible Analysis, data collection is used while teams ask a question, inspect data, choose a method, validate results, and communicate limits.
+Example context: an analyst studies trends in anonymized course completion records. This illustrates how data collection can help teams record who or what is represented and missing.
+Inputs: Before using data collection, identify measurements, collection context, definitions, and analysis questions.
+Evaluation: Review data collection using data quality, uncertainty, predictive error, and decision usefulness.
+Risk review: A design involving data collection should be reviewed for this risk: biased samples or leakage can make a result misleading.
+Safeguard: For data collection, teams can document provenance, separate evaluation data, and report uncertainty.
+Design contract: State the responsibility of data collection before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for data collection.
+Correctness check: Compare the output of data collection with an independent expected result.
+Performance check: Measure data collection with realistic input sizes and record the environment.
+Capacity check: Estimate how data collection behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving data collection.
+Recovery plan: Decide how to restore a safe state after data collection encounters a failure.
+Integration note: Document how data collection exchanges information with neighboring components.
+Data quality: Confirm that records used by data collection are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near data collection.
+Privacy review: Collect only information needed for the purpose of data collection.
+Reliability review: Identify dependencies that could interrupt data collection and prepare alternatives.
+Maintenance note: Keep configuration and ownership for data collection visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger data collection failure.
+Documentation note: Record assumptions that affect how data collection should be interpreted.
+Trade-off: Compare the benefits of data collection with its operational cost and added complexity.
+Usability check: Explain the result of data collection in terms that its intended users can understand.
+Monitoring plan: Track data quality, uncertainty, predictive error, and decision usefulness so changes in data collection are noticed before they become incidents.
+Review question: Ask whether data collection remains appropriate in this scenario: an analyst studies trends in anonymized course completion records.
+Improvement idea: Use measured evidence to refine data collection, rather than relying on guesswork.
+Team discussion: Explain how data collection supports the wider goal of Data Science and Responsible Analysis.
+Study takeaway: data collection works best when its purpose, limits, and evidence are understood.
+Core idea: data cleaning identifies inconsistent, incomplete, or invalid values.
+Purpose: data cleaning helps teams preserve original data and document corrections.
+Context: In Data Science and Responsible Analysis, data cleaning is used while teams ask a question, inspect data, choose a method, validate results, and communicate limits.
+Example context: an analyst studies trends in anonymized course completion records. This illustrates how data cleaning can help teams preserve original data and document corrections.
+Inputs: Before using data cleaning, identify measurements, collection context, definitions, and analysis questions.
+Evaluation: Review data cleaning using data quality, uncertainty, predictive error, and decision usefulness.
+Risk review: A design involving data cleaning should be reviewed for this risk: biased samples or leakage can make a result misleading.
+Safeguard: For data cleaning, teams can document provenance, separate evaluation data, and report uncertainty.
+Design contract: State the responsibility of data cleaning before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for data cleaning.
+Correctness check: Compare the output of data cleaning with an independent expected result.
+Performance check: Measure data cleaning with realistic input sizes and record the environment.
+Capacity check: Estimate how data cleaning behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving data cleaning.
+Recovery plan: Decide how to restore a safe state after data cleaning encounters a failure.
+Integration note: Document how data cleaning exchanges information with neighboring components.
+Data quality: Confirm that records used by data cleaning are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near data cleaning.
+Privacy review: Collect only information needed for the purpose of data cleaning.
+Reliability review: Identify dependencies that could interrupt data cleaning and prepare alternatives.
+Maintenance note: Keep configuration and ownership for data cleaning visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger data cleaning failure.
+Documentation note: Record assumptions that affect how data cleaning should be interpreted.
+Trade-off: Compare the benefits of data cleaning with its operational cost and added complexity.
+Usability check: Explain the result of data cleaning in terms that its intended users can understand.
+Monitoring plan: Track data quality, uncertainty, predictive error, and decision usefulness so changes in data cleaning are noticed before they become incidents.
+Review question: Ask whether data cleaning remains appropriate in this scenario: an analyst studies trends in anonymized course completion records.
+Improvement idea: Use measured evidence to refine data cleaning, rather than relying on guesswork.
+Team discussion: Explain how data cleaning supports the wider goal of Data Science and Responsible Analysis.
+Study takeaway: data cleaning works best when its purpose, limits, and evidence are understood.
+Core idea: exploratory analysis summarizes distributions and relationships before modeling.
+Purpose: exploratory analysis helps teams form hypotheses without treating patterns as proof.
+Context: In Data Science and Responsible Analysis, exploratory analysis is used while teams ask a question, inspect data, choose a method, validate results, and communicate limits.
+Example context: an analyst studies trends in anonymized course completion records. This illustrates how exploratory analysis can help teams form hypotheses without treating patterns as proof.
+Inputs: Before using exploratory analysis, identify measurements, collection context, definitions, and analysis questions.
+Evaluation: Review exploratory analysis using data quality, uncertainty, predictive error, and decision usefulness.
+Risk review: A design involving exploratory analysis should be reviewed for this risk: biased samples or leakage can make a result misleading.
+Safeguard: For exploratory analysis, teams can document provenance, separate evaluation data, and report uncertainty.
+Design contract: State the responsibility of exploratory analysis before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for exploratory analysis.
+Correctness check: Compare the output of exploratory analysis with an independent expected result.
+Performance check: Measure exploratory analysis with realistic input sizes and record the environment.
+Capacity check: Estimate how exploratory analysis behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving exploratory analysis.
+Recovery plan: Decide how to restore a safe state after exploratory analysis encounters a failure.
+Integration note: Document how exploratory analysis exchanges information with neighboring components.
+Data quality: Confirm that records used by exploratory analysis are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near exploratory analysis.
+Privacy review: Collect only information needed for the purpose of exploratory analysis.
+Reliability review: Identify dependencies that could interrupt exploratory analysis and prepare alternatives.
+Maintenance note: Keep configuration and ownership for exploratory analysis visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger exploratory analysis failure.
+Documentation note: Record assumptions that affect how exploratory analysis should be interpreted.
+Trade-off: Compare the benefits of exploratory analysis with its operational cost and added complexity.
+Usability check: Explain the result of exploratory analysis in terms that its intended users can understand.
+Monitoring plan: Track data quality, uncertainty, predictive error, and decision usefulness so changes in exploratory analysis are noticed before they become incidents.
+Review question: Ask whether exploratory analysis remains appropriate in this scenario: an analyst studies trends in anonymized course completion records.
+Improvement idea: Use measured evidence to refine exploratory analysis, rather than relying on guesswork.
+Team discussion: Explain how exploratory analysis supports the wider goal of Data Science and Responsible Analysis.
+Study takeaway: exploratory analysis works best when its purpose, limits, and evidence are understood.
+Core idea: feature design constructs useful variables from available observations.
+Purpose: feature design helps teams avoid leaking future information into a prediction.
+Context: In Data Science and Responsible Analysis, feature design is used while teams ask a question, inspect data, choose a method, validate results, and communicate limits.
+Example context: an analyst studies trends in anonymized course completion records. This illustrates how feature design can help teams avoid leaking future information into a prediction.
+Inputs: Before using feature design, identify measurements, collection context, definitions, and analysis questions.
+Evaluation: Review feature design using data quality, uncertainty, predictive error, and decision usefulness.
+Risk review: A design involving feature design should be reviewed for this risk: biased samples or leakage can make a result misleading.
+Safeguard: For feature design, teams can document provenance, separate evaluation data, and report uncertainty.
+Design contract: State the responsibility of feature design before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for feature design.
+Correctness check: Compare the output of feature design with an independent expected result.
+Performance check: Measure feature design with realistic input sizes and record the environment.
+Capacity check: Estimate how feature design behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving feature design.
+Recovery plan: Decide how to restore a safe state after feature design encounters a failure.
+Integration note: Document how feature design exchanges information with neighboring components.
+Data quality: Confirm that records used by feature design are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near feature design.
+Privacy review: Collect only information needed for the purpose of feature design.
+Reliability review: Identify dependencies that could interrupt feature design and prepare alternatives.
+Maintenance note: Keep configuration and ownership for feature design visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger feature design failure.
+Documentation note: Record assumptions that affect how feature design should be interpreted.
+Trade-off: Compare the benefits of feature design with its operational cost and added complexity.
+Usability check: Explain the result of feature design in terms that its intended users can understand.
+Monitoring plan: Track data quality, uncertainty, predictive error, and decision usefulness so changes in feature design are noticed before they become incidents.
+Review question: Ask whether feature design remains appropriate in this scenario: an analyst studies trends in anonymized course completion records.
+Improvement idea: Use measured evidence to refine feature design, rather than relying on guesswork.
+Team discussion: Explain how feature design supports the wider goal of Data Science and Responsible Analysis.
+Study takeaway: feature design works best when its purpose, limits, and evidence are understood.
+Core idea: statistical inference estimates patterns while accounting for sampling uncertainty.
+Purpose: statistical inference helps teams distinguish evidence from certainty.
+Context: In Data Science and Responsible Analysis, statistical inference is used while teams ask a question, inspect data, choose a method, validate results, and communicate limits.
+Example context: an analyst studies trends in anonymized course completion records. This illustrates how statistical inference can help teams distinguish evidence from certainty.
+Inputs: Before using statistical inference, identify measurements, collection context, definitions, and analysis questions.
+Evaluation: Review statistical inference using data quality, uncertainty, predictive error, and decision usefulness.
+Risk review: A design involving statistical inference should be reviewed for this risk: biased samples or leakage can make a result misleading.
+Safeguard: For statistical inference, teams can document provenance, separate evaluation data, and report uncertainty.
+Design contract: State the responsibility of statistical inference before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for statistical inference.
+Correctness check: Compare the output of statistical inference with an independent expected result.
+Performance check: Measure statistical inference with realistic input sizes and record the environment.
+Capacity check: Estimate how statistical inference behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving statistical inference.
+Recovery plan: Decide how to restore a safe state after statistical inference encounters a failure.
+Integration note: Document how statistical inference exchanges information with neighboring components.
+Data quality: Confirm that records used by statistical inference are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near statistical inference.
+Privacy review: Collect only information needed for the purpose of statistical inference.
+Reliability review: Identify dependencies that could interrupt statistical inference and prepare alternatives.
+Maintenance note: Keep configuration and ownership for statistical inference visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger statistical inference failure.
+Documentation note: Record assumptions that affect how statistical inference should be interpreted.
+Trade-off: Compare the benefits of statistical inference with its operational cost and added complexity.
+Usability check: Explain the result of statistical inference in terms that its intended users can understand.
+Monitoring plan: Track data quality, uncertainty, predictive error, and decision usefulness so changes in statistical inference are noticed before they become incidents.
+Review question: Ask whether statistical inference remains appropriate in this scenario: an analyst studies trends in anonymized course completion records.
+Improvement idea: Use measured evidence to refine statistical inference, rather than relying on guesswork.
+Team discussion: Explain how statistical inference supports the wider goal of Data Science and Responsible Analysis.
+Study takeaway: statistical inference works best when its purpose, limits, and evidence are understood.
+Core idea: model validation evaluates a model on data not used to fit it.
+Purpose: model validation helps teams measure likely performance on new cases.
+Context: In Data Science and Responsible Analysis, model validation is used while teams ask a question, inspect data, choose a method, validate results, and communicate limits.
+Example context: an analyst studies trends in anonymized course completion records. This illustrates how model validation can help teams measure likely performance on new cases.
+Inputs: Before using model validation, identify measurements, collection context, definitions, and analysis questions.
+Evaluation: Review model validation using data quality, uncertainty, predictive error, and decision usefulness.
+Risk review: A design involving model validation should be reviewed for this risk: biased samples or leakage can make a result misleading.
+Safeguard: For model validation, teams can document provenance, separate evaluation data, and report uncertainty.
+Design contract: State the responsibility of model validation before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for model validation.
+Correctness check: Compare the output of model validation with an independent expected result.
+Performance check: Measure model validation with realistic input sizes and record the environment.
+Capacity check: Estimate how model validation behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving model validation.
+Recovery plan: Decide how to restore a safe state after model validation encounters a failure.
+Integration note: Document how model validation exchanges information with neighboring components.
+Data quality: Confirm that records used by model validation are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near model validation.
+Privacy review: Collect only information needed for the purpose of model validation.
+Reliability review: Identify dependencies that could interrupt model validation and prepare alternatives.
+Maintenance note: Keep configuration and ownership for model validation visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger model validation failure.
+Documentation note: Record assumptions that affect how model validation should be interpreted.
+Trade-off: Compare the benefits of model validation with its operational cost and added complexity.
+Usability check: Explain the result of model validation in terms that its intended users can understand.
+Monitoring plan: Track data quality, uncertainty, predictive error, and decision usefulness so changes in model validation are noticed before they become incidents.
+Review question: Ask whether model validation remains appropriate in this scenario: an analyst studies trends in anonymized course completion records.
+Improvement idea: Use measured evidence to refine model validation, rather than relying on guesswork.
+Team discussion: Explain how model validation supports the wider goal of Data Science and Responsible Analysis.
+Study takeaway: model validation works best when its purpose, limits, and evidence are understood.
+Core idea: visualization uses visual encodings to communicate data patterns.
+Purpose: visualization helps teams label units, uncertainty, and relevant context.
+Context: In Data Science and Responsible Analysis, visualization is used while teams ask a question, inspect data, choose a method, validate results, and communicate limits.
+Example context: an analyst studies trends in anonymized course completion records. This illustrates how visualization can help teams label units, uncertainty, and relevant context.
+Inputs: Before using visualization, identify measurements, collection context, definitions, and analysis questions.
+Evaluation: Review visualization using data quality, uncertainty, predictive error, and decision usefulness.
+Risk review: A design involving visualization should be reviewed for this risk: biased samples or leakage can make a result misleading.
+Safeguard: For visualization, teams can document provenance, separate evaluation data, and report uncertainty.
+Design contract: State the responsibility of visualization before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for visualization.
+Correctness check: Compare the output of visualization with an independent expected result.
+Performance check: Measure visualization with realistic input sizes and record the environment.
+Capacity check: Estimate how visualization behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving visualization.
+Recovery plan: Decide how to restore a safe state after visualization encounters a failure.
+Integration note: Document how visualization exchanges information with neighboring components.
+Data quality: Confirm that records used by visualization are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near visualization.
+Privacy review: Collect only information needed for the purpose of visualization.
+Reliability review: Identify dependencies that could interrupt visualization and prepare alternatives.
+Maintenance note: Keep configuration and ownership for visualization visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger visualization failure.
+Documentation note: Record assumptions that affect how visualization should be interpreted.
+Trade-off: Compare the benefits of visualization with its operational cost and added complexity.
+Usability check: Explain the result of visualization in terms that its intended users can understand.
+Monitoring plan: Track data quality, uncertainty, predictive error, and decision usefulness so changes in visualization are noticed before they become incidents.
+Review question: Ask whether visualization remains appropriate in this scenario: an analyst studies trends in anonymized course completion records.
+Improvement idea: Use measured evidence to refine visualization, rather than relying on guesswork.
+Team discussion: Explain how visualization supports the wider goal of Data Science and Responsible Analysis.
+Study takeaway: visualization works best when its purpose, limits, and evidence are understood.
+Core idea: reproducibility preserves the data, code, and choices needed to repeat an analysis.
+Purpose: reproducibility helps teams record versions and transformation steps.
+Context: In Data Science and Responsible Analysis, reproducibility is used while teams ask a question, inspect data, choose a method, validate results, and communicate limits.
+Example context: an analyst studies trends in anonymized course completion records. This illustrates how reproducibility can help teams record versions and transformation steps.
+Inputs: Before using reproducibility, identify measurements, collection context, definitions, and analysis questions.
+Evaluation: Review reproducibility using data quality, uncertainty, predictive error, and decision usefulness.
+Risk review: A design involving reproducibility should be reviewed for this risk: biased samples or leakage can make a result misleading.
+Safeguard: For reproducibility, teams can document provenance, separate evaluation data, and report uncertainty.
+Design contract: State the responsibility of reproducibility before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for reproducibility.
+Correctness check: Compare the output of reproducibility with an independent expected result.
+Performance check: Measure reproducibility with realistic input sizes and record the environment.
+Capacity check: Estimate how reproducibility behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving reproducibility.
+Recovery plan: Decide how to restore a safe state after reproducibility encounters a failure.
+Integration note: Document how reproducibility exchanges information with neighboring components.
+Data quality: Confirm that records used by reproducibility are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near reproducibility.
+Privacy review: Collect only information needed for the purpose of reproducibility.
+Reliability review: Identify dependencies that could interrupt reproducibility and prepare alternatives.
+Maintenance note: Keep configuration and ownership for reproducibility visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger reproducibility failure.
+Documentation note: Record assumptions that affect how reproducibility should be interpreted.
+Trade-off: Compare the benefits of reproducibility with its operational cost and added complexity.
+Usability check: Explain the result of reproducibility in terms that its intended users can understand.
+Monitoring plan: Track data quality, uncertainty, predictive error, and decision usefulness so changes in reproducibility are noticed before they become incidents.
+Review question: Ask whether reproducibility remains appropriate in this scenario: an analyst studies trends in anonymized course completion records.
+Improvement idea: Use measured evidence to refine reproducibility, rather than relying on guesswork.
+Team discussion: Explain how reproducibility supports the wider goal of Data Science and Responsible Analysis.
+Study takeaway: reproducibility works best when its purpose, limits, and evidence are understood.
+Core idea: privacy limits exposure of information about identifiable people.
+Purpose: privacy helps teams minimize data and restrict access.
+Context: In Data Science and Responsible Analysis, privacy is used while teams ask a question, inspect data, choose a method, validate results, and communicate limits.
+Example context: an analyst studies trends in anonymized course completion records. This illustrates how privacy can help teams minimize data and restrict access.
+Inputs: Before using privacy, identify measurements, collection context, definitions, and analysis questions.
+Evaluation: Review privacy using data quality, uncertainty, predictive error, and decision usefulness.
+Risk review: A design involving privacy should be reviewed for this risk: biased samples or leakage can make a result misleading.
+Safeguard: For privacy, teams can document provenance, separate evaluation data, and report uncertainty.
+Design contract: State the responsibility of privacy before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for privacy.
+Correctness check: Compare the output of privacy with an independent expected result.
+Performance check: Measure privacy with realistic input sizes and record the environment.
+Capacity check: Estimate how privacy behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving privacy.
+Recovery plan: Decide how to restore a safe state after privacy encounters a failure.
+Integration note: Document how privacy exchanges information with neighboring components.
+Data quality: Confirm that records used by privacy are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near privacy.
+Privacy review: Collect only information needed for the purpose of privacy.
+Reliability review: Identify dependencies that could interrupt privacy and prepare alternatives.
+Maintenance note: Keep configuration and ownership for privacy visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger privacy failure.
+Documentation note: Record assumptions that affect how privacy should be interpreted.
+Trade-off: Compare the benefits of privacy with its operational cost and added complexity.
+Usability check: Explain the result of privacy in terms that its intended users can understand.
+Monitoring plan: Track data quality, uncertainty, predictive error, and decision usefulness so changes in privacy are noticed before they become incidents.
+Review question: Ask whether privacy remains appropriate in this scenario: an analyst studies trends in anonymized course completion records.
+Improvement idea: Use measured evidence to refine privacy, rather than relying on guesswork.
+Team discussion: Explain how privacy supports the wider goal of Data Science and Responsible Analysis.
+Study takeaway: privacy works best when its purpose, limits, and evidence are understood.
+Core idea: communication explains findings, limitations, and implications to an audience.
+Purpose: communication helps teams avoid overstating what a model establishes.
+Context: In Data Science and Responsible Analysis, communication is used while teams ask a question, inspect data, choose a method, validate results, and communicate limits.
+Example context: an analyst studies trends in anonymized course completion records. This illustrates how communication can help teams avoid overstating what a model establishes.
+Inputs: Before using communication, identify measurements, collection context, definitions, and analysis questions.
+Evaluation: Review communication using data quality, uncertainty, predictive error, and decision usefulness.
+Risk review: A design involving communication should be reviewed for this risk: biased samples or leakage can make a result misleading.
+Safeguard: For communication, teams can document provenance, separate evaluation data, and report uncertainty.
+Design contract: State the responsibility of communication before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for communication.
+Correctness check: Compare the output of communication with an independent expected result.
+Performance check: Measure communication with realistic input sizes and record the environment.
+Capacity check: Estimate how communication behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving communication.
+Recovery plan: Decide how to restore a safe state after communication encounters a failure.
+Integration note: Document how communication exchanges information with neighboring components.
+Data quality: Confirm that records used by communication are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near communication.
+Privacy review: Collect only information needed for the purpose of communication.
+Reliability review: Identify dependencies that could interrupt communication and prepare alternatives.
+Maintenance note: Keep configuration and ownership for communication visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger communication failure.
+Documentation note: Record assumptions that affect how communication should be interpreted.
+Trade-off: Compare the benefits of communication with its operational cost and added complexity.
+Usability check: Explain the result of communication in terms that its intended users can understand.
+Monitoring plan: Track data quality, uncertainty, predictive error, and decision usefulness so changes in communication are noticed before they become incidents.
+Review question: Ask whether communication remains appropriate in this scenario: an analyst studies trends in anonymized course completion records.
+Improvement idea: Use measured evidence to refine communication, rather than relying on guesswork.
+Team discussion: Explain how communication supports the wider goal of Data Science and Responsible Analysis.
+Study takeaway: communication works best when its purpose, limits, and evidence are understood.

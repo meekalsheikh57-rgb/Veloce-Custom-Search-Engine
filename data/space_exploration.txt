@@ -1,0 +1,303 @@
+Original study notes: Space Exploration Technologies
+Topic overview: Design a mission, launch hardware, communicate across distance, and interpret measurements.
+
+Core idea: launch vehicles provide the thrust needed to move payloads beyond Earth's atmosphere.
+Purpose: launch vehicles helps teams match payload mass and trajectory to available capacity.
+Context: In Space Exploration Technologies, launch vehicles is used while teams design a mission, launch hardware, communicate across distance, and interpret measurements.
+Example context: a robotic spacecraft surveys a distant planet and returns scientific observations. This illustrates how launch vehicles can help teams match payload mass and trajectory to available capacity.
+Inputs: Before using launch vehicles, identify mission goals, orbit conditions, power limits, and communication windows.
+Evaluation: Review launch vehicles using navigation accuracy, instrument quality, power margin, and returned data.
+Risk review: A design involving launch vehicles should be reviewed for this risk: radiation, extreme temperature, communication delay, or component failure.
+Safeguard: For launch vehicles, teams can use redundancy, fault-tolerant software, and realistic mission simulations.
+Design contract: State the responsibility of launch vehicles before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for launch vehicles.
+Correctness check: Compare the output of launch vehicles with an independent expected result.
+Performance check: Measure launch vehicles with realistic input sizes and record the environment.
+Capacity check: Estimate how launch vehicles behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving launch vehicles.
+Recovery plan: Decide how to restore a safe state after launch vehicles encounters a failure.
+Integration note: Document how launch vehicles exchanges information with neighboring components.
+Data quality: Confirm that records used by launch vehicles are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near launch vehicles.
+Privacy review: Collect only information needed for the purpose of launch vehicles.
+Reliability review: Identify dependencies that could interrupt launch vehicles and prepare alternatives.
+Maintenance note: Keep configuration and ownership for launch vehicles visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger launch vehicles failure.
+Documentation note: Record assumptions that affect how launch vehicles should be interpreted.
+Trade-off: Compare the benefits of launch vehicles with its operational cost and added complexity.
+Usability check: Explain the result of launch vehicles in terms that its intended users can understand.
+Monitoring plan: Track navigation accuracy, instrument quality, power margin, and returned data so changes in launch vehicles are noticed before they become incidents.
+Review question: Ask whether launch vehicles remains appropriate in this scenario: a robotic spacecraft surveys a distant planet and returns scientific observations.
+Improvement idea: Use measured evidence to refine launch vehicles, rather than relying on guesswork.
+Team discussion: Explain how launch vehicles supports the wider goal of Space Exploration Technologies.
+Study takeaway: launch vehicles works best when its purpose, limits, and evidence are understood.
+Core idea: orbital mechanics predicts motion under gravity and planned maneuvers.
+Purpose: orbital mechanics helps teams choose useful orbits and safe transfer paths.
+Context: In Space Exploration Technologies, orbital mechanics is used while teams design a mission, launch hardware, communicate across distance, and interpret measurements.
+Example context: a robotic spacecraft surveys a distant planet and returns scientific observations. This illustrates how orbital mechanics can help teams choose useful orbits and safe transfer paths.
+Inputs: Before using orbital mechanics, identify mission goals, orbit conditions, power limits, and communication windows.
+Evaluation: Review orbital mechanics using navigation accuracy, instrument quality, power margin, and returned data.
+Risk review: A design involving orbital mechanics should be reviewed for this risk: radiation, extreme temperature, communication delay, or component failure.
+Safeguard: For orbital mechanics, teams can use redundancy, fault-tolerant software, and realistic mission simulations.
+Design contract: State the responsibility of orbital mechanics before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for orbital mechanics.
+Correctness check: Compare the output of orbital mechanics with an independent expected result.
+Performance check: Measure orbital mechanics with realistic input sizes and record the environment.
+Capacity check: Estimate how orbital mechanics behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving orbital mechanics.
+Recovery plan: Decide how to restore a safe state after orbital mechanics encounters a failure.
+Integration note: Document how orbital mechanics exchanges information with neighboring components.
+Data quality: Confirm that records used by orbital mechanics are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near orbital mechanics.
+Privacy review: Collect only information needed for the purpose of orbital mechanics.
+Reliability review: Identify dependencies that could interrupt orbital mechanics and prepare alternatives.
+Maintenance note: Keep configuration and ownership for orbital mechanics visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger orbital mechanics failure.
+Documentation note: Record assumptions that affect how orbital mechanics should be interpreted.
+Trade-off: Compare the benefits of orbital mechanics with its operational cost and added complexity.
+Usability check: Explain the result of orbital mechanics in terms that its intended users can understand.
+Monitoring plan: Track navigation accuracy, instrument quality, power margin, and returned data so changes in orbital mechanics are noticed before they become incidents.
+Review question: Ask whether orbital mechanics remains appropriate in this scenario: a robotic spacecraft surveys a distant planet and returns scientific observations.
+Improvement idea: Use measured evidence to refine orbital mechanics, rather than relying on guesswork.
+Team discussion: Explain how orbital mechanics supports the wider goal of Space Exploration Technologies.
+Study takeaway: orbital mechanics works best when its purpose, limits, and evidence are understood.
+Core idea: satellites carry instruments or communication equipment in orbit.
+Purpose: satellites helps teams collect observations and relay information.
+Context: In Space Exploration Technologies, satellites is used while teams design a mission, launch hardware, communicate across distance, and interpret measurements.
+Example context: a robotic spacecraft surveys a distant planet and returns scientific observations. This illustrates how satellites can help teams collect observations and relay information.
+Inputs: Before using satellites, identify mission goals, orbit conditions, power limits, and communication windows.
+Evaluation: Review satellites using navigation accuracy, instrument quality, power margin, and returned data.
+Risk review: A design involving satellites should be reviewed for this risk: radiation, extreme temperature, communication delay, or component failure.
+Safeguard: For satellites, teams can use redundancy, fault-tolerant software, and realistic mission simulations.
+Design contract: State the responsibility of satellites before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for satellites.
+Correctness check: Compare the output of satellites with an independent expected result.
+Performance check: Measure satellites with realistic input sizes and record the environment.
+Capacity check: Estimate how satellites behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving satellites.
+Recovery plan: Decide how to restore a safe state after satellites encounters a failure.
+Integration note: Document how satellites exchanges information with neighboring components.
+Data quality: Confirm that records used by satellites are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near satellites.
+Privacy review: Collect only information needed for the purpose of satellites.
+Reliability review: Identify dependencies that could interrupt satellites and prepare alternatives.
+Maintenance note: Keep configuration and ownership for satellites visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger satellites failure.
+Documentation note: Record assumptions that affect how satellites should be interpreted.
+Trade-off: Compare the benefits of satellites with its operational cost and added complexity.
+Usability check: Explain the result of satellites in terms that its intended users can understand.
+Monitoring plan: Track navigation accuracy, instrument quality, power margin, and returned data so changes in satellites are noticed before they become incidents.
+Review question: Ask whether satellites remains appropriate in this scenario: a robotic spacecraft surveys a distant planet and returns scientific observations.
+Improvement idea: Use measured evidence to refine satellites, rather than relying on guesswork.
+Team discussion: Explain how satellites supports the wider goal of Space Exploration Technologies.
+Study takeaway: satellites works best when its purpose, limits, and evidence are understood.
+Core idea: spacecraft power supplies energy through solar arrays, batteries, or other sources.
+Purpose: spacecraft power helps teams schedule instruments within energy limits.
+Context: In Space Exploration Technologies, spacecraft power is used while teams design a mission, launch hardware, communicate across distance, and interpret measurements.
+Example context: a robotic spacecraft surveys a distant planet and returns scientific observations. This illustrates how spacecraft power can help teams schedule instruments within energy limits.
+Inputs: Before using spacecraft power, identify mission goals, orbit conditions, power limits, and communication windows.
+Evaluation: Review spacecraft power using navigation accuracy, instrument quality, power margin, and returned data.
+Risk review: A design involving spacecraft power should be reviewed for this risk: radiation, extreme temperature, communication delay, or component failure.
+Safeguard: For spacecraft power, teams can use redundancy, fault-tolerant software, and realistic mission simulations.
+Design contract: State the responsibility of spacecraft power before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for spacecraft power.
+Correctness check: Compare the output of spacecraft power with an independent expected result.
+Performance check: Measure spacecraft power with realistic input sizes and record the environment.
+Capacity check: Estimate how spacecraft power behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving spacecraft power.
+Recovery plan: Decide how to restore a safe state after spacecraft power encounters a failure.
+Integration note: Document how spacecraft power exchanges information with neighboring components.
+Data quality: Confirm that records used by spacecraft power are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near spacecraft power.
+Privacy review: Collect only information needed for the purpose of spacecraft power.
+Reliability review: Identify dependencies that could interrupt spacecraft power and prepare alternatives.
+Maintenance note: Keep configuration and ownership for spacecraft power visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger spacecraft power failure.
+Documentation note: Record assumptions that affect how spacecraft power should be interpreted.
+Trade-off: Compare the benefits of spacecraft power with its operational cost and added complexity.
+Usability check: Explain the result of spacecraft power in terms that its intended users can understand.
+Monitoring plan: Track navigation accuracy, instrument quality, power margin, and returned data so changes in spacecraft power are noticed before they become incidents.
+Review question: Ask whether spacecraft power remains appropriate in this scenario: a robotic spacecraft surveys a distant planet and returns scientific observations.
+Improvement idea: Use measured evidence to refine spacecraft power, rather than relying on guesswork.
+Team discussion: Explain how spacecraft power supports the wider goal of Space Exploration Technologies.
+Study takeaway: spacecraft power works best when its purpose, limits, and evidence are understood.
+Core idea: thermal control keeps sensitive equipment within operating temperatures.
+Purpose: thermal control helps teams manage sunlight, shadow, and internal heat.
+Context: In Space Exploration Technologies, thermal control is used while teams design a mission, launch hardware, communicate across distance, and interpret measurements.
+Example context: a robotic spacecraft surveys a distant planet and returns scientific observations. This illustrates how thermal control can help teams manage sunlight, shadow, and internal heat.
+Inputs: Before using thermal control, identify mission goals, orbit conditions, power limits, and communication windows.
+Evaluation: Review thermal control using navigation accuracy, instrument quality, power margin, and returned data.
+Risk review: A design involving thermal control should be reviewed for this risk: radiation, extreme temperature, communication delay, or component failure.
+Safeguard: For thermal control, teams can use redundancy, fault-tolerant software, and realistic mission simulations.
+Design contract: State the responsibility of thermal control before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for thermal control.
+Correctness check: Compare the output of thermal control with an independent expected result.
+Performance check: Measure thermal control with realistic input sizes and record the environment.
+Capacity check: Estimate how thermal control behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving thermal control.
+Recovery plan: Decide how to restore a safe state after thermal control encounters a failure.
+Integration note: Document how thermal control exchanges information with neighboring components.
+Data quality: Confirm that records used by thermal control are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near thermal control.
+Privacy review: Collect only information needed for the purpose of thermal control.
+Reliability review: Identify dependencies that could interrupt thermal control and prepare alternatives.
+Maintenance note: Keep configuration and ownership for thermal control visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger thermal control failure.
+Documentation note: Record assumptions that affect how thermal control should be interpreted.
+Trade-off: Compare the benefits of thermal control with its operational cost and added complexity.
+Usability check: Explain the result of thermal control in terms that its intended users can understand.
+Monitoring plan: Track navigation accuracy, instrument quality, power margin, and returned data so changes in thermal control are noticed before they become incidents.
+Review question: Ask whether thermal control remains appropriate in this scenario: a robotic spacecraft surveys a distant planet and returns scientific observations.
+Improvement idea: Use measured evidence to refine thermal control, rather than relying on guesswork.
+Team discussion: Explain how thermal control supports the wider goal of Space Exploration Technologies.
+Study takeaway: thermal control works best when its purpose, limits, and evidence are understood.
+Core idea: deep-space communication sends commands and data over long distances.
+Purpose: deep-space communication helps teams plan around weak signals and long delays.
+Context: In Space Exploration Technologies, deep-space communication is used while teams design a mission, launch hardware, communicate across distance, and interpret measurements.
+Example context: a robotic spacecraft surveys a distant planet and returns scientific observations. This illustrates how deep-space communication can help teams plan around weak signals and long delays.
+Inputs: Before using deep-space communication, identify mission goals, orbit conditions, power limits, and communication windows.
+Evaluation: Review deep-space communication using navigation accuracy, instrument quality, power margin, and returned data.
+Risk review: A design involving deep-space communication should be reviewed for this risk: radiation, extreme temperature, communication delay, or component failure.
+Safeguard: For deep-space communication, teams can use redundancy, fault-tolerant software, and realistic mission simulations.
+Design contract: State the responsibility of deep-space communication before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for deep-space communication.
+Correctness check: Compare the output of deep-space communication with an independent expected result.
+Performance check: Measure deep-space communication with realistic input sizes and record the environment.
+Capacity check: Estimate how deep-space communication behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving deep-space communication.
+Recovery plan: Decide how to restore a safe state after deep-space communication encounters a failure.
+Integration note: Document how deep-space communication exchanges information with neighboring components.
+Data quality: Confirm that records used by deep-space communication are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near deep-space communication.
+Privacy review: Collect only information needed for the purpose of deep-space communication.
+Reliability review: Identify dependencies that could interrupt deep-space communication and prepare alternatives.
+Maintenance note: Keep configuration and ownership for deep-space communication visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger deep-space communication failure.
+Documentation note: Record assumptions that affect how deep-space communication should be interpreted.
+Trade-off: Compare the benefits of deep-space communication with its operational cost and added complexity.
+Usability check: Explain the result of deep-space communication in terms that its intended users can understand.
+Monitoring plan: Track navigation accuracy, instrument quality, power margin, and returned data so changes in deep-space communication are noticed before they become incidents.
+Review question: Ask whether deep-space communication remains appropriate in this scenario: a robotic spacecraft surveys a distant planet and returns scientific observations.
+Improvement idea: Use measured evidence to refine deep-space communication, rather than relying on guesswork.
+Team discussion: Explain how deep-space communication supports the wider goal of Space Exploration Technologies.
+Study takeaway: deep-space communication works best when its purpose, limits, and evidence are understood.
+Core idea: autonomous navigation estimates position and executes safe actions with limited contact.
+Purpose: autonomous navigation helps teams handle communication gaps and uncertain measurements.
+Context: In Space Exploration Technologies, autonomous navigation is used while teams design a mission, launch hardware, communicate across distance, and interpret measurements.
+Example context: a robotic spacecraft surveys a distant planet and returns scientific observations. This illustrates how autonomous navigation can help teams handle communication gaps and uncertain measurements.
+Inputs: Before using autonomous navigation, identify mission goals, orbit conditions, power limits, and communication windows.
+Evaluation: Review autonomous navigation using navigation accuracy, instrument quality, power margin, and returned data.
+Risk review: A design involving autonomous navigation should be reviewed for this risk: radiation, extreme temperature, communication delay, or component failure.
+Safeguard: For autonomous navigation, teams can use redundancy, fault-tolerant software, and realistic mission simulations.
+Design contract: State the responsibility of autonomous navigation before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for autonomous navigation.
+Correctness check: Compare the output of autonomous navigation with an independent expected result.
+Performance check: Measure autonomous navigation with realistic input sizes and record the environment.
+Capacity check: Estimate how autonomous navigation behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving autonomous navigation.
+Recovery plan: Decide how to restore a safe state after autonomous navigation encounters a failure.
+Integration note: Document how autonomous navigation exchanges information with neighboring components.
+Data quality: Confirm that records used by autonomous navigation are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near autonomous navigation.
+Privacy review: Collect only information needed for the purpose of autonomous navigation.
+Reliability review: Identify dependencies that could interrupt autonomous navigation and prepare alternatives.
+Maintenance note: Keep configuration and ownership for autonomous navigation visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger autonomous navigation failure.
+Documentation note: Record assumptions that affect how autonomous navigation should be interpreted.
+Trade-off: Compare the benefits of autonomous navigation with its operational cost and added complexity.
+Usability check: Explain the result of autonomous navigation in terms that its intended users can understand.
+Monitoring plan: Track navigation accuracy, instrument quality, power margin, and returned data so changes in autonomous navigation are noticed before they become incidents.
+Review question: Ask whether autonomous navigation remains appropriate in this scenario: a robotic spacecraft surveys a distant planet and returns scientific observations.
+Improvement idea: Use measured evidence to refine autonomous navigation, rather than relying on guesswork.
+Team discussion: Explain how autonomous navigation supports the wider goal of Space Exploration Technologies.
+Study takeaway: autonomous navigation works best when its purpose, limits, and evidence are understood.
+Core idea: robotic instruments measure physical properties using cameras, spectrometers, or sensors.
+Purpose: robotic instruments helps teams connect scientific questions to observable evidence.
+Context: In Space Exploration Technologies, robotic instruments is used while teams design a mission, launch hardware, communicate across distance, and interpret measurements.
+Example context: a robotic spacecraft surveys a distant planet and returns scientific observations. This illustrates how robotic instruments can help teams connect scientific questions to observable evidence.
+Inputs: Before using robotic instruments, identify mission goals, orbit conditions, power limits, and communication windows.
+Evaluation: Review robotic instruments using navigation accuracy, instrument quality, power margin, and returned data.
+Risk review: A design involving robotic instruments should be reviewed for this risk: radiation, extreme temperature, communication delay, or component failure.
+Safeguard: For robotic instruments, teams can use redundancy, fault-tolerant software, and realistic mission simulations.
+Design contract: State the responsibility of robotic instruments before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for robotic instruments.
+Correctness check: Compare the output of robotic instruments with an independent expected result.
+Performance check: Measure robotic instruments with realistic input sizes and record the environment.
+Capacity check: Estimate how robotic instruments behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving robotic instruments.
+Recovery plan: Decide how to restore a safe state after robotic instruments encounters a failure.
+Integration note: Document how robotic instruments exchanges information with neighboring components.
+Data quality: Confirm that records used by robotic instruments are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near robotic instruments.
+Privacy review: Collect only information needed for the purpose of robotic instruments.
+Reliability review: Identify dependencies that could interrupt robotic instruments and prepare alternatives.
+Maintenance note: Keep configuration and ownership for robotic instruments visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger robotic instruments failure.
+Documentation note: Record assumptions that affect how robotic instruments should be interpreted.
+Trade-off: Compare the benefits of robotic instruments with its operational cost and added complexity.
+Usability check: Explain the result of robotic instruments in terms that its intended users can understand.
+Monitoring plan: Track navigation accuracy, instrument quality, power margin, and returned data so changes in robotic instruments are noticed before they become incidents.
+Review question: Ask whether robotic instruments remains appropriate in this scenario: a robotic spacecraft surveys a distant planet and returns scientific observations.
+Improvement idea: Use measured evidence to refine robotic instruments, rather than relying on guesswork.
+Team discussion: Explain how robotic instruments supports the wider goal of Space Exploration Technologies.
+Study takeaway: robotic instruments works best when its purpose, limits, and evidence are understood.
+Core idea: mission software coordinates spacecraft state, commands, and fault responses.
+Purpose: mission software helps teams protect operations when unexpected conditions occur.
+Context: In Space Exploration Technologies, mission software is used while teams design a mission, launch hardware, communicate across distance, and interpret measurements.
+Example context: a robotic spacecraft surveys a distant planet and returns scientific observations. This illustrates how mission software can help teams protect operations when unexpected conditions occur.
+Inputs: Before using mission software, identify mission goals, orbit conditions, power limits, and communication windows.
+Evaluation: Review mission software using navigation accuracy, instrument quality, power margin, and returned data.
+Risk review: A design involving mission software should be reviewed for this risk: radiation, extreme temperature, communication delay, or component failure.
+Safeguard: For mission software, teams can use redundancy, fault-tolerant software, and realistic mission simulations.
+Design contract: State the responsibility of mission software before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for mission software.
+Correctness check: Compare the output of mission software with an independent expected result.
+Performance check: Measure mission software with realistic input sizes and record the environment.
+Capacity check: Estimate how mission software behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving mission software.
+Recovery plan: Decide how to restore a safe state after mission software encounters a failure.
+Integration note: Document how mission software exchanges information with neighboring components.
+Data quality: Confirm that records used by mission software are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near mission software.
+Privacy review: Collect only information needed for the purpose of mission software.
+Reliability review: Identify dependencies that could interrupt mission software and prepare alternatives.
+Maintenance note: Keep configuration and ownership for mission software visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger mission software failure.
+Documentation note: Record assumptions that affect how mission software should be interpreted.
+Trade-off: Compare the benefits of mission software with its operational cost and added complexity.
+Usability check: Explain the result of mission software in terms that its intended users can understand.
+Monitoring plan: Track navigation accuracy, instrument quality, power margin, and returned data so changes in mission software are noticed before they become incidents.
+Review question: Ask whether mission software remains appropriate in this scenario: a robotic spacecraft surveys a distant planet and returns scientific observations.
+Improvement idea: Use measured evidence to refine mission software, rather than relying on guesswork.
+Team discussion: Explain how mission software supports the wider goal of Space Exploration Technologies.
+Study takeaway: mission software works best when its purpose, limits, and evidence are understood.
+Core idea: sample return collects material for later analysis in Earth laboratories.
+Purpose: sample return helps teams preserve context, containment, and chain of custody.
+Context: In Space Exploration Technologies, sample return is used while teams design a mission, launch hardware, communicate across distance, and interpret measurements.
+Example context: a robotic spacecraft surveys a distant planet and returns scientific observations. This illustrates how sample return can help teams preserve context, containment, and chain of custody.
+Inputs: Before using sample return, identify mission goals, orbit conditions, power limits, and communication windows.
+Evaluation: Review sample return using navigation accuracy, instrument quality, power margin, and returned data.
+Risk review: A design involving sample return should be reviewed for this risk: radiation, extreme temperature, communication delay, or component failure.
+Safeguard: For sample return, teams can use redundancy, fault-tolerant software, and realistic mission simulations.
+Design contract: State the responsibility of sample return before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for sample return.
+Correctness check: Compare the output of sample return with an independent expected result.
+Performance check: Measure sample return with realistic input sizes and record the environment.
+Capacity check: Estimate how sample return behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving sample return.
+Recovery plan: Decide how to restore a safe state after sample return encounters a failure.
+Integration note: Document how sample return exchanges information with neighboring components.
+Data quality: Confirm that records used by sample return are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near sample return.
+Privacy review: Collect only information needed for the purpose of sample return.
+Reliability review: Identify dependencies that could interrupt sample return and prepare alternatives.
+Maintenance note: Keep configuration and ownership for sample return visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger sample return failure.
+Documentation note: Record assumptions that affect how sample return should be interpreted.
+Trade-off: Compare the benefits of sample return with its operational cost and added complexity.
+Usability check: Explain the result of sample return in terms that its intended users can understand.
+Monitoring plan: Track navigation accuracy, instrument quality, power margin, and returned data so changes in sample return are noticed before they become incidents.
+Review question: Ask whether sample return remains appropriate in this scenario: a robotic spacecraft surveys a distant planet and returns scientific observations.
+Improvement idea: Use measured evidence to refine sample return, rather than relying on guesswork.
+Team discussion: Explain how sample return supports the wider goal of Space Exploration Technologies.
+Study takeaway: sample return works best when its purpose, limits, and evidence are understood.

@@ -1,0 +1,303 @@
+Original study notes: Algorithms and Computational Thinking
+Topic overview: Formalize a problem, choose a method, prove its behavior, and measure its cost.
+
+Core idea: problem modeling expresses an informal task as precise inputs, constraints, and outputs.
+Purpose: problem modeling helps teams separate essential requirements from implementation details.
+Context: In Algorithms and Computational Thinking, problem modeling is used while teams formalize a problem, choose a method, prove its behavior, and measure its cost.
+Example context: a campus search service ranks a large collection of documents. This illustrates how problem modeling can help teams separate essential requirements from implementation details.
+Inputs: Before using problem modeling, identify valid inputs, expected outputs, and boundary conditions.
+Evaluation: Review problem modeling using correctness, running time, memory use, and growth with input size.
+Risk review: A design involving problem modeling should be reviewed for this risk: an unstated assumption or an unfavorable worst-case input.
+Safeguard: For problem modeling, teams can write down invariants and test both ordinary and adversarial cases.
+Design contract: State the responsibility of problem modeling before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for problem modeling.
+Correctness check: Compare the output of problem modeling with an independent expected result.
+Performance check: Measure problem modeling with realistic input sizes and record the environment.
+Capacity check: Estimate how problem modeling behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving problem modeling.
+Recovery plan: Decide how to restore a safe state after problem modeling encounters a failure.
+Integration note: Document how problem modeling exchanges information with neighboring components.
+Data quality: Confirm that records used by problem modeling are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near problem modeling.
+Privacy review: Collect only information needed for the purpose of problem modeling.
+Reliability review: Identify dependencies that could interrupt problem modeling and prepare alternatives.
+Maintenance note: Keep configuration and ownership for problem modeling visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger problem modeling failure.
+Documentation note: Record assumptions that affect how problem modeling should be interpreted.
+Trade-off: Compare the benefits of problem modeling with its operational cost and added complexity.
+Usability check: Explain the result of problem modeling in terms that its intended users can understand.
+Monitoring plan: Track correctness, running time, memory use, and growth with input size so changes in problem modeling are noticed before they become incidents.
+Review question: Ask whether problem modeling remains appropriate in this scenario: a campus search service ranks a large collection of documents.
+Improvement idea: Use measured evidence to refine problem modeling, rather than relying on guesswork.
+Team discussion: Explain how problem modeling supports the wider goal of Algorithms and Computational Thinking.
+Study takeaway: problem modeling works best when its purpose, limits, and evidence are understood.
+Core idea: invariants states properties that must remain true during an algorithm.
+Purpose: invariants helps teams support a clear correctness argument.
+Context: In Algorithms and Computational Thinking, invariants is used while teams formalize a problem, choose a method, prove its behavior, and measure its cost.
+Example context: a campus search service ranks a large collection of documents. This illustrates how invariants can help teams support a clear correctness argument.
+Inputs: Before using invariants, identify valid inputs, expected outputs, and boundary conditions.
+Evaluation: Review invariants using correctness, running time, memory use, and growth with input size.
+Risk review: A design involving invariants should be reviewed for this risk: an unstated assumption or an unfavorable worst-case input.
+Safeguard: For invariants, teams can write down invariants and test both ordinary and adversarial cases.
+Design contract: State the responsibility of invariants before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for invariants.
+Correctness check: Compare the output of invariants with an independent expected result.
+Performance check: Measure invariants with realistic input sizes and record the environment.
+Capacity check: Estimate how invariants behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving invariants.
+Recovery plan: Decide how to restore a safe state after invariants encounters a failure.
+Integration note: Document how invariants exchanges information with neighboring components.
+Data quality: Confirm that records used by invariants are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near invariants.
+Privacy review: Collect only information needed for the purpose of invariants.
+Reliability review: Identify dependencies that could interrupt invariants and prepare alternatives.
+Maintenance note: Keep configuration and ownership for invariants visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger invariants failure.
+Documentation note: Record assumptions that affect how invariants should be interpreted.
+Trade-off: Compare the benefits of invariants with its operational cost and added complexity.
+Usability check: Explain the result of invariants in terms that its intended users can understand.
+Monitoring plan: Track correctness, running time, memory use, and growth with input size so changes in invariants are noticed before they become incidents.
+Review question: Ask whether invariants remains appropriate in this scenario: a campus search service ranks a large collection of documents.
+Improvement idea: Use measured evidence to refine invariants, rather than relying on guesswork.
+Team discussion: Explain how invariants supports the wider goal of Algorithms and Computational Thinking.
+Study takeaway: invariants works best when its purpose, limits, and evidence are understood.
+Core idea: complexity analysis describes how time and memory grow as input size increases.
+Purpose: complexity analysis helps teams compare approaches before choosing an implementation.
+Context: In Algorithms and Computational Thinking, complexity analysis is used while teams formalize a problem, choose a method, prove its behavior, and measure its cost.
+Example context: a campus search service ranks a large collection of documents. This illustrates how complexity analysis can help teams compare approaches before choosing an implementation.
+Inputs: Before using complexity analysis, identify valid inputs, expected outputs, and boundary conditions.
+Evaluation: Review complexity analysis using correctness, running time, memory use, and growth with input size.
+Risk review: A design involving complexity analysis should be reviewed for this risk: an unstated assumption or an unfavorable worst-case input.
+Safeguard: For complexity analysis, teams can write down invariants and test both ordinary and adversarial cases.
+Design contract: State the responsibility of complexity analysis before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for complexity analysis.
+Correctness check: Compare the output of complexity analysis with an independent expected result.
+Performance check: Measure complexity analysis with realistic input sizes and record the environment.
+Capacity check: Estimate how complexity analysis behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving complexity analysis.
+Recovery plan: Decide how to restore a safe state after complexity analysis encounters a failure.
+Integration note: Document how complexity analysis exchanges information with neighboring components.
+Data quality: Confirm that records used by complexity analysis are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near complexity analysis.
+Privacy review: Collect only information needed for the purpose of complexity analysis.
+Reliability review: Identify dependencies that could interrupt complexity analysis and prepare alternatives.
+Maintenance note: Keep configuration and ownership for complexity analysis visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger complexity analysis failure.
+Documentation note: Record assumptions that affect how complexity analysis should be interpreted.
+Trade-off: Compare the benefits of complexity analysis with its operational cost and added complexity.
+Usability check: Explain the result of complexity analysis in terms that its intended users can understand.
+Monitoring plan: Track correctness, running time, memory use, and growth with input size so changes in complexity analysis are noticed before they become incidents.
+Review question: Ask whether complexity analysis remains appropriate in this scenario: a campus search service ranks a large collection of documents.
+Improvement idea: Use measured evidence to refine complexity analysis, rather than relying on guesswork.
+Team discussion: Explain how complexity analysis supports the wider goal of Algorithms and Computational Thinking.
+Study takeaway: complexity analysis works best when its purpose, limits, and evidence are understood.
+Core idea: searching locates a requested value or record in a collection.
+Purpose: searching helps teams choose between sequential, indexed, and ordered lookup.
+Context: In Algorithms and Computational Thinking, searching is used while teams formalize a problem, choose a method, prove its behavior, and measure its cost.
+Example context: a campus search service ranks a large collection of documents. This illustrates how searching can help teams choose between sequential, indexed, and ordered lookup.
+Inputs: Before using searching, identify valid inputs, expected outputs, and boundary conditions.
+Evaluation: Review searching using correctness, running time, memory use, and growth with input size.
+Risk review: A design involving searching should be reviewed for this risk: an unstated assumption or an unfavorable worst-case input.
+Safeguard: For searching, teams can write down invariants and test both ordinary and adversarial cases.
+Design contract: State the responsibility of searching before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for searching.
+Correctness check: Compare the output of searching with an independent expected result.
+Performance check: Measure searching with realistic input sizes and record the environment.
+Capacity check: Estimate how searching behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving searching.
+Recovery plan: Decide how to restore a safe state after searching encounters a failure.
+Integration note: Document how searching exchanges information with neighboring components.
+Data quality: Confirm that records used by searching are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near searching.
+Privacy review: Collect only information needed for the purpose of searching.
+Reliability review: Identify dependencies that could interrupt searching and prepare alternatives.
+Maintenance note: Keep configuration and ownership for searching visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger searching failure.
+Documentation note: Record assumptions that affect how searching should be interpreted.
+Trade-off: Compare the benefits of searching with its operational cost and added complexity.
+Usability check: Explain the result of searching in terms that its intended users can understand.
+Monitoring plan: Track correctness, running time, memory use, and growth with input size so changes in searching are noticed before they become incidents.
+Review question: Ask whether searching remains appropriate in this scenario: a campus search service ranks a large collection of documents.
+Improvement idea: Use measured evidence to refine searching, rather than relying on guesswork.
+Team discussion: Explain how searching supports the wider goal of Algorithms and Computational Thinking.
+Study takeaway: searching works best when its purpose, limits, and evidence are understood.
+Core idea: sorting arranges records according to a defined comparison rule.
+Purpose: sorting helps teams make results predictable and easier to inspect.
+Context: In Algorithms and Computational Thinking, sorting is used while teams formalize a problem, choose a method, prove its behavior, and measure its cost.
+Example context: a campus search service ranks a large collection of documents. This illustrates how sorting can help teams make results predictable and easier to inspect.
+Inputs: Before using sorting, identify valid inputs, expected outputs, and boundary conditions.
+Evaluation: Review sorting using correctness, running time, memory use, and growth with input size.
+Risk review: A design involving sorting should be reviewed for this risk: an unstated assumption or an unfavorable worst-case input.
+Safeguard: For sorting, teams can write down invariants and test both ordinary and adversarial cases.
+Design contract: State the responsibility of sorting before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for sorting.
+Correctness check: Compare the output of sorting with an independent expected result.
+Performance check: Measure sorting with realistic input sizes and record the environment.
+Capacity check: Estimate how sorting behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving sorting.
+Recovery plan: Decide how to restore a safe state after sorting encounters a failure.
+Integration note: Document how sorting exchanges information with neighboring components.
+Data quality: Confirm that records used by sorting are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near sorting.
+Privacy review: Collect only information needed for the purpose of sorting.
+Reliability review: Identify dependencies that could interrupt sorting and prepare alternatives.
+Maintenance note: Keep configuration and ownership for sorting visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger sorting failure.
+Documentation note: Record assumptions that affect how sorting should be interpreted.
+Trade-off: Compare the benefits of sorting with its operational cost and added complexity.
+Usability check: Explain the result of sorting in terms that its intended users can understand.
+Monitoring plan: Track correctness, running time, memory use, and growth with input size so changes in sorting are noticed before they become incidents.
+Review question: Ask whether sorting remains appropriate in this scenario: a campus search service ranks a large collection of documents.
+Improvement idea: Use measured evidence to refine sorting, rather than relying on guesswork.
+Team discussion: Explain how sorting supports the wider goal of Algorithms and Computational Thinking.
+Study takeaway: sorting works best when its purpose, limits, and evidence are understood.
+Core idea: recursion solves a problem through smaller instances of the same problem.
+Purpose: recursion helps teams identify a base case and prove progress toward it.
+Context: In Algorithms and Computational Thinking, recursion is used while teams formalize a problem, choose a method, prove its behavior, and measure its cost.
+Example context: a campus search service ranks a large collection of documents. This illustrates how recursion can help teams identify a base case and prove progress toward it.
+Inputs: Before using recursion, identify valid inputs, expected outputs, and boundary conditions.
+Evaluation: Review recursion using correctness, running time, memory use, and growth with input size.
+Risk review: A design involving recursion should be reviewed for this risk: an unstated assumption or an unfavorable worst-case input.
+Safeguard: For recursion, teams can write down invariants and test both ordinary and adversarial cases.
+Design contract: State the responsibility of recursion before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for recursion.
+Correctness check: Compare the output of recursion with an independent expected result.
+Performance check: Measure recursion with realistic input sizes and record the environment.
+Capacity check: Estimate how recursion behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving recursion.
+Recovery plan: Decide how to restore a safe state after recursion encounters a failure.
+Integration note: Document how recursion exchanges information with neighboring components.
+Data quality: Confirm that records used by recursion are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near recursion.
+Privacy review: Collect only information needed for the purpose of recursion.
+Reliability review: Identify dependencies that could interrupt recursion and prepare alternatives.
+Maintenance note: Keep configuration and ownership for recursion visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger recursion failure.
+Documentation note: Record assumptions that affect how recursion should be interpreted.
+Trade-off: Compare the benefits of recursion with its operational cost and added complexity.
+Usability check: Explain the result of recursion in terms that its intended users can understand.
+Monitoring plan: Track correctness, running time, memory use, and growth with input size so changes in recursion are noticed before they become incidents.
+Review question: Ask whether recursion remains appropriate in this scenario: a campus search service ranks a large collection of documents.
+Improvement idea: Use measured evidence to refine recursion, rather than relying on guesswork.
+Team discussion: Explain how recursion supports the wider goal of Algorithms and Computational Thinking.
+Study takeaway: recursion works best when its purpose, limits, and evidence are understood.
+Core idea: dynamic programming reuses solutions to overlapping subproblems.
+Purpose: dynamic programming helps teams avoid repeating expensive calculations.
+Context: In Algorithms and Computational Thinking, dynamic programming is used while teams formalize a problem, choose a method, prove its behavior, and measure its cost.
+Example context: a campus search service ranks a large collection of documents. This illustrates how dynamic programming can help teams avoid repeating expensive calculations.
+Inputs: Before using dynamic programming, identify valid inputs, expected outputs, and boundary conditions.
+Evaluation: Review dynamic programming using correctness, running time, memory use, and growth with input size.
+Risk review: A design involving dynamic programming should be reviewed for this risk: an unstated assumption or an unfavorable worst-case input.
+Safeguard: For dynamic programming, teams can write down invariants and test both ordinary and adversarial cases.
+Design contract: State the responsibility of dynamic programming before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for dynamic programming.
+Correctness check: Compare the output of dynamic programming with an independent expected result.
+Performance check: Measure dynamic programming with realistic input sizes and record the environment.
+Capacity check: Estimate how dynamic programming behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving dynamic programming.
+Recovery plan: Decide how to restore a safe state after dynamic programming encounters a failure.
+Integration note: Document how dynamic programming exchanges information with neighboring components.
+Data quality: Confirm that records used by dynamic programming are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near dynamic programming.
+Privacy review: Collect only information needed for the purpose of dynamic programming.
+Reliability review: Identify dependencies that could interrupt dynamic programming and prepare alternatives.
+Maintenance note: Keep configuration and ownership for dynamic programming visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger dynamic programming failure.
+Documentation note: Record assumptions that affect how dynamic programming should be interpreted.
+Trade-off: Compare the benefits of dynamic programming with its operational cost and added complexity.
+Usability check: Explain the result of dynamic programming in terms that its intended users can understand.
+Monitoring plan: Track correctness, running time, memory use, and growth with input size so changes in dynamic programming are noticed before they become incidents.
+Review question: Ask whether dynamic programming remains appropriate in this scenario: a campus search service ranks a large collection of documents.
+Improvement idea: Use measured evidence to refine dynamic programming, rather than relying on guesswork.
+Team discussion: Explain how dynamic programming supports the wider goal of Algorithms and Computational Thinking.
+Study takeaway: dynamic programming works best when its purpose, limits, and evidence are understood.
+Core idea: greedy methods make a locally preferred choice at each step.
+Purpose: greedy methods helps teams verify that local choices lead to a globally valid result.
+Context: In Algorithms and Computational Thinking, greedy methods is used while teams formalize a problem, choose a method, prove its behavior, and measure its cost.
+Example context: a campus search service ranks a large collection of documents. This illustrates how greedy methods can help teams verify that local choices lead to a globally valid result.
+Inputs: Before using greedy methods, identify valid inputs, expected outputs, and boundary conditions.
+Evaluation: Review greedy methods using correctness, running time, memory use, and growth with input size.
+Risk review: A design involving greedy methods should be reviewed for this risk: an unstated assumption or an unfavorable worst-case input.
+Safeguard: For greedy methods, teams can write down invariants and test both ordinary and adversarial cases.
+Design contract: State the responsibility of greedy methods before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for greedy methods.
+Correctness check: Compare the output of greedy methods with an independent expected result.
+Performance check: Measure greedy methods with realistic input sizes and record the environment.
+Capacity check: Estimate how greedy methods behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving greedy methods.
+Recovery plan: Decide how to restore a safe state after greedy methods encounters a failure.
+Integration note: Document how greedy methods exchanges information with neighboring components.
+Data quality: Confirm that records used by greedy methods are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near greedy methods.
+Privacy review: Collect only information needed for the purpose of greedy methods.
+Reliability review: Identify dependencies that could interrupt greedy methods and prepare alternatives.
+Maintenance note: Keep configuration and ownership for greedy methods visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger greedy methods failure.
+Documentation note: Record assumptions that affect how greedy methods should be interpreted.
+Trade-off: Compare the benefits of greedy methods with its operational cost and added complexity.
+Usability check: Explain the result of greedy methods in terms that its intended users can understand.
+Monitoring plan: Track correctness, running time, memory use, and growth with input size so changes in greedy methods are noticed before they become incidents.
+Review question: Ask whether greedy methods remains appropriate in this scenario: a campus search service ranks a large collection of documents.
+Improvement idea: Use measured evidence to refine greedy methods, rather than relying on guesswork.
+Team discussion: Explain how greedy methods supports the wider goal of Algorithms and Computational Thinking.
+Study takeaway: greedy methods works best when its purpose, limits, and evidence are understood.
+Core idea: graph traversal visits vertices and relationships according to a systematic rule.
+Purpose: graph traversal helps teams explore connectivity, routes, and dependency networks.
+Context: In Algorithms and Computational Thinking, graph traversal is used while teams formalize a problem, choose a method, prove its behavior, and measure its cost.
+Example context: a campus search service ranks a large collection of documents. This illustrates how graph traversal can help teams explore connectivity, routes, and dependency networks.
+Inputs: Before using graph traversal, identify valid inputs, expected outputs, and boundary conditions.
+Evaluation: Review graph traversal using correctness, running time, memory use, and growth with input size.
+Risk review: A design involving graph traversal should be reviewed for this risk: an unstated assumption or an unfavorable worst-case input.
+Safeguard: For graph traversal, teams can write down invariants and test both ordinary and adversarial cases.
+Design contract: State the responsibility of graph traversal before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for graph traversal.
+Correctness check: Compare the output of graph traversal with an independent expected result.
+Performance check: Measure graph traversal with realistic input sizes and record the environment.
+Capacity check: Estimate how graph traversal behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving graph traversal.
+Recovery plan: Decide how to restore a safe state after graph traversal encounters a failure.
+Integration note: Document how graph traversal exchanges information with neighboring components.
+Data quality: Confirm that records used by graph traversal are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near graph traversal.
+Privacy review: Collect only information needed for the purpose of graph traversal.
+Reliability review: Identify dependencies that could interrupt graph traversal and prepare alternatives.
+Maintenance note: Keep configuration and ownership for graph traversal visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger graph traversal failure.
+Documentation note: Record assumptions that affect how graph traversal should be interpreted.
+Trade-off: Compare the benefits of graph traversal with its operational cost and added complexity.
+Usability check: Explain the result of graph traversal in terms that its intended users can understand.
+Monitoring plan: Track correctness, running time, memory use, and growth with input size so changes in graph traversal are noticed before they become incidents.
+Review question: Ask whether graph traversal remains appropriate in this scenario: a campus search service ranks a large collection of documents.
+Improvement idea: Use measured evidence to refine graph traversal, rather than relying on guesswork.
+Team discussion: Explain how graph traversal supports the wider goal of Algorithms and Computational Thinking.
+Study takeaway: graph traversal works best when its purpose, limits, and evidence are understood.
+Core idea: testing checks outputs against expected behavior across representative cases.
+Purpose: testing helps teams detect edge cases that invalidate assumptions.
+Context: In Algorithms and Computational Thinking, testing is used while teams formalize a problem, choose a method, prove its behavior, and measure its cost.
+Example context: a campus search service ranks a large collection of documents. This illustrates how testing can help teams detect edge cases that invalidate assumptions.
+Inputs: Before using testing, identify valid inputs, expected outputs, and boundary conditions.
+Evaluation: Review testing using correctness, running time, memory use, and growth with input size.
+Risk review: A design involving testing should be reviewed for this risk: an unstated assumption or an unfavorable worst-case input.
+Safeguard: For testing, teams can write down invariants and test both ordinary and adversarial cases.
+Design contract: State the responsibility of testing before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for testing.
+Correctness check: Compare the output of testing with an independent expected result.
+Performance check: Measure testing with realistic input sizes and record the environment.
+Capacity check: Estimate how testing behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving testing.
+Recovery plan: Decide how to restore a safe state after testing encounters a failure.
+Integration note: Document how testing exchanges information with neighboring components.
+Data quality: Confirm that records used by testing are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near testing.
+Privacy review: Collect only information needed for the purpose of testing.
+Reliability review: Identify dependencies that could interrupt testing and prepare alternatives.
+Maintenance note: Keep configuration and ownership for testing visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger testing failure.
+Documentation note: Record assumptions that affect how testing should be interpreted.
+Trade-off: Compare the benefits of testing with its operational cost and added complexity.
+Usability check: Explain the result of testing in terms that its intended users can understand.
+Monitoring plan: Track correctness, running time, memory use, and growth with input size so changes in testing are noticed before they become incidents.
+Review question: Ask whether testing remains appropriate in this scenario: a campus search service ranks a large collection of documents.
+Improvement idea: Use measured evidence to refine testing, rather than relying on guesswork.
+Team discussion: Explain how testing supports the wider goal of Algorithms and Computational Thinking.
+Study takeaway: testing works best when its purpose, limits, and evidence are understood.

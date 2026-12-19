@@ -1,0 +1,303 @@
+Original study notes: Database Systems and Data Management
+Topic overview: Model records, enforce rules, execute queries, and protect durable changes.
+
+Core idea: relational modeling represents structured facts as tables connected by keys.
+Purpose: relational modeling helps teams make relationships and allowed values explicit.
+Context: In Database Systems and Data Management, relational modeling is used while teams model records, enforce rules, execute queries, and protect durable changes.
+Example context: a university portal stores courses, enrollment, and student records. This illustrates how relational modeling can help teams make relationships and allowed values explicit.
+Inputs: Before using relational modeling, identify entities, relationships, constraints, and access requirements.
+Evaluation: Review relational modeling using query latency, transaction correctness, storage growth, and recovery time.
+Risk review: A design involving relational modeling should be reviewed for this risk: inconsistent updates, weak access controls, or an inefficient query plan.
+Safeguard: For relational modeling, teams can validate constraints, test migrations, and maintain verified backups.
+Design contract: State the responsibility of relational modeling before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for relational modeling.
+Correctness check: Compare the output of relational modeling with an independent expected result.
+Performance check: Measure relational modeling with realistic input sizes and record the environment.
+Capacity check: Estimate how relational modeling behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving relational modeling.
+Recovery plan: Decide how to restore a safe state after relational modeling encounters a failure.
+Integration note: Document how relational modeling exchanges information with neighboring components.
+Data quality: Confirm that records used by relational modeling are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near relational modeling.
+Privacy review: Collect only information needed for the purpose of relational modeling.
+Reliability review: Identify dependencies that could interrupt relational modeling and prepare alternatives.
+Maintenance note: Keep configuration and ownership for relational modeling visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger relational modeling failure.
+Documentation note: Record assumptions that affect how relational modeling should be interpreted.
+Trade-off: Compare the benefits of relational modeling with its operational cost and added complexity.
+Usability check: Explain the result of relational modeling in terms that its intended users can understand.
+Monitoring plan: Track query latency, transaction correctness, storage growth, and recovery time so changes in relational modeling are noticed before they become incidents.
+Review question: Ask whether relational modeling remains appropriate in this scenario: a university portal stores courses, enrollment, and student records.
+Improvement idea: Use measured evidence to refine relational modeling, rather than relying on guesswork.
+Team discussion: Explain how relational modeling supports the wider goal of Database Systems and Data Management.
+Study takeaway: relational modeling works best when its purpose, limits, and evidence are understood.
+Core idea: normalization reduces avoidable duplication through careful table design.
+Purpose: normalization helps teams limit update anomalies and inconsistent copies.
+Context: In Database Systems and Data Management, normalization is used while teams model records, enforce rules, execute queries, and protect durable changes.
+Example context: a university portal stores courses, enrollment, and student records. This illustrates how normalization can help teams limit update anomalies and inconsistent copies.
+Inputs: Before using normalization, identify entities, relationships, constraints, and access requirements.
+Evaluation: Review normalization using query latency, transaction correctness, storage growth, and recovery time.
+Risk review: A design involving normalization should be reviewed for this risk: inconsistent updates, weak access controls, or an inefficient query plan.
+Safeguard: For normalization, teams can validate constraints, test migrations, and maintain verified backups.
+Design contract: State the responsibility of normalization before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for normalization.
+Correctness check: Compare the output of normalization with an independent expected result.
+Performance check: Measure normalization with realistic input sizes and record the environment.
+Capacity check: Estimate how normalization behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving normalization.
+Recovery plan: Decide how to restore a safe state after normalization encounters a failure.
+Integration note: Document how normalization exchanges information with neighboring components.
+Data quality: Confirm that records used by normalization are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near normalization.
+Privacy review: Collect only information needed for the purpose of normalization.
+Reliability review: Identify dependencies that could interrupt normalization and prepare alternatives.
+Maintenance note: Keep configuration and ownership for normalization visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger normalization failure.
+Documentation note: Record assumptions that affect how normalization should be interpreted.
+Trade-off: Compare the benefits of normalization with its operational cost and added complexity.
+Usability check: Explain the result of normalization in terms that its intended users can understand.
+Monitoring plan: Track query latency, transaction correctness, storage growth, and recovery time so changes in normalization are noticed before they become incidents.
+Review question: Ask whether normalization remains appropriate in this scenario: a university portal stores courses, enrollment, and student records.
+Improvement idea: Use measured evidence to refine normalization, rather than relying on guesswork.
+Team discussion: Explain how normalization supports the wider goal of Database Systems and Data Management.
+Study takeaway: normalization works best when its purpose, limits, and evidence are understood.
+Core idea: SQL expresses data definition, retrieval, and modification operations.
+Purpose: SQL helps teams keep queries precise and testable.
+Context: In Database Systems and Data Management, SQL is used while teams model records, enforce rules, execute queries, and protect durable changes.
+Example context: a university portal stores courses, enrollment, and student records. This illustrates how SQL can help teams keep queries precise and testable.
+Inputs: Before using SQL, identify entities, relationships, constraints, and access requirements.
+Evaluation: Review SQL using query latency, transaction correctness, storage growth, and recovery time.
+Risk review: A design involving SQL should be reviewed for this risk: inconsistent updates, weak access controls, or an inefficient query plan.
+Safeguard: For SQL, teams can validate constraints, test migrations, and maintain verified backups.
+Design contract: State the responsibility of SQL before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for SQL.
+Correctness check: Compare the output of SQL with an independent expected result.
+Performance check: Measure SQL with realistic input sizes and record the environment.
+Capacity check: Estimate how SQL behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving SQL.
+Recovery plan: Decide how to restore a safe state after SQL encounters a failure.
+Integration note: Document how SQL exchanges information with neighboring components.
+Data quality: Confirm that records used by SQL are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near SQL.
+Privacy review: Collect only information needed for the purpose of SQL.
+Reliability review: Identify dependencies that could interrupt SQL and prepare alternatives.
+Maintenance note: Keep configuration and ownership for SQL visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger SQL failure.
+Documentation note: Record assumptions that affect how SQL should be interpreted.
+Trade-off: Compare the benefits of SQL with its operational cost and added complexity.
+Usability check: Explain the result of SQL in terms that its intended users can understand.
+Monitoring plan: Track query latency, transaction correctness, storage growth, and recovery time so changes in SQL are noticed before they become incidents.
+Review question: Ask whether SQL remains appropriate in this scenario: a university portal stores courses, enrollment, and student records.
+Improvement idea: Use measured evidence to refine SQL, rather than relying on guesswork.
+Team discussion: Explain how SQL supports the wider goal of Database Systems and Data Management.
+Study takeaway: SQL works best when its purpose, limits, and evidence are understood.
+Core idea: indexes maintain auxiliary structures that accelerate selected lookups.
+Purpose: indexes helps teams trade extra storage and writes for faster reads.
+Context: In Database Systems and Data Management, indexes is used while teams model records, enforce rules, execute queries, and protect durable changes.
+Example context: a university portal stores courses, enrollment, and student records. This illustrates how indexes can help teams trade extra storage and writes for faster reads.
+Inputs: Before using indexes, identify entities, relationships, constraints, and access requirements.
+Evaluation: Review indexes using query latency, transaction correctness, storage growth, and recovery time.
+Risk review: A design involving indexes should be reviewed for this risk: inconsistent updates, weak access controls, or an inefficient query plan.
+Safeguard: For indexes, teams can validate constraints, test migrations, and maintain verified backups.
+Design contract: State the responsibility of indexes before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for indexes.
+Correctness check: Compare the output of indexes with an independent expected result.
+Performance check: Measure indexes with realistic input sizes and record the environment.
+Capacity check: Estimate how indexes behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving indexes.
+Recovery plan: Decide how to restore a safe state after indexes encounters a failure.
+Integration note: Document how indexes exchanges information with neighboring components.
+Data quality: Confirm that records used by indexes are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near indexes.
+Privacy review: Collect only information needed for the purpose of indexes.
+Reliability review: Identify dependencies that could interrupt indexes and prepare alternatives.
+Maintenance note: Keep configuration and ownership for indexes visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger indexes failure.
+Documentation note: Record assumptions that affect how indexes should be interpreted.
+Trade-off: Compare the benefits of indexes with its operational cost and added complexity.
+Usability check: Explain the result of indexes in terms that its intended users can understand.
+Monitoring plan: Track query latency, transaction correctness, storage growth, and recovery time so changes in indexes are noticed before they become incidents.
+Review question: Ask whether indexes remains appropriate in this scenario: a university portal stores courses, enrollment, and student records.
+Improvement idea: Use measured evidence to refine indexes, rather than relying on guesswork.
+Team discussion: Explain how indexes supports the wider goal of Database Systems and Data Management.
+Study takeaway: indexes works best when its purpose, limits, and evidence are understood.
+Core idea: query planning chooses an execution strategy for a database request.
+Purpose: query planning helps teams inspect scans, joins, and estimated data volume.
+Context: In Database Systems and Data Management, query planning is used while teams model records, enforce rules, execute queries, and protect durable changes.
+Example context: a university portal stores courses, enrollment, and student records. This illustrates how query planning can help teams inspect scans, joins, and estimated data volume.
+Inputs: Before using query planning, identify entities, relationships, constraints, and access requirements.
+Evaluation: Review query planning using query latency, transaction correctness, storage growth, and recovery time.
+Risk review: A design involving query planning should be reviewed for this risk: inconsistent updates, weak access controls, or an inefficient query plan.
+Safeguard: For query planning, teams can validate constraints, test migrations, and maintain verified backups.
+Design contract: State the responsibility of query planning before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for query planning.
+Correctness check: Compare the output of query planning with an independent expected result.
+Performance check: Measure query planning with realistic input sizes and record the environment.
+Capacity check: Estimate how query planning behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving query planning.
+Recovery plan: Decide how to restore a safe state after query planning encounters a failure.
+Integration note: Document how query planning exchanges information with neighboring components.
+Data quality: Confirm that records used by query planning are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near query planning.
+Privacy review: Collect only information needed for the purpose of query planning.
+Reliability review: Identify dependencies that could interrupt query planning and prepare alternatives.
+Maintenance note: Keep configuration and ownership for query planning visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger query planning failure.
+Documentation note: Record assumptions that affect how query planning should be interpreted.
+Trade-off: Compare the benefits of query planning with its operational cost and added complexity.
+Usability check: Explain the result of query planning in terms that its intended users can understand.
+Monitoring plan: Track query latency, transaction correctness, storage growth, and recovery time so changes in query planning are noticed before they become incidents.
+Review question: Ask whether query planning remains appropriate in this scenario: a university portal stores courses, enrollment, and student records.
+Improvement idea: Use measured evidence to refine query planning, rather than relying on guesswork.
+Team discussion: Explain how query planning supports the wider goal of Database Systems and Data Management.
+Study takeaway: query planning works best when its purpose, limits, and evidence are understood.
+Core idea: transactions group changes into a unit with defined completion behavior.
+Purpose: transactions helps teams avoid partially applied business operations.
+Context: In Database Systems and Data Management, transactions is used while teams model records, enforce rules, execute queries, and protect durable changes.
+Example context: a university portal stores courses, enrollment, and student records. This illustrates how transactions can help teams avoid partially applied business operations.
+Inputs: Before using transactions, identify entities, relationships, constraints, and access requirements.
+Evaluation: Review transactions using query latency, transaction correctness, storage growth, and recovery time.
+Risk review: A design involving transactions should be reviewed for this risk: inconsistent updates, weak access controls, or an inefficient query plan.
+Safeguard: For transactions, teams can validate constraints, test migrations, and maintain verified backups.
+Design contract: State the responsibility of transactions before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for transactions.
+Correctness check: Compare the output of transactions with an independent expected result.
+Performance check: Measure transactions with realistic input sizes and record the environment.
+Capacity check: Estimate how transactions behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving transactions.
+Recovery plan: Decide how to restore a safe state after transactions encounters a failure.
+Integration note: Document how transactions exchanges information with neighboring components.
+Data quality: Confirm that records used by transactions are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near transactions.
+Privacy review: Collect only information needed for the purpose of transactions.
+Reliability review: Identify dependencies that could interrupt transactions and prepare alternatives.
+Maintenance note: Keep configuration and ownership for transactions visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger transactions failure.
+Documentation note: Record assumptions that affect how transactions should be interpreted.
+Trade-off: Compare the benefits of transactions with its operational cost and added complexity.
+Usability check: Explain the result of transactions in terms that its intended users can understand.
+Monitoring plan: Track query latency, transaction correctness, storage growth, and recovery time so changes in transactions are noticed before they become incidents.
+Review question: Ask whether transactions remains appropriate in this scenario: a university portal stores courses, enrollment, and student records.
+Improvement idea: Use measured evidence to refine transactions, rather than relying on guesswork.
+Team discussion: Explain how transactions supports the wider goal of Database Systems and Data Management.
+Study takeaway: transactions works best when its purpose, limits, and evidence are understood.
+Core idea: ACID properties describe atomicity, consistency, isolation, and durability guarantees.
+Purpose: ACID properties helps teams reason about correctness under concurrent work.
+Context: In Database Systems and Data Management, ACID properties is used while teams model records, enforce rules, execute queries, and protect durable changes.
+Example context: a university portal stores courses, enrollment, and student records. This illustrates how ACID properties can help teams reason about correctness under concurrent work.
+Inputs: Before using ACID properties, identify entities, relationships, constraints, and access requirements.
+Evaluation: Review ACID properties using query latency, transaction correctness, storage growth, and recovery time.
+Risk review: A design involving ACID properties should be reviewed for this risk: inconsistent updates, weak access controls, or an inefficient query plan.
+Safeguard: For ACID properties, teams can validate constraints, test migrations, and maintain verified backups.
+Design contract: State the responsibility of ACID properties before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for ACID properties.
+Correctness check: Compare the output of ACID properties with an independent expected result.
+Performance check: Measure ACID properties with realistic input sizes and record the environment.
+Capacity check: Estimate how ACID properties behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving ACID properties.
+Recovery plan: Decide how to restore a safe state after ACID properties encounters a failure.
+Integration note: Document how ACID properties exchanges information with neighboring components.
+Data quality: Confirm that records used by ACID properties are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near ACID properties.
+Privacy review: Collect only information needed for the purpose of ACID properties.
+Reliability review: Identify dependencies that could interrupt ACID properties and prepare alternatives.
+Maintenance note: Keep configuration and ownership for ACID properties visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger ACID properties failure.
+Documentation note: Record assumptions that affect how ACID properties should be interpreted.
+Trade-off: Compare the benefits of ACID properties with its operational cost and added complexity.
+Usability check: Explain the result of ACID properties in terms that its intended users can understand.
+Monitoring plan: Track query latency, transaction correctness, storage growth, and recovery time so changes in ACID properties are noticed before they become incidents.
+Review question: Ask whether ACID properties remains appropriate in this scenario: a university portal stores courses, enrollment, and student records.
+Improvement idea: Use measured evidence to refine ACID properties, rather than relying on guesswork.
+Team discussion: Explain how ACID properties supports the wider goal of Database Systems and Data Management.
+Study takeaway: ACID properties works best when its purpose, limits, and evidence are understood.
+Core idea: isolation controls how concurrent transactions observe one another.
+Purpose: isolation helps teams balance correctness with parallel throughput.
+Context: In Database Systems and Data Management, isolation is used while teams model records, enforce rules, execute queries, and protect durable changes.
+Example context: a university portal stores courses, enrollment, and student records. This illustrates how isolation can help teams balance correctness with parallel throughput.
+Inputs: Before using isolation, identify entities, relationships, constraints, and access requirements.
+Evaluation: Review isolation using query latency, transaction correctness, storage growth, and recovery time.
+Risk review: A design involving isolation should be reviewed for this risk: inconsistent updates, weak access controls, or an inefficient query plan.
+Safeguard: For isolation, teams can validate constraints, test migrations, and maintain verified backups.
+Design contract: State the responsibility of isolation before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for isolation.
+Correctness check: Compare the output of isolation with an independent expected result.
+Performance check: Measure isolation with realistic input sizes and record the environment.
+Capacity check: Estimate how isolation behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving isolation.
+Recovery plan: Decide how to restore a safe state after isolation encounters a failure.
+Integration note: Document how isolation exchanges information with neighboring components.
+Data quality: Confirm that records used by isolation are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near isolation.
+Privacy review: Collect only information needed for the purpose of isolation.
+Reliability review: Identify dependencies that could interrupt isolation and prepare alternatives.
+Maintenance note: Keep configuration and ownership for isolation visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger isolation failure.
+Documentation note: Record assumptions that affect how isolation should be interpreted.
+Trade-off: Compare the benefits of isolation with its operational cost and added complexity.
+Usability check: Explain the result of isolation in terms that its intended users can understand.
+Monitoring plan: Track query latency, transaction correctness, storage growth, and recovery time so changes in isolation are noticed before they become incidents.
+Review question: Ask whether isolation remains appropriate in this scenario: a university portal stores courses, enrollment, and student records.
+Improvement idea: Use measured evidence to refine isolation, rather than relying on guesswork.
+Team discussion: Explain how isolation supports the wider goal of Database Systems and Data Management.
+Study takeaway: isolation works best when its purpose, limits, and evidence are understood.
+Core idea: backup and recovery preserve data copies and restore service after failures.
+Purpose: backup and recovery helps teams practice recovery rather than assuming backups work.
+Context: In Database Systems and Data Management, backup and recovery is used while teams model records, enforce rules, execute queries, and protect durable changes.
+Example context: a university portal stores courses, enrollment, and student records. This illustrates how backup and recovery can help teams practice recovery rather than assuming backups work.
+Inputs: Before using backup and recovery, identify entities, relationships, constraints, and access requirements.
+Evaluation: Review backup and recovery using query latency, transaction correctness, storage growth, and recovery time.
+Risk review: A design involving backup and recovery should be reviewed for this risk: inconsistent updates, weak access controls, or an inefficient query plan.
+Safeguard: For backup and recovery, teams can validate constraints, test migrations, and maintain verified backups.
+Design contract: State the responsibility of backup and recovery before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for backup and recovery.
+Correctness check: Compare the output of backup and recovery with an independent expected result.
+Performance check: Measure backup and recovery with realistic input sizes and record the environment.
+Capacity check: Estimate how backup and recovery behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving backup and recovery.
+Recovery plan: Decide how to restore a safe state after backup and recovery encounters a failure.
+Integration note: Document how backup and recovery exchanges information with neighboring components.
+Data quality: Confirm that records used by backup and recovery are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near backup and recovery.
+Privacy review: Collect only information needed for the purpose of backup and recovery.
+Reliability review: Identify dependencies that could interrupt backup and recovery and prepare alternatives.
+Maintenance note: Keep configuration and ownership for backup and recovery visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger backup and recovery failure.
+Documentation note: Record assumptions that affect how backup and recovery should be interpreted.
+Trade-off: Compare the benefits of backup and recovery with its operational cost and added complexity.
+Usability check: Explain the result of backup and recovery in terms that its intended users can understand.
+Monitoring plan: Track query latency, transaction correctness, storage growth, and recovery time so changes in backup and recovery are noticed before they become incidents.
+Review question: Ask whether backup and recovery remains appropriate in this scenario: a university portal stores courses, enrollment, and student records.
+Improvement idea: Use measured evidence to refine backup and recovery, rather than relying on guesswork.
+Team discussion: Explain how backup and recovery supports the wider goal of Database Systems and Data Management.
+Study takeaway: backup and recovery works best when its purpose, limits, and evidence are understood.
+Core idea: access control limits database actions according to identities and roles.
+Purpose: access control helps teams reduce exposure of sensitive records.
+Context: In Database Systems and Data Management, access control is used while teams model records, enforce rules, execute queries, and protect durable changes.
+Example context: a university portal stores courses, enrollment, and student records. This illustrates how access control can help teams reduce exposure of sensitive records.
+Inputs: Before using access control, identify entities, relationships, constraints, and access requirements.
+Evaluation: Review access control using query latency, transaction correctness, storage growth, and recovery time.
+Risk review: A design involving access control should be reviewed for this risk: inconsistent updates, weak access controls, or an inefficient query plan.
+Safeguard: For access control, teams can validate constraints, test migrations, and maintain verified backups.
+Design contract: State the responsibility of access control before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for access control.
+Correctness check: Compare the output of access control with an independent expected result.
+Performance check: Measure access control with realistic input sizes and record the environment.
+Capacity check: Estimate how access control behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving access control.
+Recovery plan: Decide how to restore a safe state after access control encounters a failure.
+Integration note: Document how access control exchanges information with neighboring components.
+Data quality: Confirm that records used by access control are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near access control.
+Privacy review: Collect only information needed for the purpose of access control.
+Reliability review: Identify dependencies that could interrupt access control and prepare alternatives.
+Maintenance note: Keep configuration and ownership for access control visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger access control failure.
+Documentation note: Record assumptions that affect how access control should be interpreted.
+Trade-off: Compare the benefits of access control with its operational cost and added complexity.
+Usability check: Explain the result of access control in terms that its intended users can understand.
+Monitoring plan: Track query latency, transaction correctness, storage growth, and recovery time so changes in access control are noticed before they become incidents.
+Review question: Ask whether access control remains appropriate in this scenario: a university portal stores courses, enrollment, and student records.
+Improvement idea: Use measured evidence to refine access control, rather than relying on guesswork.
+Team discussion: Explain how access control supports the wider goal of Database Systems and Data Management.
+Study takeaway: access control works best when its purpose, limits, and evidence are understood.

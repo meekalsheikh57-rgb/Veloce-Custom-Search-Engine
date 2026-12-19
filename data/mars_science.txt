@@ -1,0 +1,303 @@
+Original study notes: Mars Science and Robotic Missions
+Topic overview: Select a landing site, gather measurements, validate evidence, and compare geological records.
+
+Core idea: orbital mapping uses spacecraft observations to map terrain before landing.
+Purpose: orbital mapping helps teams identify geology, hazards, and scientific targets.
+Context: In Mars Science and Robotic Missions, orbital mapping is used while teams select a landing site, gather measurements, validate evidence, and compare geological records.
+Example context: a Mars rover analyzes rocks to investigate the planet's environmental history. This illustrates how orbital mapping can help teams identify geology, hazards, and scientific targets.
+Inputs: Before using orbital mapping, identify orbital maps, surface images, sensor readings, and mission constraints.
+Evaluation: Review orbital mapping using measurement confidence, sample diversity, rover health, and science return.
+Risk review: A design involving orbital mapping should be reviewed for this risk: dust, radiation, difficult terrain, and communication delay.
+Safeguard: For orbital mapping, teams can test autonomy, calibrate sensors, and preserve uncertainty with every measurement.
+Design contract: State the responsibility of orbital mapping before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for orbital mapping.
+Correctness check: Compare the output of orbital mapping with an independent expected result.
+Performance check: Measure orbital mapping with realistic input sizes and record the environment.
+Capacity check: Estimate how orbital mapping behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving orbital mapping.
+Recovery plan: Decide how to restore a safe state after orbital mapping encounters a failure.
+Integration note: Document how orbital mapping exchanges information with neighboring components.
+Data quality: Confirm that records used by orbital mapping are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near orbital mapping.
+Privacy review: Collect only information needed for the purpose of orbital mapping.
+Reliability review: Identify dependencies that could interrupt orbital mapping and prepare alternatives.
+Maintenance note: Keep configuration and ownership for orbital mapping visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger orbital mapping failure.
+Documentation note: Record assumptions that affect how orbital mapping should be interpreted.
+Trade-off: Compare the benefits of orbital mapping with its operational cost and added complexity.
+Usability check: Explain the result of orbital mapping in terms that its intended users can understand.
+Monitoring plan: Track measurement confidence, sample diversity, rover health, and science return so changes in orbital mapping are noticed before they become incidents.
+Review question: Ask whether orbital mapping remains appropriate in this scenario: a Mars rover analyzes rocks to investigate the planet's environmental history.
+Improvement idea: Use measured evidence to refine orbital mapping, rather than relying on guesswork.
+Team discussion: Explain how orbital mapping supports the wider goal of Mars Science and Robotic Missions.
+Study takeaway: orbital mapping works best when its purpose, limits, and evidence are understood.
+Core idea: entry and landing slows a spacecraft and delivers it safely to the surface.
+Purpose: entry and landing helps teams manage heat, timing, and uncertain terrain.
+Context: In Mars Science and Robotic Missions, entry and landing is used while teams select a landing site, gather measurements, validate evidence, and compare geological records.
+Example context: a Mars rover analyzes rocks to investigate the planet's environmental history. This illustrates how entry and landing can help teams manage heat, timing, and uncertain terrain.
+Inputs: Before using entry and landing, identify orbital maps, surface images, sensor readings, and mission constraints.
+Evaluation: Review entry and landing using measurement confidence, sample diversity, rover health, and science return.
+Risk review: A design involving entry and landing should be reviewed for this risk: dust, radiation, difficult terrain, and communication delay.
+Safeguard: For entry and landing, teams can test autonomy, calibrate sensors, and preserve uncertainty with every measurement.
+Design contract: State the responsibility of entry and landing before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for entry and landing.
+Correctness check: Compare the output of entry and landing with an independent expected result.
+Performance check: Measure entry and landing with realistic input sizes and record the environment.
+Capacity check: Estimate how entry and landing behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving entry and landing.
+Recovery plan: Decide how to restore a safe state after entry and landing encounters a failure.
+Integration note: Document how entry and landing exchanges information with neighboring components.
+Data quality: Confirm that records used by entry and landing are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near entry and landing.
+Privacy review: Collect only information needed for the purpose of entry and landing.
+Reliability review: Identify dependencies that could interrupt entry and landing and prepare alternatives.
+Maintenance note: Keep configuration and ownership for entry and landing visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger entry and landing failure.
+Documentation note: Record assumptions that affect how entry and landing should be interpreted.
+Trade-off: Compare the benefits of entry and landing with its operational cost and added complexity.
+Usability check: Explain the result of entry and landing in terms that its intended users can understand.
+Monitoring plan: Track measurement confidence, sample diversity, rover health, and science return so changes in entry and landing are noticed before they become incidents.
+Review question: Ask whether entry and landing remains appropriate in this scenario: a Mars rover analyzes rocks to investigate the planet's environmental history.
+Improvement idea: Use measured evidence to refine entry and landing, rather than relying on guesswork.
+Team discussion: Explain how entry and landing supports the wider goal of Mars Science and Robotic Missions.
+Study takeaway: entry and landing works best when its purpose, limits, and evidence are understood.
+Core idea: rover mobility moves a robotic laboratory across uneven ground.
+Purpose: rover mobility helps teams choose routes that protect wheels and instruments.
+Context: In Mars Science and Robotic Missions, rover mobility is used while teams select a landing site, gather measurements, validate evidence, and compare geological records.
+Example context: a Mars rover analyzes rocks to investigate the planet's environmental history. This illustrates how rover mobility can help teams choose routes that protect wheels and instruments.
+Inputs: Before using rover mobility, identify orbital maps, surface images, sensor readings, and mission constraints.
+Evaluation: Review rover mobility using measurement confidence, sample diversity, rover health, and science return.
+Risk review: A design involving rover mobility should be reviewed for this risk: dust, radiation, difficult terrain, and communication delay.
+Safeguard: For rover mobility, teams can test autonomy, calibrate sensors, and preserve uncertainty with every measurement.
+Design contract: State the responsibility of rover mobility before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for rover mobility.
+Correctness check: Compare the output of rover mobility with an independent expected result.
+Performance check: Measure rover mobility with realistic input sizes and record the environment.
+Capacity check: Estimate how rover mobility behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving rover mobility.
+Recovery plan: Decide how to restore a safe state after rover mobility encounters a failure.
+Integration note: Document how rover mobility exchanges information with neighboring components.
+Data quality: Confirm that records used by rover mobility are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near rover mobility.
+Privacy review: Collect only information needed for the purpose of rover mobility.
+Reliability review: Identify dependencies that could interrupt rover mobility and prepare alternatives.
+Maintenance note: Keep configuration and ownership for rover mobility visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger rover mobility failure.
+Documentation note: Record assumptions that affect how rover mobility should be interpreted.
+Trade-off: Compare the benefits of rover mobility with its operational cost and added complexity.
+Usability check: Explain the result of rover mobility in terms that its intended users can understand.
+Monitoring plan: Track measurement confidence, sample diversity, rover health, and science return so changes in rover mobility are noticed before they become incidents.
+Review question: Ask whether rover mobility remains appropriate in this scenario: a Mars rover analyzes rocks to investigate the planet's environmental history.
+Improvement idea: Use measured evidence to refine rover mobility, rather than relying on guesswork.
+Team discussion: Explain how rover mobility supports the wider goal of Mars Science and Robotic Missions.
+Study takeaway: rover mobility works best when its purpose, limits, and evidence are understood.
+Core idea: spectroscopy studies how materials interact with selected wavelengths.
+Purpose: spectroscopy helps teams infer mineral composition from measured signals.
+Context: In Mars Science and Robotic Missions, spectroscopy is used while teams select a landing site, gather measurements, validate evidence, and compare geological records.
+Example context: a Mars rover analyzes rocks to investigate the planet's environmental history. This illustrates how spectroscopy can help teams infer mineral composition from measured signals.
+Inputs: Before using spectroscopy, identify orbital maps, surface images, sensor readings, and mission constraints.
+Evaluation: Review spectroscopy using measurement confidence, sample diversity, rover health, and science return.
+Risk review: A design involving spectroscopy should be reviewed for this risk: dust, radiation, difficult terrain, and communication delay.
+Safeguard: For spectroscopy, teams can test autonomy, calibrate sensors, and preserve uncertainty with every measurement.
+Design contract: State the responsibility of spectroscopy before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for spectroscopy.
+Correctness check: Compare the output of spectroscopy with an independent expected result.
+Performance check: Measure spectroscopy with realistic input sizes and record the environment.
+Capacity check: Estimate how spectroscopy behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving spectroscopy.
+Recovery plan: Decide how to restore a safe state after spectroscopy encounters a failure.
+Integration note: Document how spectroscopy exchanges information with neighboring components.
+Data quality: Confirm that records used by spectroscopy are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near spectroscopy.
+Privacy review: Collect only information needed for the purpose of spectroscopy.
+Reliability review: Identify dependencies that could interrupt spectroscopy and prepare alternatives.
+Maintenance note: Keep configuration and ownership for spectroscopy visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger spectroscopy failure.
+Documentation note: Record assumptions that affect how spectroscopy should be interpreted.
+Trade-off: Compare the benefits of spectroscopy with its operational cost and added complexity.
+Usability check: Explain the result of spectroscopy in terms that its intended users can understand.
+Monitoring plan: Track measurement confidence, sample diversity, rover health, and science return so changes in spectroscopy are noticed before they become incidents.
+Review question: Ask whether spectroscopy remains appropriate in this scenario: a Mars rover analyzes rocks to investigate the planet's environmental history.
+Improvement idea: Use measured evidence to refine spectroscopy, rather than relying on guesswork.
+Team discussion: Explain how spectroscopy supports the wider goal of Mars Science and Robotic Missions.
+Study takeaway: spectroscopy works best when its purpose, limits, and evidence are understood.
+Core idea: geological context connects a sample with its location and surrounding structures.
+Purpose: geological context helps teams avoid interpreting isolated measurements without context.
+Context: In Mars Science and Robotic Missions, geological context is used while teams select a landing site, gather measurements, validate evidence, and compare geological records.
+Example context: a Mars rover analyzes rocks to investigate the planet's environmental history. This illustrates how geological context can help teams avoid interpreting isolated measurements without context.
+Inputs: Before using geological context, identify orbital maps, surface images, sensor readings, and mission constraints.
+Evaluation: Review geological context using measurement confidence, sample diversity, rover health, and science return.
+Risk review: A design involving geological context should be reviewed for this risk: dust, radiation, difficult terrain, and communication delay.
+Safeguard: For geological context, teams can test autonomy, calibrate sensors, and preserve uncertainty with every measurement.
+Design contract: State the responsibility of geological context before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for geological context.
+Correctness check: Compare the output of geological context with an independent expected result.
+Performance check: Measure geological context with realistic input sizes and record the environment.
+Capacity check: Estimate how geological context behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving geological context.
+Recovery plan: Decide how to restore a safe state after geological context encounters a failure.
+Integration note: Document how geological context exchanges information with neighboring components.
+Data quality: Confirm that records used by geological context are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near geological context.
+Privacy review: Collect only information needed for the purpose of geological context.
+Reliability review: Identify dependencies that could interrupt geological context and prepare alternatives.
+Maintenance note: Keep configuration and ownership for geological context visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger geological context failure.
+Documentation note: Record assumptions that affect how geological context should be interpreted.
+Trade-off: Compare the benefits of geological context with its operational cost and added complexity.
+Usability check: Explain the result of geological context in terms that its intended users can understand.
+Monitoring plan: Track measurement confidence, sample diversity, rover health, and science return so changes in geological context are noticed before they become incidents.
+Review question: Ask whether geological context remains appropriate in this scenario: a Mars rover analyzes rocks to investigate the planet's environmental history.
+Improvement idea: Use measured evidence to refine geological context, rather than relying on guesswork.
+Team discussion: Explain how geological context supports the wider goal of Mars Science and Robotic Missions.
+Study takeaway: geological context works best when its purpose, limits, and evidence are understood.
+Core idea: atmosphere studies measure pressure, temperature, dust, and atmospheric composition.
+Purpose: atmosphere studies helps teams compare weather and long-term climate behavior.
+Context: In Mars Science and Robotic Missions, atmosphere studies is used while teams select a landing site, gather measurements, validate evidence, and compare geological records.
+Example context: a Mars rover analyzes rocks to investigate the planet's environmental history. This illustrates how atmosphere studies can help teams compare weather and long-term climate behavior.
+Inputs: Before using atmosphere studies, identify orbital maps, surface images, sensor readings, and mission constraints.
+Evaluation: Review atmosphere studies using measurement confidence, sample diversity, rover health, and science return.
+Risk review: A design involving atmosphere studies should be reviewed for this risk: dust, radiation, difficult terrain, and communication delay.
+Safeguard: For atmosphere studies, teams can test autonomy, calibrate sensors, and preserve uncertainty with every measurement.
+Design contract: State the responsibility of atmosphere studies before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for atmosphere studies.
+Correctness check: Compare the output of atmosphere studies with an independent expected result.
+Performance check: Measure atmosphere studies with realistic input sizes and record the environment.
+Capacity check: Estimate how atmosphere studies behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving atmosphere studies.
+Recovery plan: Decide how to restore a safe state after atmosphere studies encounters a failure.
+Integration note: Document how atmosphere studies exchanges information with neighboring components.
+Data quality: Confirm that records used by atmosphere studies are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near atmosphere studies.
+Privacy review: Collect only information needed for the purpose of atmosphere studies.
+Reliability review: Identify dependencies that could interrupt atmosphere studies and prepare alternatives.
+Maintenance note: Keep configuration and ownership for atmosphere studies visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger atmosphere studies failure.
+Documentation note: Record assumptions that affect how atmosphere studies should be interpreted.
+Trade-off: Compare the benefits of atmosphere studies with its operational cost and added complexity.
+Usability check: Explain the result of atmosphere studies in terms that its intended users can understand.
+Monitoring plan: Track measurement confidence, sample diversity, rover health, and science return so changes in atmosphere studies are noticed before they become incidents.
+Review question: Ask whether atmosphere studies remains appropriate in this scenario: a Mars rover analyzes rocks to investigate the planet's environmental history.
+Improvement idea: Use measured evidence to refine atmosphere studies, rather than relying on guesswork.
+Team discussion: Explain how atmosphere studies supports the wider goal of Mars Science and Robotic Missions.
+Study takeaway: atmosphere studies works best when its purpose, limits, and evidence are understood.
+Core idea: autonomous planning selects rover actions when Earth-based commands are delayed.
+Purpose: autonomous planning helps teams keep progress safe during communication gaps.
+Context: In Mars Science and Robotic Missions, autonomous planning is used while teams select a landing site, gather measurements, validate evidence, and compare geological records.
+Example context: a Mars rover analyzes rocks to investigate the planet's environmental history. This illustrates how autonomous planning can help teams keep progress safe during communication gaps.
+Inputs: Before using autonomous planning, identify orbital maps, surface images, sensor readings, and mission constraints.
+Evaluation: Review autonomous planning using measurement confidence, sample diversity, rover health, and science return.
+Risk review: A design involving autonomous planning should be reviewed for this risk: dust, radiation, difficult terrain, and communication delay.
+Safeguard: For autonomous planning, teams can test autonomy, calibrate sensors, and preserve uncertainty with every measurement.
+Design contract: State the responsibility of autonomous planning before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for autonomous planning.
+Correctness check: Compare the output of autonomous planning with an independent expected result.
+Performance check: Measure autonomous planning with realistic input sizes and record the environment.
+Capacity check: Estimate how autonomous planning behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving autonomous planning.
+Recovery plan: Decide how to restore a safe state after autonomous planning encounters a failure.
+Integration note: Document how autonomous planning exchanges information with neighboring components.
+Data quality: Confirm that records used by autonomous planning are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near autonomous planning.
+Privacy review: Collect only information needed for the purpose of autonomous planning.
+Reliability review: Identify dependencies that could interrupt autonomous planning and prepare alternatives.
+Maintenance note: Keep configuration and ownership for autonomous planning visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger autonomous planning failure.
+Documentation note: Record assumptions that affect how autonomous planning should be interpreted.
+Trade-off: Compare the benefits of autonomous planning with its operational cost and added complexity.
+Usability check: Explain the result of autonomous planning in terms that its intended users can understand.
+Monitoring plan: Track measurement confidence, sample diversity, rover health, and science return so changes in autonomous planning are noticed before they become incidents.
+Review question: Ask whether autonomous planning remains appropriate in this scenario: a Mars rover analyzes rocks to investigate the planet's environmental history.
+Improvement idea: Use measured evidence to refine autonomous planning, rather than relying on guesswork.
+Team discussion: Explain how autonomous planning supports the wider goal of Mars Science and Robotic Missions.
+Study takeaway: autonomous planning works best when its purpose, limits, and evidence are understood.
+Core idea: sample caching stores selected material for possible later return.
+Purpose: sample caching helps teams track provenance and protect sample integrity.
+Context: In Mars Science and Robotic Missions, sample caching is used while teams select a landing site, gather measurements, validate evidence, and compare geological records.
+Example context: a Mars rover analyzes rocks to investigate the planet's environmental history. This illustrates how sample caching can help teams track provenance and protect sample integrity.
+Inputs: Before using sample caching, identify orbital maps, surface images, sensor readings, and mission constraints.
+Evaluation: Review sample caching using measurement confidence, sample diversity, rover health, and science return.
+Risk review: A design involving sample caching should be reviewed for this risk: dust, radiation, difficult terrain, and communication delay.
+Safeguard: For sample caching, teams can test autonomy, calibrate sensors, and preserve uncertainty with every measurement.
+Design contract: State the responsibility of sample caching before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for sample caching.
+Correctness check: Compare the output of sample caching with an independent expected result.
+Performance check: Measure sample caching with realistic input sizes and record the environment.
+Capacity check: Estimate how sample caching behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving sample caching.
+Recovery plan: Decide how to restore a safe state after sample caching encounters a failure.
+Integration note: Document how sample caching exchanges information with neighboring components.
+Data quality: Confirm that records used by sample caching are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near sample caching.
+Privacy review: Collect only information needed for the purpose of sample caching.
+Reliability review: Identify dependencies that could interrupt sample caching and prepare alternatives.
+Maintenance note: Keep configuration and ownership for sample caching visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger sample caching failure.
+Documentation note: Record assumptions that affect how sample caching should be interpreted.
+Trade-off: Compare the benefits of sample caching with its operational cost and added complexity.
+Usability check: Explain the result of sample caching in terms that its intended users can understand.
+Monitoring plan: Track measurement confidence, sample diversity, rover health, and science return so changes in sample caching are noticed before they become incidents.
+Review question: Ask whether sample caching remains appropriate in this scenario: a Mars rover analyzes rocks to investigate the planet's environmental history.
+Improvement idea: Use measured evidence to refine sample caching, rather than relying on guesswork.
+Team discussion: Explain how sample caching supports the wider goal of Mars Science and Robotic Missions.
+Study takeaway: sample caching works best when its purpose, limits, and evidence are understood.
+Core idea: instrument calibration compares sensors with known references or internal standards.
+Purpose: instrument calibration helps teams detect drift and quantify measurement limits.
+Context: In Mars Science and Robotic Missions, instrument calibration is used while teams select a landing site, gather measurements, validate evidence, and compare geological records.
+Example context: a Mars rover analyzes rocks to investigate the planet's environmental history. This illustrates how instrument calibration can help teams detect drift and quantify measurement limits.
+Inputs: Before using instrument calibration, identify orbital maps, surface images, sensor readings, and mission constraints.
+Evaluation: Review instrument calibration using measurement confidence, sample diversity, rover health, and science return.
+Risk review: A design involving instrument calibration should be reviewed for this risk: dust, radiation, difficult terrain, and communication delay.
+Safeguard: For instrument calibration, teams can test autonomy, calibrate sensors, and preserve uncertainty with every measurement.
+Design contract: State the responsibility of instrument calibration before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for instrument calibration.
+Correctness check: Compare the output of instrument calibration with an independent expected result.
+Performance check: Measure instrument calibration with realistic input sizes and record the environment.
+Capacity check: Estimate how instrument calibration behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving instrument calibration.
+Recovery plan: Decide how to restore a safe state after instrument calibration encounters a failure.
+Integration note: Document how instrument calibration exchanges information with neighboring components.
+Data quality: Confirm that records used by instrument calibration are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near instrument calibration.
+Privacy review: Collect only information needed for the purpose of instrument calibration.
+Reliability review: Identify dependencies that could interrupt instrument calibration and prepare alternatives.
+Maintenance note: Keep configuration and ownership for instrument calibration visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger instrument calibration failure.
+Documentation note: Record assumptions that affect how instrument calibration should be interpreted.
+Trade-off: Compare the benefits of instrument calibration with its operational cost and added complexity.
+Usability check: Explain the result of instrument calibration in terms that its intended users can understand.
+Monitoring plan: Track measurement confidence, sample diversity, rover health, and science return so changes in instrument calibration are noticed before they become incidents.
+Review question: Ask whether instrument calibration remains appropriate in this scenario: a Mars rover analyzes rocks to investigate the planet's environmental history.
+Improvement idea: Use measured evidence to refine instrument calibration, rather than relying on guesswork.
+Team discussion: Explain how instrument calibration supports the wider goal of Mars Science and Robotic Missions.
+Study takeaway: instrument calibration works best when its purpose, limits, and evidence are understood.
+Core idea: planetary protection reduces biological contamination between worlds.
+Purpose: planetary protection helps teams protect both scientific evidence and planetary environments.
+Context: In Mars Science and Robotic Missions, planetary protection is used while teams select a landing site, gather measurements, validate evidence, and compare geological records.
+Example context: a Mars rover analyzes rocks to investigate the planet's environmental history. This illustrates how planetary protection can help teams protect both scientific evidence and planetary environments.
+Inputs: Before using planetary protection, identify orbital maps, surface images, sensor readings, and mission constraints.
+Evaluation: Review planetary protection using measurement confidence, sample diversity, rover health, and science return.
+Risk review: A design involving planetary protection should be reviewed for this risk: dust, radiation, difficult terrain, and communication delay.
+Safeguard: For planetary protection, teams can test autonomy, calibrate sensors, and preserve uncertainty with every measurement.
+Design contract: State the responsibility of planetary protection before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for planetary protection.
+Correctness check: Compare the output of planetary protection with an independent expected result.
+Performance check: Measure planetary protection with realistic input sizes and record the environment.
+Capacity check: Estimate how planetary protection behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving planetary protection.
+Recovery plan: Decide how to restore a safe state after planetary protection encounters a failure.
+Integration note: Document how planetary protection exchanges information with neighboring components.
+Data quality: Confirm that records used by planetary protection are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near planetary protection.
+Privacy review: Collect only information needed for the purpose of planetary protection.
+Reliability review: Identify dependencies that could interrupt planetary protection and prepare alternatives.
+Maintenance note: Keep configuration and ownership for planetary protection visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger planetary protection failure.
+Documentation note: Record assumptions that affect how planetary protection should be interpreted.
+Trade-off: Compare the benefits of planetary protection with its operational cost and added complexity.
+Usability check: Explain the result of planetary protection in terms that its intended users can understand.
+Monitoring plan: Track measurement confidence, sample diversity, rover health, and science return so changes in planetary protection are noticed before they become incidents.
+Review question: Ask whether planetary protection remains appropriate in this scenario: a Mars rover analyzes rocks to investigate the planet's environmental history.
+Improvement idea: Use measured evidence to refine planetary protection, rather than relying on guesswork.
+Team discussion: Explain how planetary protection supports the wider goal of Mars Science and Robotic Missions.
+Study takeaway: planetary protection works best when its purpose, limits, and evidence are understood.

@@ -1,0 +1,303 @@
+Original study notes: Computer Architecture and Digital Systems
+Topic overview: Encode instructions, move data, execute operations, and manage hardware resources.
+
+Core idea: instruction sets define operations and state visible to machine-code programs.
+Purpose: instruction sets helps teams connect compiler output with processor behavior.
+Context: In Computer Architecture and Digital Systems, instruction sets is used while teams encode instructions, move data, execute operations, and manage hardware resources.
+Example context: a processor runs a workload while balancing speed, energy, and memory access. This illustrates how instruction sets can help teams connect compiler output with processor behavior.
+Inputs: Before using instruction sets, identify instructions, operands, memory requests, and hardware constraints.
+Evaluation: Review instruction sets using throughput, latency, power use, and cache miss behavior.
+Risk review: A design involving instruction sets should be reviewed for this risk: optimizing one component can create a bottleneck elsewhere.
+Safeguard: For instruction sets, teams can measure complete workloads and account for memory and energy costs.
+Design contract: State the responsibility of instruction sets before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for instruction sets.
+Correctness check: Compare the output of instruction sets with an independent expected result.
+Performance check: Measure instruction sets with realistic input sizes and record the environment.
+Capacity check: Estimate how instruction sets behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving instruction sets.
+Recovery plan: Decide how to restore a safe state after instruction sets encounters a failure.
+Integration note: Document how instruction sets exchanges information with neighboring components.
+Data quality: Confirm that records used by instruction sets are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near instruction sets.
+Privacy review: Collect only information needed for the purpose of instruction sets.
+Reliability review: Identify dependencies that could interrupt instruction sets and prepare alternatives.
+Maintenance note: Keep configuration and ownership for instruction sets visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger instruction sets failure.
+Documentation note: Record assumptions that affect how instruction sets should be interpreted.
+Trade-off: Compare the benefits of instruction sets with its operational cost and added complexity.
+Usability check: Explain the result of instruction sets in terms that its intended users can understand.
+Monitoring plan: Track throughput, latency, power use, and cache miss behavior so changes in instruction sets are noticed before they become incidents.
+Review question: Ask whether instruction sets remains appropriate in this scenario: a processor runs a workload while balancing speed, energy, and memory access.
+Improvement idea: Use measured evidence to refine instruction sets, rather than relying on guesswork.
+Team discussion: Explain how instruction sets supports the wider goal of Computer Architecture and Digital Systems.
+Study takeaway: instruction sets works best when its purpose, limits, and evidence are understood.
+Core idea: processor pipelines overlap stages of instruction processing.
+Purpose: processor pipelines helps teams increase throughput while managing dependencies.
+Context: In Computer Architecture and Digital Systems, processor pipelines is used while teams encode instructions, move data, execute operations, and manage hardware resources.
+Example context: a processor runs a workload while balancing speed, energy, and memory access. This illustrates how processor pipelines can help teams increase throughput while managing dependencies.
+Inputs: Before using processor pipelines, identify instructions, operands, memory requests, and hardware constraints.
+Evaluation: Review processor pipelines using throughput, latency, power use, and cache miss behavior.
+Risk review: A design involving processor pipelines should be reviewed for this risk: optimizing one component can create a bottleneck elsewhere.
+Safeguard: For processor pipelines, teams can measure complete workloads and account for memory and energy costs.
+Design contract: State the responsibility of processor pipelines before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for processor pipelines.
+Correctness check: Compare the output of processor pipelines with an independent expected result.
+Performance check: Measure processor pipelines with realistic input sizes and record the environment.
+Capacity check: Estimate how processor pipelines behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving processor pipelines.
+Recovery plan: Decide how to restore a safe state after processor pipelines encounters a failure.
+Integration note: Document how processor pipelines exchanges information with neighboring components.
+Data quality: Confirm that records used by processor pipelines are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near processor pipelines.
+Privacy review: Collect only information needed for the purpose of processor pipelines.
+Reliability review: Identify dependencies that could interrupt processor pipelines and prepare alternatives.
+Maintenance note: Keep configuration and ownership for processor pipelines visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger processor pipelines failure.
+Documentation note: Record assumptions that affect how processor pipelines should be interpreted.
+Trade-off: Compare the benefits of processor pipelines with its operational cost and added complexity.
+Usability check: Explain the result of processor pipelines in terms that its intended users can understand.
+Monitoring plan: Track throughput, latency, power use, and cache miss behavior so changes in processor pipelines are noticed before they become incidents.
+Review question: Ask whether processor pipelines remains appropriate in this scenario: a processor runs a workload while balancing speed, energy, and memory access.
+Improvement idea: Use measured evidence to refine processor pipelines, rather than relying on guesswork.
+Team discussion: Explain how processor pipelines supports the wider goal of Computer Architecture and Digital Systems.
+Study takeaway: processor pipelines works best when its purpose, limits, and evidence are understood.
+Core idea: caches keep selected data close to a processor for faster access.
+Purpose: caches helps teams understand locality, misses, and replacement.
+Context: In Computer Architecture and Digital Systems, caches is used while teams encode instructions, move data, execute operations, and manage hardware resources.
+Example context: a processor runs a workload while balancing speed, energy, and memory access. This illustrates how caches can help teams understand locality, misses, and replacement.
+Inputs: Before using caches, identify instructions, operands, memory requests, and hardware constraints.
+Evaluation: Review caches using throughput, latency, power use, and cache miss behavior.
+Risk review: A design involving caches should be reviewed for this risk: optimizing one component can create a bottleneck elsewhere.
+Safeguard: For caches, teams can measure complete workloads and account for memory and energy costs.
+Design contract: State the responsibility of caches before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for caches.
+Correctness check: Compare the output of caches with an independent expected result.
+Performance check: Measure caches with realistic input sizes and record the environment.
+Capacity check: Estimate how caches behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving caches.
+Recovery plan: Decide how to restore a safe state after caches encounters a failure.
+Integration note: Document how caches exchanges information with neighboring components.
+Data quality: Confirm that records used by caches are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near caches.
+Privacy review: Collect only information needed for the purpose of caches.
+Reliability review: Identify dependencies that could interrupt caches and prepare alternatives.
+Maintenance note: Keep configuration and ownership for caches visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger caches failure.
+Documentation note: Record assumptions that affect how caches should be interpreted.
+Trade-off: Compare the benefits of caches with its operational cost and added complexity.
+Usability check: Explain the result of caches in terms that its intended users can understand.
+Monitoring plan: Track throughput, latency, power use, and cache miss behavior so changes in caches are noticed before they become incidents.
+Review question: Ask whether caches remains appropriate in this scenario: a processor runs a workload while balancing speed, energy, and memory access.
+Improvement idea: Use measured evidence to refine caches, rather than relying on guesswork.
+Team discussion: Explain how caches supports the wider goal of Computer Architecture and Digital Systems.
+Study takeaway: caches works best when its purpose, limits, and evidence are understood.
+Core idea: main memory stores active program data outside processor registers.
+Purpose: main memory helps teams balance capacity, latency, and bandwidth.
+Context: In Computer Architecture and Digital Systems, main memory is used while teams encode instructions, move data, execute operations, and manage hardware resources.
+Example context: a processor runs a workload while balancing speed, energy, and memory access. This illustrates how main memory can help teams balance capacity, latency, and bandwidth.
+Inputs: Before using main memory, identify instructions, operands, memory requests, and hardware constraints.
+Evaluation: Review main memory using throughput, latency, power use, and cache miss behavior.
+Risk review: A design involving main memory should be reviewed for this risk: optimizing one component can create a bottleneck elsewhere.
+Safeguard: For main memory, teams can measure complete workloads and account for memory and energy costs.
+Design contract: State the responsibility of main memory before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for main memory.
+Correctness check: Compare the output of main memory with an independent expected result.
+Performance check: Measure main memory with realistic input sizes and record the environment.
+Capacity check: Estimate how main memory behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving main memory.
+Recovery plan: Decide how to restore a safe state after main memory encounters a failure.
+Integration note: Document how main memory exchanges information with neighboring components.
+Data quality: Confirm that records used by main memory are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near main memory.
+Privacy review: Collect only information needed for the purpose of main memory.
+Reliability review: Identify dependencies that could interrupt main memory and prepare alternatives.
+Maintenance note: Keep configuration and ownership for main memory visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger main memory failure.
+Documentation note: Record assumptions that affect how main memory should be interpreted.
+Trade-off: Compare the benefits of main memory with its operational cost and added complexity.
+Usability check: Explain the result of main memory in terms that its intended users can understand.
+Monitoring plan: Track throughput, latency, power use, and cache miss behavior so changes in main memory are noticed before they become incidents.
+Review question: Ask whether main memory remains appropriate in this scenario: a processor runs a workload while balancing speed, energy, and memory access.
+Improvement idea: Use measured evidence to refine main memory, rather than relying on guesswork.
+Team discussion: Explain how main memory supports the wider goal of Computer Architecture and Digital Systems.
+Study takeaway: main memory works best when its purpose, limits, and evidence are understood.
+Core idea: parallel processing executes independent work across multiple computing units.
+Purpose: parallel processing helps teams identify dependencies and synchronization costs.
+Context: In Computer Architecture and Digital Systems, parallel processing is used while teams encode instructions, move data, execute operations, and manage hardware resources.
+Example context: a processor runs a workload while balancing speed, energy, and memory access. This illustrates how parallel processing can help teams identify dependencies and synchronization costs.
+Inputs: Before using parallel processing, identify instructions, operands, memory requests, and hardware constraints.
+Evaluation: Review parallel processing using throughput, latency, power use, and cache miss behavior.
+Risk review: A design involving parallel processing should be reviewed for this risk: optimizing one component can create a bottleneck elsewhere.
+Safeguard: For parallel processing, teams can measure complete workloads and account for memory and energy costs.
+Design contract: State the responsibility of parallel processing before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for parallel processing.
+Correctness check: Compare the output of parallel processing with an independent expected result.
+Performance check: Measure parallel processing with realistic input sizes and record the environment.
+Capacity check: Estimate how parallel processing behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving parallel processing.
+Recovery plan: Decide how to restore a safe state after parallel processing encounters a failure.
+Integration note: Document how parallel processing exchanges information with neighboring components.
+Data quality: Confirm that records used by parallel processing are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near parallel processing.
+Privacy review: Collect only information needed for the purpose of parallel processing.
+Reliability review: Identify dependencies that could interrupt parallel processing and prepare alternatives.
+Maintenance note: Keep configuration and ownership for parallel processing visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger parallel processing failure.
+Documentation note: Record assumptions that affect how parallel processing should be interpreted.
+Trade-off: Compare the benefits of parallel processing with its operational cost and added complexity.
+Usability check: Explain the result of parallel processing in terms that its intended users can understand.
+Monitoring plan: Track throughput, latency, power use, and cache miss behavior so changes in parallel processing are noticed before they become incidents.
+Review question: Ask whether parallel processing remains appropriate in this scenario: a processor runs a workload while balancing speed, energy, and memory access.
+Improvement idea: Use measured evidence to refine parallel processing, rather than relying on guesswork.
+Team discussion: Explain how parallel processing supports the wider goal of Computer Architecture and Digital Systems.
+Study takeaway: parallel processing works best when its purpose, limits, and evidence are understood.
+Core idea: input and output moves information between processors and external devices.
+Purpose: input and output helps teams handle different speeds and interface rules.
+Context: In Computer Architecture and Digital Systems, input and output is used while teams encode instructions, move data, execute operations, and manage hardware resources.
+Example context: a processor runs a workload while balancing speed, energy, and memory access. This illustrates how input and output can help teams handle different speeds and interface rules.
+Inputs: Before using input and output, identify instructions, operands, memory requests, and hardware constraints.
+Evaluation: Review input and output using throughput, latency, power use, and cache miss behavior.
+Risk review: A design involving input and output should be reviewed for this risk: optimizing one component can create a bottleneck elsewhere.
+Safeguard: For input and output, teams can measure complete workloads and account for memory and energy costs.
+Design contract: State the responsibility of input and output before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for input and output.
+Correctness check: Compare the output of input and output with an independent expected result.
+Performance check: Measure input and output with realistic input sizes and record the environment.
+Capacity check: Estimate how input and output behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving input and output.
+Recovery plan: Decide how to restore a safe state after input and output encounters a failure.
+Integration note: Document how input and output exchanges information with neighboring components.
+Data quality: Confirm that records used by input and output are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near input and output.
+Privacy review: Collect only information needed for the purpose of input and output.
+Reliability review: Identify dependencies that could interrupt input and output and prepare alternatives.
+Maintenance note: Keep configuration and ownership for input and output visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger input and output failure.
+Documentation note: Record assumptions that affect how input and output should be interpreted.
+Trade-off: Compare the benefits of input and output with its operational cost and added complexity.
+Usability check: Explain the result of input and output in terms that its intended users can understand.
+Monitoring plan: Track throughput, latency, power use, and cache miss behavior so changes in input and output are noticed before they become incidents.
+Review question: Ask whether input and output remains appropriate in this scenario: a processor runs a workload while balancing speed, energy, and memory access.
+Improvement idea: Use measured evidence to refine input and output, rather than relying on guesswork.
+Team discussion: Explain how input and output supports the wider goal of Computer Architecture and Digital Systems.
+Study takeaway: input and output works best when its purpose, limits, and evidence are understood.
+Core idea: virtualization presents logical computing resources above physical hardware.
+Purpose: virtualization helps teams isolate workloads and allocate capacity.
+Context: In Computer Architecture and Digital Systems, virtualization is used while teams encode instructions, move data, execute operations, and manage hardware resources.
+Example context: a processor runs a workload while balancing speed, energy, and memory access. This illustrates how virtualization can help teams isolate workloads and allocate capacity.
+Inputs: Before using virtualization, identify instructions, operands, memory requests, and hardware constraints.
+Evaluation: Review virtualization using throughput, latency, power use, and cache miss behavior.
+Risk review: A design involving virtualization should be reviewed for this risk: optimizing one component can create a bottleneck elsewhere.
+Safeguard: For virtualization, teams can measure complete workloads and account for memory and energy costs.
+Design contract: State the responsibility of virtualization before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for virtualization.
+Correctness check: Compare the output of virtualization with an independent expected result.
+Performance check: Measure virtualization with realistic input sizes and record the environment.
+Capacity check: Estimate how virtualization behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving virtualization.
+Recovery plan: Decide how to restore a safe state after virtualization encounters a failure.
+Integration note: Document how virtualization exchanges information with neighboring components.
+Data quality: Confirm that records used by virtualization are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near virtualization.
+Privacy review: Collect only information needed for the purpose of virtualization.
+Reliability review: Identify dependencies that could interrupt virtualization and prepare alternatives.
+Maintenance note: Keep configuration and ownership for virtualization visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger virtualization failure.
+Documentation note: Record assumptions that affect how virtualization should be interpreted.
+Trade-off: Compare the benefits of virtualization with its operational cost and added complexity.
+Usability check: Explain the result of virtualization in terms that its intended users can understand.
+Monitoring plan: Track throughput, latency, power use, and cache miss behavior so changes in virtualization are noticed before they become incidents.
+Review question: Ask whether virtualization remains appropriate in this scenario: a processor runs a workload while balancing speed, energy, and memory access.
+Improvement idea: Use measured evidence to refine virtualization, rather than relying on guesswork.
+Team discussion: Explain how virtualization supports the wider goal of Computer Architecture and Digital Systems.
+Study takeaway: virtualization works best when its purpose, limits, and evidence are understood.
+Core idea: energy efficiency measures useful computation against power consumption.
+Purpose: energy efficiency helps teams consider workload, cooling, and device limits.
+Context: In Computer Architecture and Digital Systems, energy efficiency is used while teams encode instructions, move data, execute operations, and manage hardware resources.
+Example context: a processor runs a workload while balancing speed, energy, and memory access. This illustrates how energy efficiency can help teams consider workload, cooling, and device limits.
+Inputs: Before using energy efficiency, identify instructions, operands, memory requests, and hardware constraints.
+Evaluation: Review energy efficiency using throughput, latency, power use, and cache miss behavior.
+Risk review: A design involving energy efficiency should be reviewed for this risk: optimizing one component can create a bottleneck elsewhere.
+Safeguard: For energy efficiency, teams can measure complete workloads and account for memory and energy costs.
+Design contract: State the responsibility of energy efficiency before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for energy efficiency.
+Correctness check: Compare the output of energy efficiency with an independent expected result.
+Performance check: Measure energy efficiency with realistic input sizes and record the environment.
+Capacity check: Estimate how energy efficiency behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving energy efficiency.
+Recovery plan: Decide how to restore a safe state after energy efficiency encounters a failure.
+Integration note: Document how energy efficiency exchanges information with neighboring components.
+Data quality: Confirm that records used by energy efficiency are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near energy efficiency.
+Privacy review: Collect only information needed for the purpose of energy efficiency.
+Reliability review: Identify dependencies that could interrupt energy efficiency and prepare alternatives.
+Maintenance note: Keep configuration and ownership for energy efficiency visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger energy efficiency failure.
+Documentation note: Record assumptions that affect how energy efficiency should be interpreted.
+Trade-off: Compare the benefits of energy efficiency with its operational cost and added complexity.
+Usability check: Explain the result of energy efficiency in terms that its intended users can understand.
+Monitoring plan: Track throughput, latency, power use, and cache miss behavior so changes in energy efficiency are noticed before they become incidents.
+Review question: Ask whether energy efficiency remains appropriate in this scenario: a processor runs a workload while balancing speed, energy, and memory access.
+Improvement idea: Use measured evidence to refine energy efficiency, rather than relying on guesswork.
+Team discussion: Explain how energy efficiency supports the wider goal of Computer Architecture and Digital Systems.
+Study takeaway: energy efficiency works best when its purpose, limits, and evidence are understood.
+Core idea: benchmarking compares system behavior under defined workloads.
+Purpose: benchmarking helps teams report configuration and avoid misleading comparisons.
+Context: In Computer Architecture and Digital Systems, benchmarking is used while teams encode instructions, move data, execute operations, and manage hardware resources.
+Example context: a processor runs a workload while balancing speed, energy, and memory access. This illustrates how benchmarking can help teams report configuration and avoid misleading comparisons.
+Inputs: Before using benchmarking, identify instructions, operands, memory requests, and hardware constraints.
+Evaluation: Review benchmarking using throughput, latency, power use, and cache miss behavior.
+Risk review: A design involving benchmarking should be reviewed for this risk: optimizing one component can create a bottleneck elsewhere.
+Safeguard: For benchmarking, teams can measure complete workloads and account for memory and energy costs.
+Design contract: State the responsibility of benchmarking before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for benchmarking.
+Correctness check: Compare the output of benchmarking with an independent expected result.
+Performance check: Measure benchmarking with realistic input sizes and record the environment.
+Capacity check: Estimate how benchmarking behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving benchmarking.
+Recovery plan: Decide how to restore a safe state after benchmarking encounters a failure.
+Integration note: Document how benchmarking exchanges information with neighboring components.
+Data quality: Confirm that records used by benchmarking are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near benchmarking.
+Privacy review: Collect only information needed for the purpose of benchmarking.
+Reliability review: Identify dependencies that could interrupt benchmarking and prepare alternatives.
+Maintenance note: Keep configuration and ownership for benchmarking visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger benchmarking failure.
+Documentation note: Record assumptions that affect how benchmarking should be interpreted.
+Trade-off: Compare the benefits of benchmarking with its operational cost and added complexity.
+Usability check: Explain the result of benchmarking in terms that its intended users can understand.
+Monitoring plan: Track throughput, latency, power use, and cache miss behavior so changes in benchmarking are noticed before they become incidents.
+Review question: Ask whether benchmarking remains appropriate in this scenario: a processor runs a workload while balancing speed, energy, and memory access.
+Improvement idea: Use measured evidence to refine benchmarking, rather than relying on guesswork.
+Team discussion: Explain how benchmarking supports the wider goal of Computer Architecture and Digital Systems.
+Study takeaway: benchmarking works best when its purpose, limits, and evidence are understood.
+Core idea: fault tolerance continues or recovers operation when components fail.
+Purpose: fault tolerance helps teams identify failure domains and recovery behavior.
+Context: In Computer Architecture and Digital Systems, fault tolerance is used while teams encode instructions, move data, execute operations, and manage hardware resources.
+Example context: a processor runs a workload while balancing speed, energy, and memory access. This illustrates how fault tolerance can help teams identify failure domains and recovery behavior.
+Inputs: Before using fault tolerance, identify instructions, operands, memory requests, and hardware constraints.
+Evaluation: Review fault tolerance using throughput, latency, power use, and cache miss behavior.
+Risk review: A design involving fault tolerance should be reviewed for this risk: optimizing one component can create a bottleneck elsewhere.
+Safeguard: For fault tolerance, teams can measure complete workloads and account for memory and energy costs.
+Design contract: State the responsibility of fault tolerance before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for fault tolerance.
+Correctness check: Compare the output of fault tolerance with an independent expected result.
+Performance check: Measure fault tolerance with realistic input sizes and record the environment.
+Capacity check: Estimate how fault tolerance behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving fault tolerance.
+Recovery plan: Decide how to restore a safe state after fault tolerance encounters a failure.
+Integration note: Document how fault tolerance exchanges information with neighboring components.
+Data quality: Confirm that records used by fault tolerance are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near fault tolerance.
+Privacy review: Collect only information needed for the purpose of fault tolerance.
+Reliability review: Identify dependencies that could interrupt fault tolerance and prepare alternatives.
+Maintenance note: Keep configuration and ownership for fault tolerance visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger fault tolerance failure.
+Documentation note: Record assumptions that affect how fault tolerance should be interpreted.
+Trade-off: Compare the benefits of fault tolerance with its operational cost and added complexity.
+Usability check: Explain the result of fault tolerance in terms that its intended users can understand.
+Monitoring plan: Track throughput, latency, power use, and cache miss behavior so changes in fault tolerance are noticed before they become incidents.
+Review question: Ask whether fault tolerance remains appropriate in this scenario: a processor runs a workload while balancing speed, energy, and memory access.
+Improvement idea: Use measured evidence to refine fault tolerance, rather than relying on guesswork.
+Team discussion: Explain how fault tolerance supports the wider goal of Computer Architecture and Digital Systems.
+Study takeaway: fault tolerance works best when its purpose, limits, and evidence are understood.

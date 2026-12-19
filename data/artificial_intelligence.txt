@@ -1,0 +1,303 @@
+Original study notes: Artificial Intelligence Systems
+Topic overview: Define a task, prepare examples, train a model, evaluate it, and monitor deployment.
+
+Core idea: intelligent agents observe an environment and choose actions toward stated goals.
+Purpose: intelligent agents helps teams connect perception, decisions, and feedback.
+Context: In Artificial Intelligence Systems, intelligent agents is used while teams define a task, prepare examples, train a model, evaluate it, and monitor deployment.
+Example context: an assistant classifies support requests and proposes useful responses. This illustrates how intelligent agents can help teams connect perception, decisions, and feedback.
+Inputs: Before using intelligent agents, identify representative examples, labels, task boundaries, and privacy rules.
+Evaluation: Review intelligent agents using task quality, error rates, latency, robustness, and user impact.
+Risk review: A design involving intelligent agents should be reviewed for this risk: unrepresentative data can create confident but unreliable predictions.
+Safeguard: For intelligent agents, teams can use held-out evaluations, human review, and documented limitations.
+Design contract: State the responsibility of intelligent agents before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for intelligent agents.
+Correctness check: Compare the output of intelligent agents with an independent expected result.
+Performance check: Measure intelligent agents with realistic input sizes and record the environment.
+Capacity check: Estimate how intelligent agents behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving intelligent agents.
+Recovery plan: Decide how to restore a safe state after intelligent agents encounters a failure.
+Integration note: Document how intelligent agents exchanges information with neighboring components.
+Data quality: Confirm that records used by intelligent agents are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near intelligent agents.
+Privacy review: Collect only information needed for the purpose of intelligent agents.
+Reliability review: Identify dependencies that could interrupt intelligent agents and prepare alternatives.
+Maintenance note: Keep configuration and ownership for intelligent agents visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger intelligent agents failure.
+Documentation note: Record assumptions that affect how intelligent agents should be interpreted.
+Trade-off: Compare the benefits of intelligent agents with its operational cost and added complexity.
+Usability check: Explain the result of intelligent agents in terms that its intended users can understand.
+Monitoring plan: Track task quality, error rates, latency, robustness, and user impact so changes in intelligent agents are noticed before they become incidents.
+Review question: Ask whether intelligent agents remains appropriate in this scenario: an assistant classifies support requests and proposes useful responses.
+Improvement idea: Use measured evidence to refine intelligent agents, rather than relying on guesswork.
+Team discussion: Explain how intelligent agents supports the wider goal of Artificial Intelligence Systems.
+Study takeaway: intelligent agents works best when its purpose, limits, and evidence are understood.
+Core idea: knowledge representation encodes facts and relationships in a form a system can use.
+Purpose: knowledge representation helps teams make assumptions and available evidence explicit.
+Context: In Artificial Intelligence Systems, knowledge representation is used while teams define a task, prepare examples, train a model, evaluate it, and monitor deployment.
+Example context: an assistant classifies support requests and proposes useful responses. This illustrates how knowledge representation can help teams make assumptions and available evidence explicit.
+Inputs: Before using knowledge representation, identify representative examples, labels, task boundaries, and privacy rules.
+Evaluation: Review knowledge representation using task quality, error rates, latency, robustness, and user impact.
+Risk review: A design involving knowledge representation should be reviewed for this risk: unrepresentative data can create confident but unreliable predictions.
+Safeguard: For knowledge representation, teams can use held-out evaluations, human review, and documented limitations.
+Design contract: State the responsibility of knowledge representation before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for knowledge representation.
+Correctness check: Compare the output of knowledge representation with an independent expected result.
+Performance check: Measure knowledge representation with realistic input sizes and record the environment.
+Capacity check: Estimate how knowledge representation behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving knowledge representation.
+Recovery plan: Decide how to restore a safe state after knowledge representation encounters a failure.
+Integration note: Document how knowledge representation exchanges information with neighboring components.
+Data quality: Confirm that records used by knowledge representation are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near knowledge representation.
+Privacy review: Collect only information needed for the purpose of knowledge representation.
+Reliability review: Identify dependencies that could interrupt knowledge representation and prepare alternatives.
+Maintenance note: Keep configuration and ownership for knowledge representation visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger knowledge representation failure.
+Documentation note: Record assumptions that affect how knowledge representation should be interpreted.
+Trade-off: Compare the benefits of knowledge representation with its operational cost and added complexity.
+Usability check: Explain the result of knowledge representation in terms that its intended users can understand.
+Monitoring plan: Track task quality, error rates, latency, robustness, and user impact so changes in knowledge representation are noticed before they become incidents.
+Review question: Ask whether knowledge representation remains appropriate in this scenario: an assistant classifies support requests and proposes useful responses.
+Improvement idea: Use measured evidence to refine knowledge representation, rather than relying on guesswork.
+Team discussion: Explain how knowledge representation supports the wider goal of Artificial Intelligence Systems.
+Study takeaway: knowledge representation works best when its purpose, limits, and evidence are understood.
+Core idea: machine learning uses examples to estimate patterns instead of relying only on hand-written rules.
+Purpose: machine learning helps teams adapt behavior to data while testing generalization.
+Context: In Artificial Intelligence Systems, machine learning is used while teams define a task, prepare examples, train a model, evaluate it, and monitor deployment.
+Example context: an assistant classifies support requests and proposes useful responses. This illustrates how machine learning can help teams adapt behavior to data while testing generalization.
+Inputs: Before using machine learning, identify representative examples, labels, task boundaries, and privacy rules.
+Evaluation: Review machine learning using task quality, error rates, latency, robustness, and user impact.
+Risk review: A design involving machine learning should be reviewed for this risk: unrepresentative data can create confident but unreliable predictions.
+Safeguard: For machine learning, teams can use held-out evaluations, human review, and documented limitations.
+Design contract: State the responsibility of machine learning before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for machine learning.
+Correctness check: Compare the output of machine learning with an independent expected result.
+Performance check: Measure machine learning with realistic input sizes and record the environment.
+Capacity check: Estimate how machine learning behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving machine learning.
+Recovery plan: Decide how to restore a safe state after machine learning encounters a failure.
+Integration note: Document how machine learning exchanges information with neighboring components.
+Data quality: Confirm that records used by machine learning are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near machine learning.
+Privacy review: Collect only information needed for the purpose of machine learning.
+Reliability review: Identify dependencies that could interrupt machine learning and prepare alternatives.
+Maintenance note: Keep configuration and ownership for machine learning visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger machine learning failure.
+Documentation note: Record assumptions that affect how machine learning should be interpreted.
+Trade-off: Compare the benefits of machine learning with its operational cost and added complexity.
+Usability check: Explain the result of machine learning in terms that its intended users can understand.
+Monitoring plan: Track task quality, error rates, latency, robustness, and user impact so changes in machine learning are noticed before they become incidents.
+Review question: Ask whether machine learning remains appropriate in this scenario: an assistant classifies support requests and proposes useful responses.
+Improvement idea: Use measured evidence to refine machine learning, rather than relying on guesswork.
+Team discussion: Explain how machine learning supports the wider goal of Artificial Intelligence Systems.
+Study takeaway: machine learning works best when its purpose, limits, and evidence are understood.
+Core idea: training data provides examples from which model parameters are learned.
+Purpose: training data helps teams check coverage, consent, quality, and possible imbalance.
+Context: In Artificial Intelligence Systems, training data is used while teams define a task, prepare examples, train a model, evaluate it, and monitor deployment.
+Example context: an assistant classifies support requests and proposes useful responses. This illustrates how training data can help teams check coverage, consent, quality, and possible imbalance.
+Inputs: Before using training data, identify representative examples, labels, task boundaries, and privacy rules.
+Evaluation: Review training data using task quality, error rates, latency, robustness, and user impact.
+Risk review: A design involving training data should be reviewed for this risk: unrepresentative data can create confident but unreliable predictions.
+Safeguard: For training data, teams can use held-out evaluations, human review, and documented limitations.
+Design contract: State the responsibility of training data before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for training data.
+Correctness check: Compare the output of training data with an independent expected result.
+Performance check: Measure training data with realistic input sizes and record the environment.
+Capacity check: Estimate how training data behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving training data.
+Recovery plan: Decide how to restore a safe state after training data encounters a failure.
+Integration note: Document how training data exchanges information with neighboring components.
+Data quality: Confirm that records used by training data are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near training data.
+Privacy review: Collect only information needed for the purpose of training data.
+Reliability review: Identify dependencies that could interrupt training data and prepare alternatives.
+Maintenance note: Keep configuration and ownership for training data visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger training data failure.
+Documentation note: Record assumptions that affect how training data should be interpreted.
+Trade-off: Compare the benefits of training data with its operational cost and added complexity.
+Usability check: Explain the result of training data in terms that its intended users can understand.
+Monitoring plan: Track task quality, error rates, latency, robustness, and user impact so changes in training data are noticed before they become incidents.
+Review question: Ask whether training data remains appropriate in this scenario: an assistant classifies support requests and proposes useful responses.
+Improvement idea: Use measured evidence to refine training data, rather than relying on guesswork.
+Team discussion: Explain how training data supports the wider goal of Artificial Intelligence Systems.
+Study takeaway: training data works best when its purpose, limits, and evidence are understood.
+Core idea: neural networks combine layers of parameterized transformations.
+Purpose: neural networks helps teams represent complicated relationships between inputs and outputs.
+Context: In Artificial Intelligence Systems, neural networks is used while teams define a task, prepare examples, train a model, evaluate it, and monitor deployment.
+Example context: an assistant classifies support requests and proposes useful responses. This illustrates how neural networks can help teams represent complicated relationships between inputs and outputs.
+Inputs: Before using neural networks, identify representative examples, labels, task boundaries, and privacy rules.
+Evaluation: Review neural networks using task quality, error rates, latency, robustness, and user impact.
+Risk review: A design involving neural networks should be reviewed for this risk: unrepresentative data can create confident but unreliable predictions.
+Safeguard: For neural networks, teams can use held-out evaluations, human review, and documented limitations.
+Design contract: State the responsibility of neural networks before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for neural networks.
+Correctness check: Compare the output of neural networks with an independent expected result.
+Performance check: Measure neural networks with realistic input sizes and record the environment.
+Capacity check: Estimate how neural networks behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving neural networks.
+Recovery plan: Decide how to restore a safe state after neural networks encounters a failure.
+Integration note: Document how neural networks exchanges information with neighboring components.
+Data quality: Confirm that records used by neural networks are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near neural networks.
+Privacy review: Collect only information needed for the purpose of neural networks.
+Reliability review: Identify dependencies that could interrupt neural networks and prepare alternatives.
+Maintenance note: Keep configuration and ownership for neural networks visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger neural networks failure.
+Documentation note: Record assumptions that affect how neural networks should be interpreted.
+Trade-off: Compare the benefits of neural networks with its operational cost and added complexity.
+Usability check: Explain the result of neural networks in terms that its intended users can understand.
+Monitoring plan: Track task quality, error rates, latency, robustness, and user impact so changes in neural networks are noticed before they become incidents.
+Review question: Ask whether neural networks remains appropriate in this scenario: an assistant classifies support requests and proposes useful responses.
+Improvement idea: Use measured evidence to refine neural networks, rather than relying on guesswork.
+Team discussion: Explain how neural networks supports the wider goal of Artificial Intelligence Systems.
+Study takeaway: neural networks works best when its purpose, limits, and evidence are understood.
+Core idea: optimization adjusts parameters to reduce a defined training objective.
+Purpose: optimization helps teams track convergence and detect unstable training.
+Context: In Artificial Intelligence Systems, optimization is used while teams define a task, prepare examples, train a model, evaluate it, and monitor deployment.
+Example context: an assistant classifies support requests and proposes useful responses. This illustrates how optimization can help teams track convergence and detect unstable training.
+Inputs: Before using optimization, identify representative examples, labels, task boundaries, and privacy rules.
+Evaluation: Review optimization using task quality, error rates, latency, robustness, and user impact.
+Risk review: A design involving optimization should be reviewed for this risk: unrepresentative data can create confident but unreliable predictions.
+Safeguard: For optimization, teams can use held-out evaluations, human review, and documented limitations.
+Design contract: State the responsibility of optimization before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for optimization.
+Correctness check: Compare the output of optimization with an independent expected result.
+Performance check: Measure optimization with realistic input sizes and record the environment.
+Capacity check: Estimate how optimization behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving optimization.
+Recovery plan: Decide how to restore a safe state after optimization encounters a failure.
+Integration note: Document how optimization exchanges information with neighboring components.
+Data quality: Confirm that records used by optimization are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near optimization.
+Privacy review: Collect only information needed for the purpose of optimization.
+Reliability review: Identify dependencies that could interrupt optimization and prepare alternatives.
+Maintenance note: Keep configuration and ownership for optimization visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger optimization failure.
+Documentation note: Record assumptions that affect how optimization should be interpreted.
+Trade-off: Compare the benefits of optimization with its operational cost and added complexity.
+Usability check: Explain the result of optimization in terms that its intended users can understand.
+Monitoring plan: Track task quality, error rates, latency, robustness, and user impact so changes in optimization are noticed before they become incidents.
+Review question: Ask whether optimization remains appropriate in this scenario: an assistant classifies support requests and proposes useful responses.
+Improvement idea: Use measured evidence to refine optimization, rather than relying on guesswork.
+Team discussion: Explain how optimization supports the wider goal of Artificial Intelligence Systems.
+Study takeaway: optimization works best when its purpose, limits, and evidence are understood.
+Core idea: inference applies a trained model to new inputs.
+Purpose: inference helps teams measure response quality and serving cost.
+Context: In Artificial Intelligence Systems, inference is used while teams define a task, prepare examples, train a model, evaluate it, and monitor deployment.
+Example context: an assistant classifies support requests and proposes useful responses. This illustrates how inference can help teams measure response quality and serving cost.
+Inputs: Before using inference, identify representative examples, labels, task boundaries, and privacy rules.
+Evaluation: Review inference using task quality, error rates, latency, robustness, and user impact.
+Risk review: A design involving inference should be reviewed for this risk: unrepresentative data can create confident but unreliable predictions.
+Safeguard: For inference, teams can use held-out evaluations, human review, and documented limitations.
+Design contract: State the responsibility of inference before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for inference.
+Correctness check: Compare the output of inference with an independent expected result.
+Performance check: Measure inference with realistic input sizes and record the environment.
+Capacity check: Estimate how inference behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving inference.
+Recovery plan: Decide how to restore a safe state after inference encounters a failure.
+Integration note: Document how inference exchanges information with neighboring components.
+Data quality: Confirm that records used by inference are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near inference.
+Privacy review: Collect only information needed for the purpose of inference.
+Reliability review: Identify dependencies that could interrupt inference and prepare alternatives.
+Maintenance note: Keep configuration and ownership for inference visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger inference failure.
+Documentation note: Record assumptions that affect how inference should be interpreted.
+Trade-off: Compare the benefits of inference with its operational cost and added complexity.
+Usability check: Explain the result of inference in terms that its intended users can understand.
+Monitoring plan: Track task quality, error rates, latency, robustness, and user impact so changes in inference are noticed before they become incidents.
+Review question: Ask whether inference remains appropriate in this scenario: an assistant classifies support requests and proposes useful responses.
+Improvement idea: Use measured evidence to refine inference, rather than relying on guesswork.
+Team discussion: Explain how inference supports the wider goal of Artificial Intelligence Systems.
+Study takeaway: inference works best when its purpose, limits, and evidence are understood.
+Core idea: evaluation compares system outputs with task-specific evidence.
+Purpose: evaluation helps teams report more than one metric when errors have different costs.
+Context: In Artificial Intelligence Systems, evaluation is used while teams define a task, prepare examples, train a model, evaluate it, and monitor deployment.
+Example context: an assistant classifies support requests and proposes useful responses. This illustrates how evaluation can help teams report more than one metric when errors have different costs.
+Inputs: Before using evaluation, identify representative examples, labels, task boundaries, and privacy rules.
+Evaluation: Review evaluation using task quality, error rates, latency, robustness, and user impact.
+Risk review: A design involving evaluation should be reviewed for this risk: unrepresentative data can create confident but unreliable predictions.
+Safeguard: For evaluation, teams can use held-out evaluations, human review, and documented limitations.
+Design contract: State the responsibility of evaluation before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for evaluation.
+Correctness check: Compare the output of evaluation with an independent expected result.
+Performance check: Measure evaluation with realistic input sizes and record the environment.
+Capacity check: Estimate how evaluation behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving evaluation.
+Recovery plan: Decide how to restore a safe state after evaluation encounters a failure.
+Integration note: Document how evaluation exchanges information with neighboring components.
+Data quality: Confirm that records used by evaluation are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near evaluation.
+Privacy review: Collect only information needed for the purpose of evaluation.
+Reliability review: Identify dependencies that could interrupt evaluation and prepare alternatives.
+Maintenance note: Keep configuration and ownership for evaluation visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger evaluation failure.
+Documentation note: Record assumptions that affect how evaluation should be interpreted.
+Trade-off: Compare the benefits of evaluation with its operational cost and added complexity.
+Usability check: Explain the result of evaluation in terms that its intended users can understand.
+Monitoring plan: Track task quality, error rates, latency, robustness, and user impact so changes in evaluation are noticed before they become incidents.
+Review question: Ask whether evaluation remains appropriate in this scenario: an assistant classifies support requests and proposes useful responses.
+Improvement idea: Use measured evidence to refine evaluation, rather than relying on guesswork.
+Team discussion: Explain how evaluation supports the wider goal of Artificial Intelligence Systems.
+Study takeaway: evaluation works best when its purpose, limits, and evidence are understood.
+Core idea: fairness examines whether outcomes differ unjustifiably across groups.
+Purpose: fairness helps teams identify uneven error patterns and affected users.
+Context: In Artificial Intelligence Systems, fairness is used while teams define a task, prepare examples, train a model, evaluate it, and monitor deployment.
+Example context: an assistant classifies support requests and proposes useful responses. This illustrates how fairness can help teams identify uneven error patterns and affected users.
+Inputs: Before using fairness, identify representative examples, labels, task boundaries, and privacy rules.
+Evaluation: Review fairness using task quality, error rates, latency, robustness, and user impact.
+Risk review: A design involving fairness should be reviewed for this risk: unrepresentative data can create confident but unreliable predictions.
+Safeguard: For fairness, teams can use held-out evaluations, human review, and documented limitations.
+Design contract: State the responsibility of fairness before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for fairness.
+Correctness check: Compare the output of fairness with an independent expected result.
+Performance check: Measure fairness with realistic input sizes and record the environment.
+Capacity check: Estimate how fairness behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving fairness.
+Recovery plan: Decide how to restore a safe state after fairness encounters a failure.
+Integration note: Document how fairness exchanges information with neighboring components.
+Data quality: Confirm that records used by fairness are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near fairness.
+Privacy review: Collect only information needed for the purpose of fairness.
+Reliability review: Identify dependencies that could interrupt fairness and prepare alternatives.
+Maintenance note: Keep configuration and ownership for fairness visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger fairness failure.
+Documentation note: Record assumptions that affect how fairness should be interpreted.
+Trade-off: Compare the benefits of fairness with its operational cost and added complexity.
+Usability check: Explain the result of fairness in terms that its intended users can understand.
+Monitoring plan: Track task quality, error rates, latency, robustness, and user impact so changes in fairness are noticed before they become incidents.
+Review question: Ask whether fairness remains appropriate in this scenario: an assistant classifies support requests and proposes useful responses.
+Improvement idea: Use measured evidence to refine fairness, rather than relying on guesswork.
+Team discussion: Explain how fairness supports the wider goal of Artificial Intelligence Systems.
+Study takeaway: fairness works best when its purpose, limits, and evidence are understood.
+Core idea: human oversight lets people review, correct, or escalate model decisions.
+Purpose: human oversight helps teams keep consequential actions accountable.
+Context: In Artificial Intelligence Systems, human oversight is used while teams define a task, prepare examples, train a model, evaluate it, and monitor deployment.
+Example context: an assistant classifies support requests and proposes useful responses. This illustrates how human oversight can help teams keep consequential actions accountable.
+Inputs: Before using human oversight, identify representative examples, labels, task boundaries, and privacy rules.
+Evaluation: Review human oversight using task quality, error rates, latency, robustness, and user impact.
+Risk review: A design involving human oversight should be reviewed for this risk: unrepresentative data can create confident but unreliable predictions.
+Safeguard: For human oversight, teams can use held-out evaluations, human review, and documented limitations.
+Design contract: State the responsibility of human oversight before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for human oversight.
+Correctness check: Compare the output of human oversight with an independent expected result.
+Performance check: Measure human oversight with realistic input sizes and record the environment.
+Capacity check: Estimate how human oversight behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving human oversight.
+Recovery plan: Decide how to restore a safe state after human oversight encounters a failure.
+Integration note: Document how human oversight exchanges information with neighboring components.
+Data quality: Confirm that records used by human oversight are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near human oversight.
+Privacy review: Collect only information needed for the purpose of human oversight.
+Reliability review: Identify dependencies that could interrupt human oversight and prepare alternatives.
+Maintenance note: Keep configuration and ownership for human oversight visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger human oversight failure.
+Documentation note: Record assumptions that affect how human oversight should be interpreted.
+Trade-off: Compare the benefits of human oversight with its operational cost and added complexity.
+Usability check: Explain the result of human oversight in terms that its intended users can understand.
+Monitoring plan: Track task quality, error rates, latency, robustness, and user impact so changes in human oversight are noticed before they become incidents.
+Review question: Ask whether human oversight remains appropriate in this scenario: an assistant classifies support requests and proposes useful responses.
+Improvement idea: Use measured evidence to refine human oversight, rather than relying on guesswork.
+Team discussion: Explain how human oversight supports the wider goal of Artificial Intelligence Systems.
+Study takeaway: human oversight works best when its purpose, limits, and evidence are understood.

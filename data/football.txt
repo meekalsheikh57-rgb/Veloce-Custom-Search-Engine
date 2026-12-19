@@ -1,0 +1,303 @@
+Original study notes: Football, Data, and Performance Technology
+Topic overview: Observe a match, collect events, review patterns, and adapt training or tactics.
+
+Core idea: event data records actions such as passes, shots, tackles, and recoveries.
+Purpose: event data helps teams summarize match activity with consistent definitions.
+Context: In Football, Data, and Performance Technology, event data is used while teams observe a match, collect events, review patterns, and adapt training or tactics.
+Example context: a coaching team compares pressing intensity and passing options after a match. This illustrates how event data can help teams summarize match activity with consistent definitions.
+Inputs: Before using event data, identify event logs, player positions, video, fitness measures, and match context.
+Evaluation: Review event data using chance quality, possession value, workload, and tactical execution.
+Risk review: A design involving event data should be reviewed for this risk: a single statistic can hide context or encourage unsafe workloads.
+Safeguard: For event data, teams can combine quantitative measures with coaching judgment and athlete feedback.
+Design contract: State the responsibility of event data before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for event data.
+Correctness check: Compare the output of event data with an independent expected result.
+Performance check: Measure event data with realistic input sizes and record the environment.
+Capacity check: Estimate how event data behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving event data.
+Recovery plan: Decide how to restore a safe state after event data encounters a failure.
+Integration note: Document how event data exchanges information with neighboring components.
+Data quality: Confirm that records used by event data are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near event data.
+Privacy review: Collect only information needed for the purpose of event data.
+Reliability review: Identify dependencies that could interrupt event data and prepare alternatives.
+Maintenance note: Keep configuration and ownership for event data visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger event data failure.
+Documentation note: Record assumptions that affect how event data should be interpreted.
+Trade-off: Compare the benefits of event data with its operational cost and added complexity.
+Usability check: Explain the result of event data in terms that its intended users can understand.
+Monitoring plan: Track chance quality, possession value, workload, and tactical execution so changes in event data are noticed before they become incidents.
+Review question: Ask whether event data remains appropriate in this scenario: a coaching team compares pressing intensity and passing options after a match.
+Improvement idea: Use measured evidence to refine event data, rather than relying on guesswork.
+Team discussion: Explain how event data supports the wider goal of Football, Data, and Performance Technology.
+Study takeaway: event data works best when its purpose, limits, and evidence are understood.
+Core idea: player tracking estimates player and ball positions over time.
+Purpose: player tracking helps teams study spacing, movement, and team shape.
+Context: In Football, Data, and Performance Technology, player tracking is used while teams observe a match, collect events, review patterns, and adapt training or tactics.
+Example context: a coaching team compares pressing intensity and passing options after a match. This illustrates how player tracking can help teams study spacing, movement, and team shape.
+Inputs: Before using player tracking, identify event logs, player positions, video, fitness measures, and match context.
+Evaluation: Review player tracking using chance quality, possession value, workload, and tactical execution.
+Risk review: A design involving player tracking should be reviewed for this risk: a single statistic can hide context or encourage unsafe workloads.
+Safeguard: For player tracking, teams can combine quantitative measures with coaching judgment and athlete feedback.
+Design contract: State the responsibility of player tracking before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for player tracking.
+Correctness check: Compare the output of player tracking with an independent expected result.
+Performance check: Measure player tracking with realistic input sizes and record the environment.
+Capacity check: Estimate how player tracking behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving player tracking.
+Recovery plan: Decide how to restore a safe state after player tracking encounters a failure.
+Integration note: Document how player tracking exchanges information with neighboring components.
+Data quality: Confirm that records used by player tracking are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near player tracking.
+Privacy review: Collect only information needed for the purpose of player tracking.
+Reliability review: Identify dependencies that could interrupt player tracking and prepare alternatives.
+Maintenance note: Keep configuration and ownership for player tracking visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger player tracking failure.
+Documentation note: Record assumptions that affect how player tracking should be interpreted.
+Trade-off: Compare the benefits of player tracking with its operational cost and added complexity.
+Usability check: Explain the result of player tracking in terms that its intended users can understand.
+Monitoring plan: Track chance quality, possession value, workload, and tactical execution so changes in player tracking are noticed before they become incidents.
+Review question: Ask whether player tracking remains appropriate in this scenario: a coaching team compares pressing intensity and passing options after a match.
+Improvement idea: Use measured evidence to refine player tracking, rather than relying on guesswork.
+Team discussion: Explain how player tracking supports the wider goal of Football, Data, and Performance Technology.
+Study takeaway: player tracking works best when its purpose, limits, and evidence are understood.
+Core idea: expected goals estimates shot scoring probability from selected features.
+Purpose: expected goals helps teams compare chance quality without treating estimates as certainty.
+Context: In Football, Data, and Performance Technology, expected goals is used while teams observe a match, collect events, review patterns, and adapt training or tactics.
+Example context: a coaching team compares pressing intensity and passing options after a match. This illustrates how expected goals can help teams compare chance quality without treating estimates as certainty.
+Inputs: Before using expected goals, identify event logs, player positions, video, fitness measures, and match context.
+Evaluation: Review expected goals using chance quality, possession value, workload, and tactical execution.
+Risk review: A design involving expected goals should be reviewed for this risk: a single statistic can hide context or encourage unsafe workloads.
+Safeguard: For expected goals, teams can combine quantitative measures with coaching judgment and athlete feedback.
+Design contract: State the responsibility of expected goals before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for expected goals.
+Correctness check: Compare the output of expected goals with an independent expected result.
+Performance check: Measure expected goals with realistic input sizes and record the environment.
+Capacity check: Estimate how expected goals behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving expected goals.
+Recovery plan: Decide how to restore a safe state after expected goals encounters a failure.
+Integration note: Document how expected goals exchanges information with neighboring components.
+Data quality: Confirm that records used by expected goals are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near expected goals.
+Privacy review: Collect only information needed for the purpose of expected goals.
+Reliability review: Identify dependencies that could interrupt expected goals and prepare alternatives.
+Maintenance note: Keep configuration and ownership for expected goals visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger expected goals failure.
+Documentation note: Record assumptions that affect how expected goals should be interpreted.
+Trade-off: Compare the benefits of expected goals with its operational cost and added complexity.
+Usability check: Explain the result of expected goals in terms that its intended users can understand.
+Monitoring plan: Track chance quality, possession value, workload, and tactical execution so changes in expected goals are noticed before they become incidents.
+Review question: Ask whether expected goals remains appropriate in this scenario: a coaching team compares pressing intensity and passing options after a match.
+Improvement idea: Use measured evidence to refine expected goals, rather than relying on guesswork.
+Team discussion: Explain how expected goals supports the wider goal of Football, Data, and Performance Technology.
+Study takeaway: expected goals works best when its purpose, limits, and evidence are understood.
+Core idea: passing networks represent players and passes as a changing graph.
+Purpose: passing networks helps teams inspect connections and progression routes.
+Context: In Football, Data, and Performance Technology, passing networks is used while teams observe a match, collect events, review patterns, and adapt training or tactics.
+Example context: a coaching team compares pressing intensity and passing options after a match. This illustrates how passing networks can help teams inspect connections and progression routes.
+Inputs: Before using passing networks, identify event logs, player positions, video, fitness measures, and match context.
+Evaluation: Review passing networks using chance quality, possession value, workload, and tactical execution.
+Risk review: A design involving passing networks should be reviewed for this risk: a single statistic can hide context or encourage unsafe workloads.
+Safeguard: For passing networks, teams can combine quantitative measures with coaching judgment and athlete feedback.
+Design contract: State the responsibility of passing networks before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for passing networks.
+Correctness check: Compare the output of passing networks with an independent expected result.
+Performance check: Measure passing networks with realistic input sizes and record the environment.
+Capacity check: Estimate how passing networks behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving passing networks.
+Recovery plan: Decide how to restore a safe state after passing networks encounters a failure.
+Integration note: Document how passing networks exchanges information with neighboring components.
+Data quality: Confirm that records used by passing networks are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near passing networks.
+Privacy review: Collect only information needed for the purpose of passing networks.
+Reliability review: Identify dependencies that could interrupt passing networks and prepare alternatives.
+Maintenance note: Keep configuration and ownership for passing networks visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger passing networks failure.
+Documentation note: Record assumptions that affect how passing networks should be interpreted.
+Trade-off: Compare the benefits of passing networks with its operational cost and added complexity.
+Usability check: Explain the result of passing networks in terms that its intended users can understand.
+Monitoring plan: Track chance quality, possession value, workload, and tactical execution so changes in passing networks are noticed before they become incidents.
+Review question: Ask whether passing networks remains appropriate in this scenario: a coaching team compares pressing intensity and passing options after a match.
+Improvement idea: Use measured evidence to refine passing networks, rather than relying on guesswork.
+Team discussion: Explain how passing networks supports the wider goal of Football, Data, and Performance Technology.
+Study takeaway: passing networks works best when its purpose, limits, and evidence are understood.
+Core idea: video analysis reviews recorded movement and tactical situations.
+Purpose: video analysis helps teams add context that event counts cannot provide.
+Context: In Football, Data, and Performance Technology, video analysis is used while teams observe a match, collect events, review patterns, and adapt training or tactics.
+Example context: a coaching team compares pressing intensity and passing options after a match. This illustrates how video analysis can help teams add context that event counts cannot provide.
+Inputs: Before using video analysis, identify event logs, player positions, video, fitness measures, and match context.
+Evaluation: Review video analysis using chance quality, possession value, workload, and tactical execution.
+Risk review: A design involving video analysis should be reviewed for this risk: a single statistic can hide context or encourage unsafe workloads.
+Safeguard: For video analysis, teams can combine quantitative measures with coaching judgment and athlete feedback.
+Design contract: State the responsibility of video analysis before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for video analysis.
+Correctness check: Compare the output of video analysis with an independent expected result.
+Performance check: Measure video analysis with realistic input sizes and record the environment.
+Capacity check: Estimate how video analysis behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving video analysis.
+Recovery plan: Decide how to restore a safe state after video analysis encounters a failure.
+Integration note: Document how video analysis exchanges information with neighboring components.
+Data quality: Confirm that records used by video analysis are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near video analysis.
+Privacy review: Collect only information needed for the purpose of video analysis.
+Reliability review: Identify dependencies that could interrupt video analysis and prepare alternatives.
+Maintenance note: Keep configuration and ownership for video analysis visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger video analysis failure.
+Documentation note: Record assumptions that affect how video analysis should be interpreted.
+Trade-off: Compare the benefits of video analysis with its operational cost and added complexity.
+Usability check: Explain the result of video analysis in terms that its intended users can understand.
+Monitoring plan: Track chance quality, possession value, workload, and tactical execution so changes in video analysis are noticed before they become incidents.
+Review question: Ask whether video analysis remains appropriate in this scenario: a coaching team compares pressing intensity and passing options after a match.
+Improvement idea: Use measured evidence to refine video analysis, rather than relying on guesswork.
+Team discussion: Explain how video analysis supports the wider goal of Football, Data, and Performance Technology.
+Study takeaway: video analysis works best when its purpose, limits, and evidence are understood.
+Core idea: training load estimates physical work across sessions and matches.
+Purpose: training load helps teams balance preparation with recovery.
+Context: In Football, Data, and Performance Technology, training load is used while teams observe a match, collect events, review patterns, and adapt training or tactics.
+Example context: a coaching team compares pressing intensity and passing options after a match. This illustrates how training load can help teams balance preparation with recovery.
+Inputs: Before using training load, identify event logs, player positions, video, fitness measures, and match context.
+Evaluation: Review training load using chance quality, possession value, workload, and tactical execution.
+Risk review: A design involving training load should be reviewed for this risk: a single statistic can hide context or encourage unsafe workloads.
+Safeguard: For training load, teams can combine quantitative measures with coaching judgment and athlete feedback.
+Design contract: State the responsibility of training load before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for training load.
+Correctness check: Compare the output of training load with an independent expected result.
+Performance check: Measure training load with realistic input sizes and record the environment.
+Capacity check: Estimate how training load behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving training load.
+Recovery plan: Decide how to restore a safe state after training load encounters a failure.
+Integration note: Document how training load exchanges information with neighboring components.
+Data quality: Confirm that records used by training load are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near training load.
+Privacy review: Collect only information needed for the purpose of training load.
+Reliability review: Identify dependencies that could interrupt training load and prepare alternatives.
+Maintenance note: Keep configuration and ownership for training load visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger training load failure.
+Documentation note: Record assumptions that affect how training load should be interpreted.
+Trade-off: Compare the benefits of training load with its operational cost and added complexity.
+Usability check: Explain the result of training load in terms that its intended users can understand.
+Monitoring plan: Track chance quality, possession value, workload, and tactical execution so changes in training load are noticed before they become incidents.
+Review question: Ask whether training load remains appropriate in this scenario: a coaching team compares pressing intensity and passing options after a match.
+Improvement idea: Use measured evidence to refine training load, rather than relying on guesswork.
+Team discussion: Explain how training load supports the wider goal of Football, Data, and Performance Technology.
+Study takeaway: training load works best when its purpose, limits, and evidence are understood.
+Core idea: wearable sensors measure selected movement or physiological signals.
+Purpose: wearable sensors helps teams check calibration, comfort, and privacy.
+Context: In Football, Data, and Performance Technology, wearable sensors is used while teams observe a match, collect events, review patterns, and adapt training or tactics.
+Example context: a coaching team compares pressing intensity and passing options after a match. This illustrates how wearable sensors can help teams check calibration, comfort, and privacy.
+Inputs: Before using wearable sensors, identify event logs, player positions, video, fitness measures, and match context.
+Evaluation: Review wearable sensors using chance quality, possession value, workload, and tactical execution.
+Risk review: A design involving wearable sensors should be reviewed for this risk: a single statistic can hide context or encourage unsafe workloads.
+Safeguard: For wearable sensors, teams can combine quantitative measures with coaching judgment and athlete feedback.
+Design contract: State the responsibility of wearable sensors before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for wearable sensors.
+Correctness check: Compare the output of wearable sensors with an independent expected result.
+Performance check: Measure wearable sensors with realistic input sizes and record the environment.
+Capacity check: Estimate how wearable sensors behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving wearable sensors.
+Recovery plan: Decide how to restore a safe state after wearable sensors encounters a failure.
+Integration note: Document how wearable sensors exchanges information with neighboring components.
+Data quality: Confirm that records used by wearable sensors are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near wearable sensors.
+Privacy review: Collect only information needed for the purpose of wearable sensors.
+Reliability review: Identify dependencies that could interrupt wearable sensors and prepare alternatives.
+Maintenance note: Keep configuration and ownership for wearable sensors visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger wearable sensors failure.
+Documentation note: Record assumptions that affect how wearable sensors should be interpreted.
+Trade-off: Compare the benefits of wearable sensors with its operational cost and added complexity.
+Usability check: Explain the result of wearable sensors in terms that its intended users can understand.
+Monitoring plan: Track chance quality, possession value, workload, and tactical execution so changes in wearable sensors are noticed before they become incidents.
+Review question: Ask whether wearable sensors remains appropriate in this scenario: a coaching team compares pressing intensity and passing options after a match.
+Improvement idea: Use measured evidence to refine wearable sensors, rather than relying on guesswork.
+Team discussion: Explain how wearable sensors supports the wider goal of Football, Data, and Performance Technology.
+Study takeaway: wearable sensors works best when its purpose, limits, and evidence are understood.
+Core idea: tactical pressing coordinates team movement to constrain an opponent's options.
+Purpose: tactical pressing helps teams evaluate timing and space rather than effort alone.
+Context: In Football, Data, and Performance Technology, tactical pressing is used while teams observe a match, collect events, review patterns, and adapt training or tactics.
+Example context: a coaching team compares pressing intensity and passing options after a match. This illustrates how tactical pressing can help teams evaluate timing and space rather than effort alone.
+Inputs: Before using tactical pressing, identify event logs, player positions, video, fitness measures, and match context.
+Evaluation: Review tactical pressing using chance quality, possession value, workload, and tactical execution.
+Risk review: A design involving tactical pressing should be reviewed for this risk: a single statistic can hide context or encourage unsafe workloads.
+Safeguard: For tactical pressing, teams can combine quantitative measures with coaching judgment and athlete feedback.
+Design contract: State the responsibility of tactical pressing before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for tactical pressing.
+Correctness check: Compare the output of tactical pressing with an independent expected result.
+Performance check: Measure tactical pressing with realistic input sizes and record the environment.
+Capacity check: Estimate how tactical pressing behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving tactical pressing.
+Recovery plan: Decide how to restore a safe state after tactical pressing encounters a failure.
+Integration note: Document how tactical pressing exchanges information with neighboring components.
+Data quality: Confirm that records used by tactical pressing are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near tactical pressing.
+Privacy review: Collect only information needed for the purpose of tactical pressing.
+Reliability review: Identify dependencies that could interrupt tactical pressing and prepare alternatives.
+Maintenance note: Keep configuration and ownership for tactical pressing visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger tactical pressing failure.
+Documentation note: Record assumptions that affect how tactical pressing should be interpreted.
+Trade-off: Compare the benefits of tactical pressing with its operational cost and added complexity.
+Usability check: Explain the result of tactical pressing in terms that its intended users can understand.
+Monitoring plan: Track chance quality, possession value, workload, and tactical execution so changes in tactical pressing are noticed before they become incidents.
+Review question: Ask whether tactical pressing remains appropriate in this scenario: a coaching team compares pressing intensity and passing options after a match.
+Improvement idea: Use measured evidence to refine tactical pressing, rather than relying on guesswork.
+Team discussion: Explain how tactical pressing supports the wider goal of Football, Data, and Performance Technology.
+Study takeaway: tactical pressing works best when its purpose, limits, and evidence are understood.
+Core idea: injury prevention uses observation and workload planning to reduce avoidable risk.
+Purpose: injury prevention helps teams support health without promising zero injuries.
+Context: In Football, Data, and Performance Technology, injury prevention is used while teams observe a match, collect events, review patterns, and adapt training or tactics.
+Example context: a coaching team compares pressing intensity and passing options after a match. This illustrates how injury prevention can help teams support health without promising zero injuries.
+Inputs: Before using injury prevention, identify event logs, player positions, video, fitness measures, and match context.
+Evaluation: Review injury prevention using chance quality, possession value, workload, and tactical execution.
+Risk review: A design involving injury prevention should be reviewed for this risk: a single statistic can hide context or encourage unsafe workloads.
+Safeguard: For injury prevention, teams can combine quantitative measures with coaching judgment and athlete feedback.
+Design contract: State the responsibility of injury prevention before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for injury prevention.
+Correctness check: Compare the output of injury prevention with an independent expected result.
+Performance check: Measure injury prevention with realistic input sizes and record the environment.
+Capacity check: Estimate how injury prevention behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving injury prevention.
+Recovery plan: Decide how to restore a safe state after injury prevention encounters a failure.
+Integration note: Document how injury prevention exchanges information with neighboring components.
+Data quality: Confirm that records used by injury prevention are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near injury prevention.
+Privacy review: Collect only information needed for the purpose of injury prevention.
+Reliability review: Identify dependencies that could interrupt injury prevention and prepare alternatives.
+Maintenance note: Keep configuration and ownership for injury prevention visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger injury prevention failure.
+Documentation note: Record assumptions that affect how injury prevention should be interpreted.
+Trade-off: Compare the benefits of injury prevention with its operational cost and added complexity.
+Usability check: Explain the result of injury prevention in terms that its intended users can understand.
+Monitoring plan: Track chance quality, possession value, workload, and tactical execution so changes in injury prevention are noticed before they become incidents.
+Review question: Ask whether injury prevention remains appropriate in this scenario: a coaching team compares pressing intensity and passing options after a match.
+Improvement idea: Use measured evidence to refine injury prevention, rather than relying on guesswork.
+Team discussion: Explain how injury prevention supports the wider goal of Football, Data, and Performance Technology.
+Study takeaway: injury prevention works best when its purpose, limits, and evidence are understood.
+Core idea: performance dashboards present selected measures for timely discussion.
+Purpose: performance dashboards helps teams show definitions and limitations beside metrics.
+Context: In Football, Data, and Performance Technology, performance dashboards is used while teams observe a match, collect events, review patterns, and adapt training or tactics.
+Example context: a coaching team compares pressing intensity and passing options after a match. This illustrates how performance dashboards can help teams show definitions and limitations beside metrics.
+Inputs: Before using performance dashboards, identify event logs, player positions, video, fitness measures, and match context.
+Evaluation: Review performance dashboards using chance quality, possession value, workload, and tactical execution.
+Risk review: A design involving performance dashboards should be reviewed for this risk: a single statistic can hide context or encourage unsafe workloads.
+Safeguard: For performance dashboards, teams can combine quantitative measures with coaching judgment and athlete feedback.
+Design contract: State the responsibility of performance dashboards before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for performance dashboards.
+Correctness check: Compare the output of performance dashboards with an independent expected result.
+Performance check: Measure performance dashboards with realistic input sizes and record the environment.
+Capacity check: Estimate how performance dashboards behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving performance dashboards.
+Recovery plan: Decide how to restore a safe state after performance dashboards encounters a failure.
+Integration note: Document how performance dashboards exchanges information with neighboring components.
+Data quality: Confirm that records used by performance dashboards are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near performance dashboards.
+Privacy review: Collect only information needed for the purpose of performance dashboards.
+Reliability review: Identify dependencies that could interrupt performance dashboards and prepare alternatives.
+Maintenance note: Keep configuration and ownership for performance dashboards visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger performance dashboards failure.
+Documentation note: Record assumptions that affect how performance dashboards should be interpreted.
+Trade-off: Compare the benefits of performance dashboards with its operational cost and added complexity.
+Usability check: Explain the result of performance dashboards in terms that its intended users can understand.
+Monitoring plan: Track chance quality, possession value, workload, and tactical execution so changes in performance dashboards are noticed before they become incidents.
+Review question: Ask whether performance dashboards remains appropriate in this scenario: a coaching team compares pressing intensity and passing options after a match.
+Improvement idea: Use measured evidence to refine performance dashboards, rather than relying on guesswork.
+Team discussion: Explain how performance dashboards supports the wider goal of Football, Data, and Performance Technology.
+Study takeaway: performance dashboards works best when its purpose, limits, and evidence are understood.

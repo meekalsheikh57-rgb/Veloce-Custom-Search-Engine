@@ -1,0 +1,303 @@
+Original study notes: World History, Evidence, and Technology
+Topic overview: Compare records, establish context, evaluate sources, and explain change over time.
+
+Core idea: primary sources records produced by people or institutions close to an event.
+Purpose: primary sources helps teams study what a source can and cannot directly establish.
+Context: In World History, Evidence, and Technology, primary sources is used while teams compare records, establish context, evaluate sources, and explain change over time.
+Example context: a researcher combines written records and archaeological findings to study trade. This illustrates how primary sources can help teams study what a source can and cannot directly establish.
+Inputs: Before using primary sources, identify documents, objects, dates, locations, and knowledge of source origin.
+Evaluation: Review primary sources using source quality, contextual fit, corroboration, and clarity of interpretation.
+Risk review: A design involving primary sources should be reviewed for this risk: present-day assumptions can distort evidence from another society.
+Safeguard: For primary sources, teams can compare independent sources and distinguish evidence from interpretation.
+Design contract: State the responsibility of primary sources before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for primary sources.
+Correctness check: Compare the output of primary sources with an independent expected result.
+Performance check: Measure primary sources with realistic input sizes and record the environment.
+Capacity check: Estimate how primary sources behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving primary sources.
+Recovery plan: Decide how to restore a safe state after primary sources encounters a failure.
+Integration note: Document how primary sources exchanges information with neighboring components.
+Data quality: Confirm that records used by primary sources are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near primary sources.
+Privacy review: Collect only information needed for the purpose of primary sources.
+Reliability review: Identify dependencies that could interrupt primary sources and prepare alternatives.
+Maintenance note: Keep configuration and ownership for primary sources visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger primary sources failure.
+Documentation note: Record assumptions that affect how primary sources should be interpreted.
+Trade-off: Compare the benefits of primary sources with its operational cost and added complexity.
+Usability check: Explain the result of primary sources in terms that its intended users can understand.
+Monitoring plan: Track source quality, contextual fit, corroboration, and clarity of interpretation so changes in primary sources are noticed before they become incidents.
+Review question: Ask whether primary sources remains appropriate in this scenario: a researcher combines written records and archaeological findings to study trade.
+Improvement idea: Use measured evidence to refine primary sources, rather than relying on guesswork.
+Team discussion: Explain how primary sources supports the wider goal of World History, Evidence, and Technology.
+Study takeaway: primary sources works best when its purpose, limits, and evidence are understood.
+Core idea: archaeology uses material remains to investigate past human activity.
+Purpose: archaeology helps teams connect objects with place, use, and chronology.
+Context: In World History, Evidence, and Technology, archaeology is used while teams compare records, establish context, evaluate sources, and explain change over time.
+Example context: a researcher combines written records and archaeological findings to study trade. This illustrates how archaeology can help teams connect objects with place, use, and chronology.
+Inputs: Before using archaeology, identify documents, objects, dates, locations, and knowledge of source origin.
+Evaluation: Review archaeology using source quality, contextual fit, corroboration, and clarity of interpretation.
+Risk review: A design involving archaeology should be reviewed for this risk: present-day assumptions can distort evidence from another society.
+Safeguard: For archaeology, teams can compare independent sources and distinguish evidence from interpretation.
+Design contract: State the responsibility of archaeology before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for archaeology.
+Correctness check: Compare the output of archaeology with an independent expected result.
+Performance check: Measure archaeology with realistic input sizes and record the environment.
+Capacity check: Estimate how archaeology behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving archaeology.
+Recovery plan: Decide how to restore a safe state after archaeology encounters a failure.
+Integration note: Document how archaeology exchanges information with neighboring components.
+Data quality: Confirm that records used by archaeology are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near archaeology.
+Privacy review: Collect only information needed for the purpose of archaeology.
+Reliability review: Identify dependencies that could interrupt archaeology and prepare alternatives.
+Maintenance note: Keep configuration and ownership for archaeology visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger archaeology failure.
+Documentation note: Record assumptions that affect how archaeology should be interpreted.
+Trade-off: Compare the benefits of archaeology with its operational cost and added complexity.
+Usability check: Explain the result of archaeology in terms that its intended users can understand.
+Monitoring plan: Track source quality, contextual fit, corroboration, and clarity of interpretation so changes in archaeology are noticed before they become incidents.
+Review question: Ask whether archaeology remains appropriate in this scenario: a researcher combines written records and archaeological findings to study trade.
+Improvement idea: Use measured evidence to refine archaeology, rather than relying on guesswork.
+Team discussion: Explain how archaeology supports the wider goal of World History, Evidence, and Technology.
+Study takeaway: archaeology works best when its purpose, limits, and evidence are understood.
+Core idea: chronology organizes events and evidence in a defensible sequence.
+Purpose: chronology helps teams distinguish overlapping processes from simple timelines.
+Context: In World History, Evidence, and Technology, chronology is used while teams compare records, establish context, evaluate sources, and explain change over time.
+Example context: a researcher combines written records and archaeological findings to study trade. This illustrates how chronology can help teams distinguish overlapping processes from simple timelines.
+Inputs: Before using chronology, identify documents, objects, dates, locations, and knowledge of source origin.
+Evaluation: Review chronology using source quality, contextual fit, corroboration, and clarity of interpretation.
+Risk review: A design involving chronology should be reviewed for this risk: present-day assumptions can distort evidence from another society.
+Safeguard: For chronology, teams can compare independent sources and distinguish evidence from interpretation.
+Design contract: State the responsibility of chronology before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for chronology.
+Correctness check: Compare the output of chronology with an independent expected result.
+Performance check: Measure chronology with realistic input sizes and record the environment.
+Capacity check: Estimate how chronology behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving chronology.
+Recovery plan: Decide how to restore a safe state after chronology encounters a failure.
+Integration note: Document how chronology exchanges information with neighboring components.
+Data quality: Confirm that records used by chronology are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near chronology.
+Privacy review: Collect only information needed for the purpose of chronology.
+Reliability review: Identify dependencies that could interrupt chronology and prepare alternatives.
+Maintenance note: Keep configuration and ownership for chronology visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger chronology failure.
+Documentation note: Record assumptions that affect how chronology should be interpreted.
+Trade-off: Compare the benefits of chronology with its operational cost and added complexity.
+Usability check: Explain the result of chronology in terms that its intended users can understand.
+Monitoring plan: Track source quality, contextual fit, corroboration, and clarity of interpretation so changes in chronology are noticed before they become incidents.
+Review question: Ask whether chronology remains appropriate in this scenario: a researcher combines written records and archaeological findings to study trade.
+Improvement idea: Use measured evidence to refine chronology, rather than relying on guesswork.
+Team discussion: Explain how chronology supports the wider goal of World History, Evidence, and Technology.
+Study takeaway: chronology works best when its purpose, limits, and evidence are understood.
+Core idea: trade networks link communities through exchange of goods and knowledge.
+Purpose: trade networks helps teams trace movement without assuming equal power.
+Context: In World History, Evidence, and Technology, trade networks is used while teams compare records, establish context, evaluate sources, and explain change over time.
+Example context: a researcher combines written records and archaeological findings to study trade. This illustrates how trade networks can help teams trace movement without assuming equal power.
+Inputs: Before using trade networks, identify documents, objects, dates, locations, and knowledge of source origin.
+Evaluation: Review trade networks using source quality, contextual fit, corroboration, and clarity of interpretation.
+Risk review: A design involving trade networks should be reviewed for this risk: present-day assumptions can distort evidence from another society.
+Safeguard: For trade networks, teams can compare independent sources and distinguish evidence from interpretation.
+Design contract: State the responsibility of trade networks before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for trade networks.
+Correctness check: Compare the output of trade networks with an independent expected result.
+Performance check: Measure trade networks with realistic input sizes and record the environment.
+Capacity check: Estimate how trade networks behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving trade networks.
+Recovery plan: Decide how to restore a safe state after trade networks encounters a failure.
+Integration note: Document how trade networks exchanges information with neighboring components.
+Data quality: Confirm that records used by trade networks are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near trade networks.
+Privacy review: Collect only information needed for the purpose of trade networks.
+Reliability review: Identify dependencies that could interrupt trade networks and prepare alternatives.
+Maintenance note: Keep configuration and ownership for trade networks visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger trade networks failure.
+Documentation note: Record assumptions that affect how trade networks should be interpreted.
+Trade-off: Compare the benefits of trade networks with its operational cost and added complexity.
+Usability check: Explain the result of trade networks in terms that its intended users can understand.
+Monitoring plan: Track source quality, contextual fit, corroboration, and clarity of interpretation so changes in trade networks are noticed before they become incidents.
+Review question: Ask whether trade networks remains appropriate in this scenario: a researcher combines written records and archaeological findings to study trade.
+Improvement idea: Use measured evidence to refine trade networks, rather than relying on guesswork.
+Team discussion: Explain how trade networks supports the wider goal of World History, Evidence, and Technology.
+Study takeaway: trade networks works best when its purpose, limits, and evidence are understood.
+Core idea: writing systems record language, administration, memory, or ritual.
+Purpose: writing systems helps teams study who could write and which records survived.
+Context: In World History, Evidence, and Technology, writing systems is used while teams compare records, establish context, evaluate sources, and explain change over time.
+Example context: a researcher combines written records and archaeological findings to study trade. This illustrates how writing systems can help teams study who could write and which records survived.
+Inputs: Before using writing systems, identify documents, objects, dates, locations, and knowledge of source origin.
+Evaluation: Review writing systems using source quality, contextual fit, corroboration, and clarity of interpretation.
+Risk review: A design involving writing systems should be reviewed for this risk: present-day assumptions can distort evidence from another society.
+Safeguard: For writing systems, teams can compare independent sources and distinguish evidence from interpretation.
+Design contract: State the responsibility of writing systems before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for writing systems.
+Correctness check: Compare the output of writing systems with an independent expected result.
+Performance check: Measure writing systems with realistic input sizes and record the environment.
+Capacity check: Estimate how writing systems behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving writing systems.
+Recovery plan: Decide how to restore a safe state after writing systems encounters a failure.
+Integration note: Document how writing systems exchanges information with neighboring components.
+Data quality: Confirm that records used by writing systems are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near writing systems.
+Privacy review: Collect only information needed for the purpose of writing systems.
+Reliability review: Identify dependencies that could interrupt writing systems and prepare alternatives.
+Maintenance note: Keep configuration and ownership for writing systems visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger writing systems failure.
+Documentation note: Record assumptions that affect how writing systems should be interpreted.
+Trade-off: Compare the benefits of writing systems with its operational cost and added complexity.
+Usability check: Explain the result of writing systems in terms that its intended users can understand.
+Monitoring plan: Track source quality, contextual fit, corroboration, and clarity of interpretation so changes in writing systems are noticed before they become incidents.
+Review question: Ask whether writing systems remains appropriate in this scenario: a researcher combines written records and archaeological findings to study trade.
+Improvement idea: Use measured evidence to refine writing systems, rather than relying on guesswork.
+Team discussion: Explain how writing systems supports the wider goal of World History, Evidence, and Technology.
+Study takeaway: writing systems works best when its purpose, limits, and evidence are understood.
+Core idea: technology transfer describes tools and practices moving among communities.
+Purpose: technology transfer helps teams examine adaptation rather than assuming direct copying.
+Context: In World History, Evidence, and Technology, technology transfer is used while teams compare records, establish context, evaluate sources, and explain change over time.
+Example context: a researcher combines written records and archaeological findings to study trade. This illustrates how technology transfer can help teams examine adaptation rather than assuming direct copying.
+Inputs: Before using technology transfer, identify documents, objects, dates, locations, and knowledge of source origin.
+Evaluation: Review technology transfer using source quality, contextual fit, corroboration, and clarity of interpretation.
+Risk review: A design involving technology transfer should be reviewed for this risk: present-day assumptions can distort evidence from another society.
+Safeguard: For technology transfer, teams can compare independent sources and distinguish evidence from interpretation.
+Design contract: State the responsibility of technology transfer before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for technology transfer.
+Correctness check: Compare the output of technology transfer with an independent expected result.
+Performance check: Measure technology transfer with realistic input sizes and record the environment.
+Capacity check: Estimate how technology transfer behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving technology transfer.
+Recovery plan: Decide how to restore a safe state after technology transfer encounters a failure.
+Integration note: Document how technology transfer exchanges information with neighboring components.
+Data quality: Confirm that records used by technology transfer are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near technology transfer.
+Privacy review: Collect only information needed for the purpose of technology transfer.
+Reliability review: Identify dependencies that could interrupt technology transfer and prepare alternatives.
+Maintenance note: Keep configuration and ownership for technology transfer visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger technology transfer failure.
+Documentation note: Record assumptions that affect how technology transfer should be interpreted.
+Trade-off: Compare the benefits of technology transfer with its operational cost and added complexity.
+Usability check: Explain the result of technology transfer in terms that its intended users can understand.
+Monitoring plan: Track source quality, contextual fit, corroboration, and clarity of interpretation so changes in technology transfer are noticed before they become incidents.
+Review question: Ask whether technology transfer remains appropriate in this scenario: a researcher combines written records and archaeological findings to study trade.
+Improvement idea: Use measured evidence to refine technology transfer, rather than relying on guesswork.
+Team discussion: Explain how technology transfer supports the wider goal of World History, Evidence, and Technology.
+Study takeaway: technology transfer works best when its purpose, limits, and evidence are understood.
+Core idea: historical geography connects human decisions with place and environment.
+Purpose: historical geography helps teams evaluate routes, resources, and settlement patterns.
+Context: In World History, Evidence, and Technology, historical geography is used while teams compare records, establish context, evaluate sources, and explain change over time.
+Example context: a researcher combines written records and archaeological findings to study trade. This illustrates how historical geography can help teams evaluate routes, resources, and settlement patterns.
+Inputs: Before using historical geography, identify documents, objects, dates, locations, and knowledge of source origin.
+Evaluation: Review historical geography using source quality, contextual fit, corroboration, and clarity of interpretation.
+Risk review: A design involving historical geography should be reviewed for this risk: present-day assumptions can distort evidence from another society.
+Safeguard: For historical geography, teams can compare independent sources and distinguish evidence from interpretation.
+Design contract: State the responsibility of historical geography before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for historical geography.
+Correctness check: Compare the output of historical geography with an independent expected result.
+Performance check: Measure historical geography with realistic input sizes and record the environment.
+Capacity check: Estimate how historical geography behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving historical geography.
+Recovery plan: Decide how to restore a safe state after historical geography encounters a failure.
+Integration note: Document how historical geography exchanges information with neighboring components.
+Data quality: Confirm that records used by historical geography are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near historical geography.
+Privacy review: Collect only information needed for the purpose of historical geography.
+Reliability review: Identify dependencies that could interrupt historical geography and prepare alternatives.
+Maintenance note: Keep configuration and ownership for historical geography visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger historical geography failure.
+Documentation note: Record assumptions that affect how historical geography should be interpreted.
+Trade-off: Compare the benefits of historical geography with its operational cost and added complexity.
+Usability check: Explain the result of historical geography in terms that its intended users can understand.
+Monitoring plan: Track source quality, contextual fit, corroboration, and clarity of interpretation so changes in historical geography are noticed before they become incidents.
+Review question: Ask whether historical geography remains appropriate in this scenario: a researcher combines written records and archaeological findings to study trade.
+Improvement idea: Use measured evidence to refine historical geography, rather than relying on guesswork.
+Team discussion: Explain how historical geography supports the wider goal of World History, Evidence, and Technology.
+Study takeaway: historical geography works best when its purpose, limits, and evidence are understood.
+Core idea: oral history preserves remembered experience through interviews and tradition.
+Purpose: oral history helps teams record perspective, transmission, and memory limits.
+Context: In World History, Evidence, and Technology, oral history is used while teams compare records, establish context, evaluate sources, and explain change over time.
+Example context: a researcher combines written records and archaeological findings to study trade. This illustrates how oral history can help teams record perspective, transmission, and memory limits.
+Inputs: Before using oral history, identify documents, objects, dates, locations, and knowledge of source origin.
+Evaluation: Review oral history using source quality, contextual fit, corroboration, and clarity of interpretation.
+Risk review: A design involving oral history should be reviewed for this risk: present-day assumptions can distort evidence from another society.
+Safeguard: For oral history, teams can compare independent sources and distinguish evidence from interpretation.
+Design contract: State the responsibility of oral history before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for oral history.
+Correctness check: Compare the output of oral history with an independent expected result.
+Performance check: Measure oral history with realistic input sizes and record the environment.
+Capacity check: Estimate how oral history behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving oral history.
+Recovery plan: Decide how to restore a safe state after oral history encounters a failure.
+Integration note: Document how oral history exchanges information with neighboring components.
+Data quality: Confirm that records used by oral history are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near oral history.
+Privacy review: Collect only information needed for the purpose of oral history.
+Reliability review: Identify dependencies that could interrupt oral history and prepare alternatives.
+Maintenance note: Keep configuration and ownership for oral history visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger oral history failure.
+Documentation note: Record assumptions that affect how oral history should be interpreted.
+Trade-off: Compare the benefits of oral history with its operational cost and added complexity.
+Usability check: Explain the result of oral history in terms that its intended users can understand.
+Monitoring plan: Track source quality, contextual fit, corroboration, and clarity of interpretation so changes in oral history are noticed before they become incidents.
+Review question: Ask whether oral history remains appropriate in this scenario: a researcher combines written records and archaeological findings to study trade.
+Improvement idea: Use measured evidence to refine oral history, rather than relying on guesswork.
+Team discussion: Explain how oral history supports the wider goal of World History, Evidence, and Technology.
+Study takeaway: oral history works best when its purpose, limits, and evidence are understood.
+Core idea: digital archives use digital storage and search to organize source collections.
+Purpose: digital archives helps teams preserve metadata and access provenance.
+Context: In World History, Evidence, and Technology, digital archives is used while teams compare records, establish context, evaluate sources, and explain change over time.
+Example context: a researcher combines written records and archaeological findings to study trade. This illustrates how digital archives can help teams preserve metadata and access provenance.
+Inputs: Before using digital archives, identify documents, objects, dates, locations, and knowledge of source origin.
+Evaluation: Review digital archives using source quality, contextual fit, corroboration, and clarity of interpretation.
+Risk review: A design involving digital archives should be reviewed for this risk: present-day assumptions can distort evidence from another society.
+Safeguard: For digital archives, teams can compare independent sources and distinguish evidence from interpretation.
+Design contract: State the responsibility of digital archives before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for digital archives.
+Correctness check: Compare the output of digital archives with an independent expected result.
+Performance check: Measure digital archives with realistic input sizes and record the environment.
+Capacity check: Estimate how digital archives behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving digital archives.
+Recovery plan: Decide how to restore a safe state after digital archives encounters a failure.
+Integration note: Document how digital archives exchanges information with neighboring components.
+Data quality: Confirm that records used by digital archives are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near digital archives.
+Privacy review: Collect only information needed for the purpose of digital archives.
+Reliability review: Identify dependencies that could interrupt digital archives and prepare alternatives.
+Maintenance note: Keep configuration and ownership for digital archives visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger digital archives failure.
+Documentation note: Record assumptions that affect how digital archives should be interpreted.
+Trade-off: Compare the benefits of digital archives with its operational cost and added complexity.
+Usability check: Explain the result of digital archives in terms that its intended users can understand.
+Monitoring plan: Track source quality, contextual fit, corroboration, and clarity of interpretation so changes in digital archives are noticed before they become incidents.
+Review question: Ask whether digital archives remains appropriate in this scenario: a researcher combines written records and archaeological findings to study trade.
+Improvement idea: Use measured evidence to refine digital archives, rather than relying on guesswork.
+Team discussion: Explain how digital archives supports the wider goal of World History, Evidence, and Technology.
+Study takeaway: digital archives works best when its purpose, limits, and evidence are understood.
+Core idea: historical interpretation builds an argument from evidence and acknowledged uncertainty.
+Purpose: historical interpretation helps teams explain alternative readings fairly.
+Context: In World History, Evidence, and Technology, historical interpretation is used while teams compare records, establish context, evaluate sources, and explain change over time.
+Example context: a researcher combines written records and archaeological findings to study trade. This illustrates how historical interpretation can help teams explain alternative readings fairly.
+Inputs: Before using historical interpretation, identify documents, objects, dates, locations, and knowledge of source origin.
+Evaluation: Review historical interpretation using source quality, contextual fit, corroboration, and clarity of interpretation.
+Risk review: A design involving historical interpretation should be reviewed for this risk: present-day assumptions can distort evidence from another society.
+Safeguard: For historical interpretation, teams can compare independent sources and distinguish evidence from interpretation.
+Design contract: State the responsibility of historical interpretation before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for historical interpretation.
+Correctness check: Compare the output of historical interpretation with an independent expected result.
+Performance check: Measure historical interpretation with realistic input sizes and record the environment.
+Capacity check: Estimate how historical interpretation behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving historical interpretation.
+Recovery plan: Decide how to restore a safe state after historical interpretation encounters a failure.
+Integration note: Document how historical interpretation exchanges information with neighboring components.
+Data quality: Confirm that records used by historical interpretation are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near historical interpretation.
+Privacy review: Collect only information needed for the purpose of historical interpretation.
+Reliability review: Identify dependencies that could interrupt historical interpretation and prepare alternatives.
+Maintenance note: Keep configuration and ownership for historical interpretation visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger historical interpretation failure.
+Documentation note: Record assumptions that affect how historical interpretation should be interpreted.
+Trade-off: Compare the benefits of historical interpretation with its operational cost and added complexity.
+Usability check: Explain the result of historical interpretation in terms that its intended users can understand.
+Monitoring plan: Track source quality, contextual fit, corroboration, and clarity of interpretation so changes in historical interpretation are noticed before they become incidents.
+Review question: Ask whether historical interpretation remains appropriate in this scenario: a researcher combines written records and archaeological findings to study trade.
+Improvement idea: Use measured evidence to refine historical interpretation, rather than relying on guesswork.
+Team discussion: Explain how historical interpretation supports the wider goal of World History, Evidence, and Technology.
+Study takeaway: historical interpretation works best when its purpose, limits, and evidence are understood.

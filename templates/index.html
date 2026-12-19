@@ -1,0 +1,893 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7fc">
+  <meta name="description" content="Veloce Search Engine — fast, private search across your local TXT and PDF documents.">
+  <title>Veloce Search Engine</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #17213b;
+      --muted: #74809a;
+      --line: #e7eaf2;
+      --blue: #5269e8;
+      --blue-dark: #3d54d0;
+      --soft-blue: #eef1ff;
+      --surface: rgba(255, 255, 255, .92);
+      --shadow: 0 22px 70px rgba(40, 55, 105, .10);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      overflow-x: hidden;
+      background:
+        radial-gradient(ellipse at 7% 9%, rgba(196, 209, 255, .40), transparent 28rem),
+        radial-gradient(ellipse at 92% 18%, rgba(215, 205, 255, .30), transparent 25rem),
+        #f7f8fc;
+      color: var(--ink);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    button, input { font: inherit; }
+    button { cursor: pointer; }
+
+    .page { width: min(1120px, calc(100% - 48px)); margin: 0 auto; }
+
+    .topbar {
+      height: 88px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid rgba(224, 228, 239, .75);
+    }
+
+    .brand { display: flex; align-items: center; gap: 12px; }
+    .topbar-actions { display: flex; align-items: center; gap: 10px; }
+
+    .brand-mark {
+      width: 43px;
+      height: 43px;
+      display: grid;
+      place-items: center;
+      border-radius: 15px;
+      color: white;
+      font-size: 22px;
+      font-weight: 900;
+      font-style: italic;
+      letter-spacing: -2px;
+      background: linear-gradient(145deg, #37c6c0, #5269e8 58%, #7657d8);
+      box-shadow: 0 8px 20px rgba(82, 105, 232, .26);
+    }
+
+    .brand-name { font-size: 15px; font-weight: 850; letter-spacing: .025em; }
+    .brand-subtitle { margin-top: 3px; color: var(--muted); font-size: 9px; letter-spacing: .18em; }
+
+    .local-badge {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 9px 13px;
+      border: 1px solid #e6e9f1;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, .68);
+      color: #64708a;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: .07em;
+    }
+
+    .appearance-button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 38px;
+      padding: 0 12px;
+      border: 1px solid #e6e9f1;
+      border-radius: 999px;
+      color: #64708a;
+      background: rgba(255, 255, 255, .72);
+      font-size: 11px;
+      font-weight: 720;
+      transition: border-color .18s, color .18s, background .18s;
+    }
+
+    .appearance-button:hover { border-color: #cbd2f7; color: #4e61d0; background: white; }
+    .appearance-button svg { width: 15px; height: 15px; }
+
+    .live-dot { width: 7px; height: 7px; border-radius: 50%; background: #35bd8a; box-shadow: 0 0 0 4px #e6f8f1; }
+
+    .hero { padding: clamp(54px, 7vw, 82px) 0 38px; text-align: center; }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 12px;
+      border: 1px solid #e3e7fb;
+      border-radius: 999px;
+      color: #596bd1;
+      background: rgba(255, 255, 255, .72);
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+    }
+
+    .eyebrow-star { color: #f0a641; font-size: 13px; }
+
+    h1 {
+      margin: 23px 0 13px;
+      font-size: clamp(36px, 6vw, 61px);
+      line-height: 1.06;
+      letter-spacing: -.065em;
+      font-weight: 790;
+    }
+
+    h1 span {
+      color: transparent;
+      background: linear-gradient(95deg, #5269e8 12%, #8765df 85%);
+      background-clip: text;
+      -webkit-background-clip: text;
+    }
+
+    .hero-copy {
+      max-width: 550px;
+      margin: 0 auto;
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.7;
+    }
+
+    .search-area { position: relative; z-index: 3; max-width: 790px; margin: 33px auto 0; text-align: left; }
+    .search-area, .search-box, #query { min-width: 0; }
+
+    .search-box {
+      display: flex;
+      align-items: center;
+      gap: 13px;
+      min-height: 72px;
+      padding: 9px 10px 9px 21px;
+      border: 1px solid #e5e8f1;
+      border-radius: 20px;
+      background: white;
+      box-shadow: 0 15px 44px rgba(51, 64, 117, .11), 0 2px 6px rgba(30, 43, 82, .04);
+      transition: border-color .2s, box-shadow .2s, transform .2s;
+    }
+
+    .search-box:focus-within {
+      border-color: #aab5fb;
+      box-shadow: 0 17px 48px rgba(72, 91, 196, .16), 0 0 0 4px rgba(89, 109, 232, .08);
+      transform: translateY(-1px);
+    }
+
+    .search-icon { width: 22px; height: 22px; color: #7d88a3; flex: 0 0 auto; }
+    #query { min-width: 0; flex: 1; border: 0; outline: 0; color: var(--ink); background: transparent; font-size: 16px; }
+    #query::placeholder { color: #a0a9ba; }
+
+    .search-button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      min-height: 52px;
+      padding: 0 22px;
+      border: 0;
+      border-radius: 14px;
+      background: linear-gradient(135deg, #6277f3, #4b5fd7);
+      color: white;
+      font-size: 14px;
+      font-weight: 750;
+      box-shadow: 0 7px 16px rgba(78, 96, 213, .24);
+      transition: transform .18s, filter .18s;
+    }
+
+    .search-button:hover { filter: brightness(1.04); transform: translateY(-1px); }
+    .search-button:active { transform: translateY(0); }
+    button:focus-visible, a:focus-visible, #query:focus-visible {
+      outline: 3px solid rgba(82, 105, 232, .38);
+      outline-offset: 3px;
+    }
+
+    .suggestions {
+      position: absolute;
+      top: calc(100% + 10px);
+      left: 0;
+      right: 0;
+      display: none;
+      padding: 9px;
+      border: 1px solid var(--line);
+      border-radius: 17px;
+      background: white;
+      box-shadow: 0 18px 48px rgba(39, 50, 93, .15);
+    }
+
+    .suggestions.visible { display: block; }
+    .suggestion-heading { padding: 7px 10px 8px; color: #8a94a9; font-size: 10px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
+
+    .suggestion-item {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      padding: 11px 10px;
+      border: 0;
+      border-radius: 10px;
+      color: #293451;
+      background: transparent;
+      text-align: left;
+      font-size: 14px;
+    }
+
+    .suggestion-item:hover { background: #f4f6ff; }
+    .suggestion-item svg { width: 16px; height: 16px; color: #8a96b2; }
+    .suggestion-item strong { color: var(--blue-dark); font-weight: 750; }
+    .suggestion-item.spell { color: #7862d5; }
+
+    .quick-row { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 9px; margin-top: 19px; }
+    .quick-label { color: #929bb0; font-size: 11px; }
+
+    .quick-chip {
+      padding: 7px 11px;
+      border: 1px solid #e6e9f2;
+      border-radius: 999px;
+      color: #64708a;
+      background: rgba(255,255,255,.62);
+      font-size: 11px;
+      transition: all .18s;
+    }
+
+    .quick-chip:hover { border-color: #c5cdfb; color: #4e61d0; background: white; }
+
+    .stats {
+      display: flex;
+      justify-content: center;
+      gap: 0;
+      margin: 40px auto 0;
+    }
+
+    .stat { min-width: 145px; padding: 0 27px; border-right: 1px solid #e3e7f0; }
+    .stat:last-child { border-right: 0; }
+    .stat-value { color: #273354; font-size: 20px; font-weight: 780; letter-spacing: -.04em; }
+    .stat-label { margin-top: 4px; color: #9099ad; font-size: 10px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
+
+    .results-section { max-width: 790px; margin: 8px auto 70px; }
+    .results-section[hidden] { display: none; }
+
+    .results-top {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 23px 2px 15px;
+      border-bottom: 1px solid #e7eaf2;
+    }
+
+    .results-kicker { color: #8b95aa; font-size: 10px; font-weight: 800; letter-spacing: .13em; text-transform: uppercase; }
+    .results-title { margin: 5px 0 0; color: #1c2743; font-size: 22px; letter-spacing: -.04em; font-weight: 760; }
+    .result-count { color: #8490a8; font-size: 12px; white-space: nowrap; }
+
+    .correction-banner {
+      display: none;
+      margin: 15px 0 8px;
+      padding: 12px 15px;
+      border: 1px solid #e7e1fb;
+      border-radius: 12px;
+      color: #6f668c;
+      background: #f8f6ff;
+      font-size: 13px;
+    }
+
+    .correction-banner.visible { display: block; }
+    .correction-button { padding: 0; border: 0; color: #6853cf; background: none; font-weight: 800; text-decoration: underline; text-underline-offset: 3px; }
+    .result-list { display: grid; gap: 12px; padding-top: 14px; }
+
+    .result-card {
+      padding: 19px 20px 17px;
+      border: 1px solid #e8ebf3;
+      border-radius: 16px;
+      background: var(--surface);
+      box-shadow: 0 5px 18px rgba(43, 54, 94, .035);
+      animation: rise .35s both;
+    }
+
+    @keyframes rise { from { opacity: 0; transform: translateY(7px); } to { opacity: 1; transform: translateY(0); } }
+    .result-meta { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+    .file-name { display: flex; align-items: center; gap: 8px; color: #62708d; font-size: 12px; font-weight: 700; }
+    .file-name-trigger { padding: 0; border: 0; color: inherit; background: transparent; font-weight: inherit; text-align: left; }
+    .file-name-trigger:hover { color: var(--blue-dark); }
+    .file-icon { width: 25px; height: 25px; display: grid; place-items: center; border-radius: 8px; color: #6375dc; background: #eef1ff; font-size: 10px; font-weight: 850; }
+    .score { padding: 6px 9px; border: 1px solid #e2f2eb; border-radius: 999px; color: #27865f; background: #f0faf5; font-size: 10px; font-weight: 750; white-space: nowrap; }
+    .result-snippet { margin: 13px 0 0; color: #65718a; font-size: 13px; line-height: 1.7; overflow-wrap: anywhere; }
+    .matched-terms { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 13px; }
+    .term-tag { padding: 4px 8px; border-radius: 6px; color: #5869ce; background: #f0f2ff; font-size: 10px; font-weight: 700; }
+    .open-document { display: inline-flex; align-items: center; gap: 8px; margin-top: 16px; padding: 0; border: 0; color: #5265d6; background: transparent; font-size: 12px; font-weight: 800; }
+    .open-document:hover { color: #3448bd; }
+    .open-document span { transition: transform .18s; }
+    .open-document:hover span { transform: translateX(3px); }
+
+    .empty-state { padding: 35px 20px; color: #7c879e; text-align: center; font-size: 14px; }
+    .error-message { margin-top: 12px; color: #b94a5a; text-align: center; font-size: 13px; }
+    .footer { padding: 22px 0 30px; border-top: 1px solid #e7eaf1; color: #9aa3b5; text-align: center; font-size: 11px; }
+    .footer strong { color: #66718c; font-weight: 750; }
+
+    body[data-theme="dark"] {
+      --ink: #edf1ff;
+      --muted: #a4afc8;
+      --line: #35405a;
+      --surface: rgba(30, 39, 61, .94);
+      color: var(--ink);
+      background:
+        radial-gradient(ellipse at 7% 9%, rgba(68, 82, 155, .25), transparent 28rem),
+        radial-gradient(ellipse at 92% 18%, rgba(91, 62, 137, .20), transparent 25rem),
+        #111827;
+    }
+
+    body[data-theme="dark"] .topbar { border-color: #2a344b; }
+    body[data-theme="dark"] .local-badge,
+    body[data-theme="dark"] .appearance-button,
+    body[data-theme="dark"] .eyebrow,
+    body[data-theme="dark"] .search-box,
+    body[data-theme="dark"] .suggestions,
+    body[data-theme="dark"] .quick-chip,
+    body[data-theme="dark"] .result-card,
+    body[data-theme="dark"] .reader-toolbar,
+    body[data-theme="dark"] .reader-paper {
+      border-color: #35405a;
+      color: var(--ink);
+      background-color: #1b253b;
+    }
+
+    body[data-theme="dark"] .appearance-button:hover,
+    body[data-theme="dark"] .quick-chip:hover { border-color: #6478ea; background-color: #232f4b; }
+    body[data-theme="dark"] .suggestion-item { color: #e2e8fa; }
+    body[data-theme="dark"] .suggestion-item:hover { background: #27334e; }
+    body[data-theme="dark"] .suggestion-heading,
+    body[data-theme="dark"] .stat-label,
+    body[data-theme="dark"] .results-kicker,
+    body[data-theme="dark"] .result-count,
+    body[data-theme="dark"] .reader-kicker,
+    body[data-theme="dark"] .reader-note { color: #9ca9c4; }
+    body[data-theme="dark"] .stat-value,
+    body[data-theme="dark"] .results-title,
+    body[data-theme="dark"] .reader-title { color: #edf1ff; }
+    body[data-theme="dark"] .stat { border-color: #35405a; }
+    body[data-theme="dark"] .results-top,
+    body[data-theme="dark"] .footer { border-color: #2a344b; }
+    body[data-theme="dark"] .file-name { color: #bdc8df; }
+    body[data-theme="dark"] .file-icon,
+    body[data-theme="dark"] .term-tag { color: #c2caff; background: #303b61; }
+    body[data-theme="dark"] .score { border-color: #285744; color: #8ce0b8; background: #19382f; }
+    body[data-theme="dark"] .result-snippet,
+    body[data-theme="dark"] .reader-text { color: #c0cbe0; }
+    body[data-theme="dark"] .correction-banner { border-color: #4b416b; color: #d3c7f7; background: #29233d; }
+    body[data-theme="dark"] .quick-label { color: #a4afc8; }
+    body[data-theme="dark"] .footer strong { color: #c1cbe0; }
+    body[data-theme="dark"] .document-viewer { background: #111827; }
+    body[data-theme="dark"] .reader-pdf { border-color: #35405a; background: #1b253b; }
+    body[data-theme="dark"] .back-to-search { border-color: #35405a; color: #d7def0; background: #1b253b; }
+    body[data-theme="dark"] .back-to-search:hover { border-color: #6478ea; color: #bdc7ff; }
+
+    .document-viewer { position: fixed; inset: 0; z-index: 20; overflow-y: auto; background: #f4f6fb; }
+    .document-viewer[hidden], .reader-content[hidden] { display: none; }
+    .reader-toolbar { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; gap: 18px; min-height: 78px; padding: 12px max(24px, calc((100% - 1040px) / 2)); border-bottom: 1px solid #e5e8f0; background: rgba(255,255,255,.92); backdrop-filter: blur(14px); }
+    .back-to-search { display: inline-flex; align-items: center; gap: 9px; flex: 0 0 auto; padding: 10px 13px; border: 1px solid #e4e8f2; border-radius: 11px; color: #56627d; background: white; font-size: 12px; font-weight: 750; }
+    .back-to-search:hover { border-color: #cbd2f7; color: #4b5fd2; }
+    .reader-heading { min-width: 0; flex: 1; }
+    .reader-kicker { color: #909ab0; font-size: 9px; font-weight: 850; letter-spacing: .14em; text-transform: uppercase; }
+    .reader-title { overflow: hidden; margin: 4px 0 0; color: #202b49; font-size: 15px; font-weight: 760; text-overflow: ellipsis; white-space: nowrap; }
+    .open-pdf-tab { flex: 0 0 auto; color: #5366d4; font-size: 11px; font-weight: 750; text-decoration: none; }
+    .open-pdf-tab[hidden] { display: none; }
+    .reader-main { width: min(940px, calc(100% - 36px)); margin: 30px auto 55px; }
+    .reader-note { margin: 0 0 12px; color: #909ab0; font-size: 11px; }
+    .reader-paper { min-height: 420px; padding: clamp(24px, 6vw, 64px); border: 1px solid #e7eaf1; border-radius: 18px; background: white; box-shadow: 0 12px 40px rgba(38, 51, 91, .07); }
+    .reader-text { margin: 0; color: #36425e; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: 13px; line-height: 1.85; white-space: pre-wrap; overflow-wrap: anywhere; }
+    .reader-pdf { width: 100%; height: calc(100vh - 185px); min-height: 520px; border: 1px solid #e1e5ef; border-radius: 14px; background: #e8ebf3; }
+    .reader-error { padding: 30px; color: #b94a5a; text-align: center; }
+
+    @media (max-width: 800px) {
+      .hero { padding-top: 58px; }
+      .results-section { width: min(790px, 100%); }
+      .reader-toolbar { padding-right: 22px; padding-left: 22px; }
+    }
+
+    @media (max-width: 620px) {
+      .page { width: calc(100% - 30px); }
+      .topbar { height: 72px; }
+      .brand { gap: 9px; }
+      .brand-mark { width: 39px; height: 39px; border-radius: 13px; font-size: 20px; }
+      .brand-name { font-size: clamp(12px, 3.5vw, 14px); letter-spacing: 0; }
+      .brand-subtitle { font-size: 8px; letter-spacing: .12em; }
+      .topbar-actions { gap: 6px; }
+      .appearance-button { width: 36px; min-height: 36px; padding: 0; }
+      .appearance-label { display: none; }
+      .local-badge { gap: 7px; padding: 8px 9px; font-size: 9px; letter-spacing: .035em; }
+      .live-dot { width: 6px; height: 6px; }
+      .hero { padding: 48px 0 25px; }
+      .eyebrow { gap: 6px; padding: 7px 10px; font-size: 8px; letter-spacing: .11em; }
+      h1 { margin-top: 20px; font-size: clamp(34px, 8.5vw, 49px); }
+      .hero-copy { max-width: 440px; font-size: 13px; line-height: 1.65; }
+      .search-area { margin-top: 25px; }
+      .search-box { min-height: 62px; padding: 8px 8px 8px 14px; gap: 9px; border-radius: 16px; }
+      .search-icon { width: 19px; height: 19px; }
+      #query { font-size: 14px; }
+      .search-button { min-height: 44px; padding: 0 14px; border-radius: 12px; font-size: 12px; }
+      .search-button svg { display: none; }
+      .quick-row { gap: 7px; margin-top: 16px; }
+      .quick-label { flex-basis: 100%; text-align: center; }
+      .quick-chip { min-height: 34px; padding: 7px 10px; font-size: 10px; }
+      .stats { margin-top: 29px; }
+      .stat { min-width: 0; flex: 1; padding: 0 8px; }
+      .stat-value { font-size: 17px; }
+      .stat-label { font-size: 8px; letter-spacing: .055em; }
+      .results-section { margin: 4px auto 42px; }
+      .results-top { align-items: center; gap: 8px; padding-top: 20px; }
+      .results-title { max-width: 65vw; overflow-wrap: anywhere; font-size: 19px; }
+      .result-count { font-size: 10px; }
+      .result-list { gap: 10px; padding-top: 11px; }
+      .result-card { padding: 15px; border-radius: 14px; }
+      .result-meta { align-items: flex-start; gap: 8px; }
+      .file-name { min-width: 0; font-size: 11px; }
+      .file-name-trigger { max-width: 46vw; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+      .file-icon { width: 24px; height: 24px; flex: 0 0 auto; }
+      .score { padding: 6px 7px; font-size: 9px; }
+      .result-snippet { font-size: 12px; line-height: 1.65; }
+      .matched-terms { gap: 5px; }
+      .term-tag { font-size: 9px; }
+      .open-document { min-height: 38px; margin-top: 10px; font-size: 11px; }
+      .reader-toolbar { gap: 10px; min-height: 68px; padding: 9px 12px; }
+      .back-to-search { min-width: 42px; min-height: 42px; justify-content: center; padding: 8px; font-size: 0; }
+      .back-to-search > span:first-child { font-size: 19px; }
+      .back-to-search .back-label { display: none; }
+      .reader-heading { flex: 1 1 auto; }
+      .reader-title { max-width: 44vw; font-size: 12px; }
+      .reader-kicker { font-size: 8px; }
+      .open-pdf-tab { max-width: 110px; font-size: 9px; line-height: 1.4; text-align: right; }
+      .reader-main { width: calc(100% - 20px); margin: 15px auto 28px; }
+      .reader-paper { min-height: 300px; padding: 19px 15px; border-radius: 14px; }
+      .reader-text { font-size: 11px; line-height: 1.75; }
+      .reader-pdf { height: calc(100dvh - 148px); min-height: 350px; border-radius: 10px; }
+      .footer { padding: 18px 4px 24px; font-size: 10px; }
+    }
+
+    @media (max-width: 380px) {
+      .page { width: calc(100% - 22px); }
+      .brand { gap: 7px; }
+      .brand-mark { width: 35px; height: 35px; border-radius: 11px; font-size: 18px; }
+      .brand-name { font-size: 11px; }
+      .brand-subtitle { font-size: 7px; }
+      .appearance-button { width: 32px; min-height: 32px; }
+      .appearance-button svg { width: 14px; height: 14px; }
+      .local-badge { gap: 5px; padding: 7px 6px; font-size: 7px; }
+      .search-box { gap: 7px; padding-left: 11px; }
+      #query { font-size: 13px; }
+      .search-button { padding: 0 11px; }
+      .stat { padding: 0 5px; }
+      .stat-value { font-size: 15px; }
+      .stat-label { font-size: 7px; letter-spacing: .025em; }
+      .score { font-size: 8px; }
+      .file-name-trigger { max-width: 42vw; }
+    }
+
+    @media (max-height: 520px) and (orientation: landscape) {
+      .hero { padding-top: 28px; }
+      .reader-pdf { height: calc(100dvh - 125px); min-height: 250px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark">V</div>
+        <div>
+          <div class="brand-name">Veloce Search Engine</div>
+          <div class="brand-subtitle">FAST, LOCAL, AND PRIVATE</div>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <button class="appearance-button" id="appearance-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false" title="Switch appearance">
+          <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path id="appearance-icon" d="M17 12.1A7.2 7.2 0 0 1 7.9 3a7.3 7.3 0 1 0 9.1 9.1Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+          </svg>
+          <span class="appearance-label">Theme</span>
+        </button>
+        <div class="local-badge"><span class="live-dot"></span> LOCAL &amp; PRIVATE</div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="eyebrow"><span class="eyebrow-star">✦</span> YOUR PERSONAL KNOWLEDGE ENGINE</div>
+        <h1>Find what you need.<br><span>Keep moving forward.</span></h1>
+        <p class="hero-copy">Search across your notes and documents with smart suggestions, helpful corrections, and results ranked by relevance.</p>
+
+        <div class="search-area">
+          <form class="search-box" id="search-form">
+            <svg class="search-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <circle cx="10.8" cy="10.8" r="6.8" stroke="currentColor" stroke-width="1.8"></circle>
+              <path d="m16 16 4.2 4.2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path>
+            </svg>
+            <input id="query" type="search" placeholder="How can we help" autocomplete="off" aria-label="Search your documents">
+            <button class="search-button" type="submit">
+              <span>Search</span>
+              <svg width="16" height="16" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M4 10h11m-4-4 4 4-4 4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path>
+              </svg>
+            </button>
+          </form>
+          <div class="suggestions" id="suggestions" role="listbox" aria-label="Search suggestions"></div>
+        </div>
+
+        <div class="quick-row">
+          <span class="quick-label">Try searching</span>
+          <button class="quick-chip" type="button" data-query="artificial intelligence">Artificial intelligence</button>
+          <button class="quick-chip" type="button" data-query="space exploration">Space exploration</button>
+          <button class="quick-chip" type="button" data-query="football">Football</button>
+          <button class="quick-chip" type="button" data-query="world history">World history</button>
+        </div>
+
+        <div class="stats" aria-label="Index statistics">
+          <div class="stat"><div class="stat-value" id="document-count">—</div><div class="stat-label">Documents</div></div>
+          <div class="stat"><div class="stat-value" id="term-count">—</div><div class="stat-label">Indexed terms</div></div>
+          <div class="stat"><div class="stat-value">TXT + PDF</div><div class="stat-label">File types</div></div>
+        </div>
+      </section>
+
+      <section class="results-section" id="results-section" hidden>
+        <div class="results-top">
+          <div>
+            <div class="results-kicker">SEARCH RESULTS</div>
+            <h2 class="results-title" id="results-title">Results</h2>
+          </div>
+          <div class="result-count" id="result-count"></div>
+        </div>
+        <div class="correction-banner" id="correction-banner"></div>
+        <div class="result-list" id="result-list"></div>
+      </section>
+      <div class="error-message" id="error-message" role="alert"></div>
+    </main>
+
+    <footer class="footer">Fast answers, from your own library · <strong>Veloce Search Engine</strong></footer>
+  </div>
+
+  <section class="document-viewer" id="document-viewer" aria-label="Document reader" hidden>
+    <header class="reader-toolbar">
+      <button class="back-to-search" id="back-to-search" type="button" aria-label="Back to search">
+        <span aria-hidden="true">←</span><span class="back-label">Back to search</span>
+      </button>
+      <div class="reader-heading">
+        <div class="reader-kicker">FULL DOCUMENT</div>
+        <h2 class="reader-title" id="reader-title">Document</h2>
+      </div>
+      <a class="open-pdf-tab" id="open-pdf-tab" target="_blank" rel="noopener" hidden>Open PDF in new tab ↗</a>
+    </header>
+    <main class="reader-main">
+      <p class="reader-note" id="reader-note">Complete indexed document</p>
+      <article class="reader-paper reader-content" id="text-reader" hidden>
+        <pre class="reader-text" id="reader-text"></pre>
+      </article>
+      <iframe class="reader-pdf reader-content" id="pdf-reader" title="PDF document" hidden></iframe>
+      <div class="reader-error" id="reader-error" role="alert"></div>
+    </main>
+  </section>
+
+  <script>
+    const form = document.querySelector("#search-form");
+    const input = document.querySelector("#query");
+    const suggestionBox = document.querySelector("#suggestions");
+    const resultsSection = document.querySelector("#results-section");
+    const resultList = document.querySelector("#result-list");
+    const correctionBanner = document.querySelector("#correction-banner");
+    const errorMessage = document.querySelector("#error-message");
+    const documentViewer = document.querySelector("#document-viewer");
+    const readerTitle = document.querySelector("#reader-title");
+    const readerText = document.querySelector("#reader-text");
+    const textReader = document.querySelector("#text-reader");
+    const pdfReader = document.querySelector("#pdf-reader");
+    const openPdfTab = document.querySelector("#open-pdf-tab");
+    const readerError = document.querySelector("#reader-error");
+    const appearanceToggle = document.querySelector("#appearance-toggle");
+    const appearanceIcon = document.querySelector("#appearance-icon");
+    let suggestionTimer;
+    let suggestionRequest = 0;
+
+    function hideSuggestions() {
+      suggestionBox.classList.remove("visible");
+      suggestionBox.replaceChildren();
+    }
+
+    function addSuggestion(text, isSpellcheck) {
+      const button = document.createElement("button");
+      button.type = "button";
+      button.className = "suggestion-item" + (isSpellcheck ? " spell" : "");
+      button.setAttribute("role", "option");
+      button.addEventListener("mousedown", event => event.preventDefault());
+      button.addEventListener("click", () => {
+        input.value = text;
+        hideSuggestions();
+        search(text);
+      });
+
+      const icon = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+      icon.setAttribute("viewBox", "0 0 20 20");
+      icon.setAttribute("fill", "none");
+      const path = document.createElementNS("http://www.w3.org/2000/svg", "path");
+      path.setAttribute("d", isSpellcheck ? "M10 3v14M3 10h14" : "M8.5 3.5a5 5 0 1 0 0 10 5 5 0 0 0 0-10Zm3.7 8.7 4.3 4.3");
+      path.setAttribute("stroke", "currentColor");
+      path.setAttribute("stroke-width", "1.5");
+      path.setAttribute("stroke-linecap", "round");
+      icon.append(path);
+
+      const label = document.createElement("span");
+      if (isSpellcheck) {
+        label.textContent = "Did you mean: " + text + "?";
+      } else {
+        label.textContent = text;
+      }
+      button.append(icon, label);
+      suggestionBox.append(button);
+    }
+
+    async function updateSuggestions() {
+      const value = input.value;
+      const requestNumber = ++suggestionRequest;
+      if (!value.trim()) {
+        hideSuggestions();
+        return;
+      }
+
+      try {
+        const response = await fetch("/api/suggestions?q=" + encodeURIComponent(value));
+        if (!response.ok) throw new Error("Suggestions could not be loaded.");
+        const data = await response.json();
+        if (requestNumber !== suggestionRequest || value !== input.value) return;
+        suggestionBox.replaceChildren();
+        const items = data.completions || [];
+        if (items.length) {
+          const heading = document.createElement("div");
+          heading.className = "suggestion-heading";
+          heading.textContent = "Autocomplete · choose a suggestion";
+          suggestionBox.append(heading);
+          items.forEach(item => addSuggestion(item, false));
+        }
+        if (data.correction) {
+          if (!items.length) {
+            const heading = document.createElement("div");
+            heading.className = "suggestion-heading";
+            heading.textContent = "Spelling suggestion";
+            suggestionBox.append(heading);
+          }
+          addSuggestion(data.correction, true);
+        }
+        suggestionBox.classList.toggle("visible", suggestionBox.childElementCount > 0);
+      } catch (error) {
+        hideSuggestions();
+        errorMessage.textContent = error.message;
+      }
+    }
+
+    function createResultCard(result, index) {
+      const card = document.createElement("article");
+      card.className = "result-card";
+      card.style.animationDelay = (index * 45) + "ms";
+
+      const meta = document.createElement("div");
+      meta.className = "result-meta";
+      const file = document.createElement("div");
+      file.className = "file-name";
+      const icon = document.createElement("span");
+      icon.className = "file-icon";
+      icon.textContent = result.name.toLowerCase().endsWith(".pdf") ? "PDF" : "TXT";
+      const fileName = document.createElement("button");
+      fileName.type = "button";
+      fileName.className = "file-name-trigger";
+      fileName.textContent = result.name;
+      fileName.addEventListener("click", () => openDocument(result.name));
+      file.append(icon, fileName);
+
+      const score = document.createElement("span");
+      score.className = "score";
+      score.textContent = "TF-IDF  " + Number(result.score).toFixed(6);
+      meta.append(file, score);
+
+      const snippet = document.createElement("p");
+      snippet.className = "result-snippet";
+      snippet.textContent = result.snippet;
+
+      const terms = document.createElement("div");
+      terms.className = "matched-terms";
+      (result.matched_terms || []).forEach(term => {
+        const tag = document.createElement("span");
+        tag.className = "term-tag";
+        tag.textContent = term;
+        terms.append(tag);
+      });
+
+      const openButton = document.createElement("button");
+      openButton.className = "open-document";
+      openButton.type = "button";
+      openButton.append(document.createTextNode("Open full document "));
+      const arrow = document.createElement("span");
+      arrow.textContent = "→";
+      openButton.append(arrow);
+      openButton.addEventListener("click", () => openDocument(result.name));
+
+      card.append(meta, snippet, terms, openButton);
+      return card;
+    }
+
+    async function openDocument(name) {
+      readerError.textContent = "";
+      readerTitle.textContent = name;
+      readerText.textContent = "";
+      textReader.hidden = true;
+      pdfReader.hidden = true;
+      pdfReader.src = "about:blank";
+      openPdfTab.hidden = true;
+      documentViewer.hidden = false;
+      document.body.style.overflow = "hidden";
+
+      try {
+        const response = await fetch("/api/document?name=" + encodeURIComponent(name));
+        if (!response.ok) throw new Error("This document could not be opened.");
+        const documentData = await response.json();
+        readerTitle.textContent = documentData.name;
+        if (documentData.file_type === "pdf") {
+          pdfReader.src = documentData.file_url;
+          pdfReader.hidden = false;
+          openPdfTab.href = documentData.file_url;
+          openPdfTab.hidden = false;
+          document.querySelector("#reader-note").textContent =
+            "PDF preview · Use the Back to search button to return to your results.";
+        } else {
+          readerText.textContent = documentData.text;
+          textReader.hidden = false;
+          document.querySelector("#reader-note").textContent =
+            "Complete text file · Your search results are preserved when you return.";
+        }
+      } catch (error) {
+        readerError.textContent = error.message;
+      }
+    }
+
+    function closeDocument() {
+      documentViewer.hidden = true;
+      document.body.style.overflow = "";
+      pdfReader.src = "about:blank";
+      input.focus({ preventScroll: true });
+    }
+
+    appearanceToggle.addEventListener("click", () => {
+      const dark = document.body.dataset.theme !== "dark";
+      document.body.dataset.theme = dark ? "dark" : "light";
+      appearanceToggle.setAttribute("aria-pressed", String(dark));
+      appearanceToggle.setAttribute(
+        "aria-label",
+        dark ? "Switch to light mode" : "Switch to dark mode"
+      );
+      appearanceIcon.setAttribute(
+        "d",
+        dark
+          ? "M10 2.5v2m0 11v2m7.5-7.5h-2m-11 0h-2m12.3-5.3-1.4 1.4m-7.8 7.8-1.4 1.4m10.6 0-1.4-1.4m-7.8-7.8L5.2 4.7M14.2 10a4.2 4.2 0 1 1-8.4 0 4.2 4.2 0 0 1 8.4 0Z"
+          : "M17 12.1A7.2 7.2 0 0 1 7.9 3a7.3 7.3 0 1 0 9.1 9.1Z"
+      );
+    });
+
+    async function search(query) {
+      const cleaned = query.trim();
+      if (!cleaned) {
+        input.focus();
+        return;
+      }
+      hideSuggestions();
+      errorMessage.textContent = "";
+      resultsSection.hidden = false;
+      resultList.replaceChildren();
+      correctionBanner.classList.remove("visible");
+      const loading = document.createElement("div");
+      loading.className = "empty-state";
+      loading.textContent = "Searching your local documents…";
+      resultList.append(loading);
+
+      const started = performance.now();
+      try {
+        const response = await fetch("/api/search?q=" + encodeURIComponent(cleaned));
+        if (!response.ok) throw new Error("Search request failed.");
+        const data = await response.json();
+        const elapsed = Math.round(performance.now() - started);
+        const results = data.results || [];
+        document.querySelector("#results-title").textContent = "“" + cleaned + "”";
+        document.querySelector("#result-count").textContent =
+          results.length + (results.length === 1 ? " result" : " results") + " · " + elapsed + " ms";
+        resultList.replaceChildren();
+
+        if (data.corrections && data.corrections.length) {
+          const [original, correction] = data.corrections[0];
+          correctionBanner.replaceChildren();
+          correctionBanner.append(document.createTextNode("No exact match for “" + original + "”. Did you mean "));
+          const correctionButton = document.createElement("button");
+          correctionButton.className = "correction-button";
+          correctionButton.type = "button";
+          correctionButton.textContent = correction + "?";
+          correctionButton.addEventListener("click", () => {
+            input.value = correction;
+            search(correction);
+          });
+          correctionBanner.append(correctionButton);
+          correctionBanner.classList.add("visible");
+        }
+
+        if (!results.length) {
+          const empty = document.createElement("div");
+          empty.className = "empty-state";
+          empty.textContent = "No matching documents. Try another word or a suggestion above.";
+          resultList.append(empty);
+        } else {
+          results.forEach((result, index) => resultList.append(createResultCard(result, index)));
+        }
+        resultsSection.scrollIntoView({ behavior: "smooth", block: "start" });
+      } catch (error) {
+        resultList.replaceChildren();
+        errorMessage.textContent = error.message;
+      }
+    }
+
+    input.addEventListener("input", () => {
+      clearTimeout(suggestionTimer);
+      suggestionTimer = setTimeout(updateSuggestions, 90);
+    });
+    input.addEventListener("focus", updateSuggestions);
+    input.addEventListener("keydown", event => {
+      if (event.key === "Escape") hideSuggestions();
+      if (event.key === "Tab") {
+        const firstSuggestion = suggestionBox.querySelector(".suggestion-item");
+        if (firstSuggestion && suggestionBox.classList.contains("visible")) {
+          event.preventDefault();
+          firstSuggestion.click();
+        }
+      }
+    });
+    form.addEventListener("submit", event => {
+      event.preventDefault();
+      search(input.value);
+    });
+    document.querySelectorAll(".quick-chip").forEach(chip => {
+      chip.addEventListener("click", () => {
+        input.value = chip.dataset.query;
+        search(input.value);
+      });
+    });
+    document.addEventListener("click", event => {
+      if (!event.target.closest(".search-area")) hideSuggestions();
+    });
+    document.querySelector("#back-to-search").addEventListener("click", closeDocument);
+    document.addEventListener("keydown", event => {
+      if (event.key === "Escape" && !documentViewer.hidden) closeDocument();
+    });
+
+    fetch("/api/info")
+      .then(response => {
+        if (!response.ok) throw new Error("Index information could not be loaded.");
+        return response.json();
+      })
+      .then(info => {
+        document.querySelector("#document-count").textContent = info.documents;
+        document.querySelector("#term-count").textContent = info.terms.toLocaleString();
+      })
+      .catch(error => {
+        errorMessage.textContent = error.message;
+      });
+  </script>
+</body>
+</html>

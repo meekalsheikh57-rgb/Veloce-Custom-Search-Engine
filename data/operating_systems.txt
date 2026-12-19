@@ -1,0 +1,303 @@
+Original study notes: Operating Systems and Resource Management
+Topic overview: Accept requests, schedule work, isolate processes, and manage shared hardware.
+
+Core idea: processes represent executing programs with managed state and resources.
+Purpose: processes helps teams isolate application work and track its lifecycle.
+Context: In Operating Systems and Resource Management, processes is used while teams accept requests, schedule work, isolate processes, and manage shared hardware.
+Example context: a desktop system runs several applications while maintaining responsive interaction. This illustrates how processes can help teams isolate application work and track its lifecycle.
+Inputs: Before using processes, identify process requests, memory demand, storage operations, and device signals.
+Evaluation: Review processes using responsiveness, throughput, isolation, and resource utilization.
+Risk review: A design involving processes should be reviewed for this risk: resource contention or a privilege error can disrupt the whole system.
+Safeguard: For processes, teams can enforce access boundaries and test scheduling under competing workloads.
+Design contract: State the responsibility of processes before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for processes.
+Correctness check: Compare the output of processes with an independent expected result.
+Performance check: Measure processes with realistic input sizes and record the environment.
+Capacity check: Estimate how processes behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving processes.
+Recovery plan: Decide how to restore a safe state after processes encounters a failure.
+Integration note: Document how processes exchanges information with neighboring components.
+Data quality: Confirm that records used by processes are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near processes.
+Privacy review: Collect only information needed for the purpose of processes.
+Reliability review: Identify dependencies that could interrupt processes and prepare alternatives.
+Maintenance note: Keep configuration and ownership for processes visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger processes failure.
+Documentation note: Record assumptions that affect how processes should be interpreted.
+Trade-off: Compare the benefits of processes with its operational cost and added complexity.
+Usability check: Explain the result of processes in terms that its intended users can understand.
+Monitoring plan: Track responsiveness, throughput, isolation, and resource utilization so changes in processes are noticed before they become incidents.
+Review question: Ask whether processes remains appropriate in this scenario: a desktop system runs several applications while maintaining responsive interaction.
+Improvement idea: Use measured evidence to refine processes, rather than relying on guesswork.
+Team discussion: Explain how processes supports the wider goal of Operating Systems and Resource Management.
+Study takeaway: processes works best when its purpose, limits, and evidence are understood.
+Core idea: threads provide concurrent execution flows within a process.
+Purpose: threads helps teams share memory while coordinating access carefully.
+Context: In Operating Systems and Resource Management, threads is used while teams accept requests, schedule work, isolate processes, and manage shared hardware.
+Example context: a desktop system runs several applications while maintaining responsive interaction. This illustrates how threads can help teams share memory while coordinating access carefully.
+Inputs: Before using threads, identify process requests, memory demand, storage operations, and device signals.
+Evaluation: Review threads using responsiveness, throughput, isolation, and resource utilization.
+Risk review: A design involving threads should be reviewed for this risk: resource contention or a privilege error can disrupt the whole system.
+Safeguard: For threads, teams can enforce access boundaries and test scheduling under competing workloads.
+Design contract: State the responsibility of threads before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for threads.
+Correctness check: Compare the output of threads with an independent expected result.
+Performance check: Measure threads with realistic input sizes and record the environment.
+Capacity check: Estimate how threads behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving threads.
+Recovery plan: Decide how to restore a safe state after threads encounters a failure.
+Integration note: Document how threads exchanges information with neighboring components.
+Data quality: Confirm that records used by threads are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near threads.
+Privacy review: Collect only information needed for the purpose of threads.
+Reliability review: Identify dependencies that could interrupt threads and prepare alternatives.
+Maintenance note: Keep configuration and ownership for threads visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger threads failure.
+Documentation note: Record assumptions that affect how threads should be interpreted.
+Trade-off: Compare the benefits of threads with its operational cost and added complexity.
+Usability check: Explain the result of threads in terms that its intended users can understand.
+Monitoring plan: Track responsiveness, throughput, isolation, and resource utilization so changes in threads are noticed before they become incidents.
+Review question: Ask whether threads remains appropriate in this scenario: a desktop system runs several applications while maintaining responsive interaction.
+Improvement idea: Use measured evidence to refine threads, rather than relying on guesswork.
+Team discussion: Explain how threads supports the wider goal of Operating Systems and Resource Management.
+Study takeaway: threads works best when its purpose, limits, and evidence are understood.
+Core idea: scheduling chooses which runnable work receives processor time.
+Purpose: scheduling helps teams balance fairness, priority, and responsiveness.
+Context: In Operating Systems and Resource Management, scheduling is used while teams accept requests, schedule work, isolate processes, and manage shared hardware.
+Example context: a desktop system runs several applications while maintaining responsive interaction. This illustrates how scheduling can help teams balance fairness, priority, and responsiveness.
+Inputs: Before using scheduling, identify process requests, memory demand, storage operations, and device signals.
+Evaluation: Review scheduling using responsiveness, throughput, isolation, and resource utilization.
+Risk review: A design involving scheduling should be reviewed for this risk: resource contention or a privilege error can disrupt the whole system.
+Safeguard: For scheduling, teams can enforce access boundaries and test scheduling under competing workloads.
+Design contract: State the responsibility of scheduling before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for scheduling.
+Correctness check: Compare the output of scheduling with an independent expected result.
+Performance check: Measure scheduling with realistic input sizes and record the environment.
+Capacity check: Estimate how scheduling behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving scheduling.
+Recovery plan: Decide how to restore a safe state after scheduling encounters a failure.
+Integration note: Document how scheduling exchanges information with neighboring components.
+Data quality: Confirm that records used by scheduling are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near scheduling.
+Privacy review: Collect only information needed for the purpose of scheduling.
+Reliability review: Identify dependencies that could interrupt scheduling and prepare alternatives.
+Maintenance note: Keep configuration and ownership for scheduling visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger scheduling failure.
+Documentation note: Record assumptions that affect how scheduling should be interpreted.
+Trade-off: Compare the benefits of scheduling with its operational cost and added complexity.
+Usability check: Explain the result of scheduling in terms that its intended users can understand.
+Monitoring plan: Track responsiveness, throughput, isolation, and resource utilization so changes in scheduling are noticed before they become incidents.
+Review question: Ask whether scheduling remains appropriate in this scenario: a desktop system runs several applications while maintaining responsive interaction.
+Improvement idea: Use measured evidence to refine scheduling, rather than relying on guesswork.
+Team discussion: Explain how scheduling supports the wider goal of Operating Systems and Resource Management.
+Study takeaway: scheduling works best when its purpose, limits, and evidence are understood.
+Core idea: virtual memory maps program addresses to managed physical storage.
+Purpose: virtual memory helps teams isolate processes and support flexible allocation.
+Context: In Operating Systems and Resource Management, virtual memory is used while teams accept requests, schedule work, isolate processes, and manage shared hardware.
+Example context: a desktop system runs several applications while maintaining responsive interaction. This illustrates how virtual memory can help teams isolate processes and support flexible allocation.
+Inputs: Before using virtual memory, identify process requests, memory demand, storage operations, and device signals.
+Evaluation: Review virtual memory using responsiveness, throughput, isolation, and resource utilization.
+Risk review: A design involving virtual memory should be reviewed for this risk: resource contention or a privilege error can disrupt the whole system.
+Safeguard: For virtual memory, teams can enforce access boundaries and test scheduling under competing workloads.
+Design contract: State the responsibility of virtual memory before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for virtual memory.
+Correctness check: Compare the output of virtual memory with an independent expected result.
+Performance check: Measure virtual memory with realistic input sizes and record the environment.
+Capacity check: Estimate how virtual memory behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving virtual memory.
+Recovery plan: Decide how to restore a safe state after virtual memory encounters a failure.
+Integration note: Document how virtual memory exchanges information with neighboring components.
+Data quality: Confirm that records used by virtual memory are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near virtual memory.
+Privacy review: Collect only information needed for the purpose of virtual memory.
+Reliability review: Identify dependencies that could interrupt virtual memory and prepare alternatives.
+Maintenance note: Keep configuration and ownership for virtual memory visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger virtual memory failure.
+Documentation note: Record assumptions that affect how virtual memory should be interpreted.
+Trade-off: Compare the benefits of virtual memory with its operational cost and added complexity.
+Usability check: Explain the result of virtual memory in terms that its intended users can understand.
+Monitoring plan: Track responsiveness, throughput, isolation, and resource utilization so changes in virtual memory are noticed before they become incidents.
+Review question: Ask whether virtual memory remains appropriate in this scenario: a desktop system runs several applications while maintaining responsive interaction.
+Improvement idea: Use measured evidence to refine virtual memory, rather than relying on guesswork.
+Team discussion: Explain how virtual memory supports the wider goal of Operating Systems and Resource Management.
+Study takeaway: virtual memory works best when its purpose, limits, and evidence are understood.
+Core idea: file systems organize persistent data into named files and directories.
+Purpose: file systems helps teams preserve metadata and access rules.
+Context: In Operating Systems and Resource Management, file systems is used while teams accept requests, schedule work, isolate processes, and manage shared hardware.
+Example context: a desktop system runs several applications while maintaining responsive interaction. This illustrates how file systems can help teams preserve metadata and access rules.
+Inputs: Before using file systems, identify process requests, memory demand, storage operations, and device signals.
+Evaluation: Review file systems using responsiveness, throughput, isolation, and resource utilization.
+Risk review: A design involving file systems should be reviewed for this risk: resource contention or a privilege error can disrupt the whole system.
+Safeguard: For file systems, teams can enforce access boundaries and test scheduling under competing workloads.
+Design contract: State the responsibility of file systems before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for file systems.
+Correctness check: Compare the output of file systems with an independent expected result.
+Performance check: Measure file systems with realistic input sizes and record the environment.
+Capacity check: Estimate how file systems behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving file systems.
+Recovery plan: Decide how to restore a safe state after file systems encounters a failure.
+Integration note: Document how file systems exchanges information with neighboring components.
+Data quality: Confirm that records used by file systems are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near file systems.
+Privacy review: Collect only information needed for the purpose of file systems.
+Reliability review: Identify dependencies that could interrupt file systems and prepare alternatives.
+Maintenance note: Keep configuration and ownership for file systems visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger file systems failure.
+Documentation note: Record assumptions that affect how file systems should be interpreted.
+Trade-off: Compare the benefits of file systems with its operational cost and added complexity.
+Usability check: Explain the result of file systems in terms that its intended users can understand.
+Monitoring plan: Track responsiveness, throughput, isolation, and resource utilization so changes in file systems are noticed before they become incidents.
+Review question: Ask whether file systems remains appropriate in this scenario: a desktop system runs several applications while maintaining responsive interaction.
+Improvement idea: Use measured evidence to refine file systems, rather than relying on guesswork.
+Team discussion: Explain how file systems supports the wider goal of Operating Systems and Resource Management.
+Study takeaway: file systems works best when its purpose, limits, and evidence are understood.
+Core idea: device drivers translate operating-system requests into device-specific operations.
+Purpose: device drivers helps teams connect hardware capabilities to common interfaces.
+Context: In Operating Systems and Resource Management, device drivers is used while teams accept requests, schedule work, isolate processes, and manage shared hardware.
+Example context: a desktop system runs several applications while maintaining responsive interaction. This illustrates how device drivers can help teams connect hardware capabilities to common interfaces.
+Inputs: Before using device drivers, identify process requests, memory demand, storage operations, and device signals.
+Evaluation: Review device drivers using responsiveness, throughput, isolation, and resource utilization.
+Risk review: A design involving device drivers should be reviewed for this risk: resource contention or a privilege error can disrupt the whole system.
+Safeguard: For device drivers, teams can enforce access boundaries and test scheduling under competing workloads.
+Design contract: State the responsibility of device drivers before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for device drivers.
+Correctness check: Compare the output of device drivers with an independent expected result.
+Performance check: Measure device drivers with realistic input sizes and record the environment.
+Capacity check: Estimate how device drivers behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving device drivers.
+Recovery plan: Decide how to restore a safe state after device drivers encounters a failure.
+Integration note: Document how device drivers exchanges information with neighboring components.
+Data quality: Confirm that records used by device drivers are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near device drivers.
+Privacy review: Collect only information needed for the purpose of device drivers.
+Reliability review: Identify dependencies that could interrupt device drivers and prepare alternatives.
+Maintenance note: Keep configuration and ownership for device drivers visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger device drivers failure.
+Documentation note: Record assumptions that affect how device drivers should be interpreted.
+Trade-off: Compare the benefits of device drivers with its operational cost and added complexity.
+Usability check: Explain the result of device drivers in terms that its intended users can understand.
+Monitoring plan: Track responsiveness, throughput, isolation, and resource utilization so changes in device drivers are noticed before they become incidents.
+Review question: Ask whether device drivers remains appropriate in this scenario: a desktop system runs several applications while maintaining responsive interaction.
+Improvement idea: Use measured evidence to refine device drivers, rather than relying on guesswork.
+Team discussion: Explain how device drivers supports the wider goal of Operating Systems and Resource Management.
+Study takeaway: device drivers works best when its purpose, limits, and evidence are understood.
+Core idea: system calls provide controlled entry points from applications to kernel services.
+Purpose: system calls helps teams check arguments and enforce privileges.
+Context: In Operating Systems and Resource Management, system calls is used while teams accept requests, schedule work, isolate processes, and manage shared hardware.
+Example context: a desktop system runs several applications while maintaining responsive interaction. This illustrates how system calls can help teams check arguments and enforce privileges.
+Inputs: Before using system calls, identify process requests, memory demand, storage operations, and device signals.
+Evaluation: Review system calls using responsiveness, throughput, isolation, and resource utilization.
+Risk review: A design involving system calls should be reviewed for this risk: resource contention or a privilege error can disrupt the whole system.
+Safeguard: For system calls, teams can enforce access boundaries and test scheduling under competing workloads.
+Design contract: State the responsibility of system calls before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for system calls.
+Correctness check: Compare the output of system calls with an independent expected result.
+Performance check: Measure system calls with realistic input sizes and record the environment.
+Capacity check: Estimate how system calls behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving system calls.
+Recovery plan: Decide how to restore a safe state after system calls encounters a failure.
+Integration note: Document how system calls exchanges information with neighboring components.
+Data quality: Confirm that records used by system calls are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near system calls.
+Privacy review: Collect only information needed for the purpose of system calls.
+Reliability review: Identify dependencies that could interrupt system calls and prepare alternatives.
+Maintenance note: Keep configuration and ownership for system calls visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger system calls failure.
+Documentation note: Record assumptions that affect how system calls should be interpreted.
+Trade-off: Compare the benefits of system calls with its operational cost and added complexity.
+Usability check: Explain the result of system calls in terms that its intended users can understand.
+Monitoring plan: Track responsiveness, throughput, isolation, and resource utilization so changes in system calls are noticed before they become incidents.
+Review question: Ask whether system calls remains appropriate in this scenario: a desktop system runs several applications while maintaining responsive interaction.
+Improvement idea: Use measured evidence to refine system calls, rather than relying on guesswork.
+Team discussion: Explain how system calls supports the wider goal of Operating Systems and Resource Management.
+Study takeaway: system calls works best when its purpose, limits, and evidence are understood.
+Core idea: synchronization coordinates concurrent activity around shared state.
+Purpose: synchronization helps teams prevent races and deadlocks.
+Context: In Operating Systems and Resource Management, synchronization is used while teams accept requests, schedule work, isolate processes, and manage shared hardware.
+Example context: a desktop system runs several applications while maintaining responsive interaction. This illustrates how synchronization can help teams prevent races and deadlocks.
+Inputs: Before using synchronization, identify process requests, memory demand, storage operations, and device signals.
+Evaluation: Review synchronization using responsiveness, throughput, isolation, and resource utilization.
+Risk review: A design involving synchronization should be reviewed for this risk: resource contention or a privilege error can disrupt the whole system.
+Safeguard: For synchronization, teams can enforce access boundaries and test scheduling under competing workloads.
+Design contract: State the responsibility of synchronization before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for synchronization.
+Correctness check: Compare the output of synchronization with an independent expected result.
+Performance check: Measure synchronization with realistic input sizes and record the environment.
+Capacity check: Estimate how synchronization behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving synchronization.
+Recovery plan: Decide how to restore a safe state after synchronization encounters a failure.
+Integration note: Document how synchronization exchanges information with neighboring components.
+Data quality: Confirm that records used by synchronization are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near synchronization.
+Privacy review: Collect only information needed for the purpose of synchronization.
+Reliability review: Identify dependencies that could interrupt synchronization and prepare alternatives.
+Maintenance note: Keep configuration and ownership for synchronization visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger synchronization failure.
+Documentation note: Record assumptions that affect how synchronization should be interpreted.
+Trade-off: Compare the benefits of synchronization with its operational cost and added complexity.
+Usability check: Explain the result of synchronization in terms that its intended users can understand.
+Monitoring plan: Track responsiveness, throughput, isolation, and resource utilization so changes in synchronization are noticed before they become incidents.
+Review question: Ask whether synchronization remains appropriate in this scenario: a desktop system runs several applications while maintaining responsive interaction.
+Improvement idea: Use measured evidence to refine synchronization, rather than relying on guesswork.
+Team discussion: Explain how synchronization supports the wider goal of Operating Systems and Resource Management.
+Study takeaway: synchronization works best when its purpose, limits, and evidence are understood.
+Core idea: permissions restricts operations according to users and system roles.
+Purpose: permissions helps teams contain mistakes and unauthorized activity.
+Context: In Operating Systems and Resource Management, permissions is used while teams accept requests, schedule work, isolate processes, and manage shared hardware.
+Example context: a desktop system runs several applications while maintaining responsive interaction. This illustrates how permissions can help teams contain mistakes and unauthorized activity.
+Inputs: Before using permissions, identify process requests, memory demand, storage operations, and device signals.
+Evaluation: Review permissions using responsiveness, throughput, isolation, and resource utilization.
+Risk review: A design involving permissions should be reviewed for this risk: resource contention or a privilege error can disrupt the whole system.
+Safeguard: For permissions, teams can enforce access boundaries and test scheduling under competing workloads.
+Design contract: State the responsibility of permissions before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for permissions.
+Correctness check: Compare the output of permissions with an independent expected result.
+Performance check: Measure permissions with realistic input sizes and record the environment.
+Capacity check: Estimate how permissions behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving permissions.
+Recovery plan: Decide how to restore a safe state after permissions encounters a failure.
+Integration note: Document how permissions exchanges information with neighboring components.
+Data quality: Confirm that records used by permissions are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near permissions.
+Privacy review: Collect only information needed for the purpose of permissions.
+Reliability review: Identify dependencies that could interrupt permissions and prepare alternatives.
+Maintenance note: Keep configuration and ownership for permissions visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger permissions failure.
+Documentation note: Record assumptions that affect how permissions should be interpreted.
+Trade-off: Compare the benefits of permissions with its operational cost and added complexity.
+Usability check: Explain the result of permissions in terms that its intended users can understand.
+Monitoring plan: Track responsiveness, throughput, isolation, and resource utilization so changes in permissions are noticed before they become incidents.
+Review question: Ask whether permissions remains appropriate in this scenario: a desktop system runs several applications while maintaining responsive interaction.
+Improvement idea: Use measured evidence to refine permissions, rather than relying on guesswork.
+Team discussion: Explain how permissions supports the wider goal of Operating Systems and Resource Management.
+Study takeaway: permissions works best when its purpose, limits, and evidence are understood.
+Core idea: resource monitoring reports processor, memory, storage, and device activity.
+Purpose: resource monitoring helps teams find bottlenecks using measured evidence.
+Context: In Operating Systems and Resource Management, resource monitoring is used while teams accept requests, schedule work, isolate processes, and manage shared hardware.
+Example context: a desktop system runs several applications while maintaining responsive interaction. This illustrates how resource monitoring can help teams find bottlenecks using measured evidence.
+Inputs: Before using resource monitoring, identify process requests, memory demand, storage operations, and device signals.
+Evaluation: Review resource monitoring using responsiveness, throughput, isolation, and resource utilization.
+Risk review: A design involving resource monitoring should be reviewed for this risk: resource contention or a privilege error can disrupt the whole system.
+Safeguard: For resource monitoring, teams can enforce access boundaries and test scheduling under competing workloads.
+Design contract: State the responsibility of resource monitoring before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for resource monitoring.
+Correctness check: Compare the output of resource monitoring with an independent expected result.
+Performance check: Measure resource monitoring with realistic input sizes and record the environment.
+Capacity check: Estimate how resource monitoring behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving resource monitoring.
+Recovery plan: Decide how to restore a safe state after resource monitoring encounters a failure.
+Integration note: Document how resource monitoring exchanges information with neighboring components.
+Data quality: Confirm that records used by resource monitoring are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near resource monitoring.
+Privacy review: Collect only information needed for the purpose of resource monitoring.
+Reliability review: Identify dependencies that could interrupt resource monitoring and prepare alternatives.
+Maintenance note: Keep configuration and ownership for resource monitoring visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger resource monitoring failure.
+Documentation note: Record assumptions that affect how resource monitoring should be interpreted.
+Trade-off: Compare the benefits of resource monitoring with its operational cost and added complexity.
+Usability check: Explain the result of resource monitoring in terms that its intended users can understand.
+Monitoring plan: Track responsiveness, throughput, isolation, and resource utilization so changes in resource monitoring are noticed before they become incidents.
+Review question: Ask whether resource monitoring remains appropriate in this scenario: a desktop system runs several applications while maintaining responsive interaction.
+Improvement idea: Use measured evidence to refine resource monitoring, rather than relying on guesswork.
+Team discussion: Explain how resource monitoring supports the wider goal of Operating Systems and Resource Management.
+Study takeaway: resource monitoring works best when its purpose, limits, and evidence are understood.

@@ -1,0 +1,303 @@
+Original study notes: Web Development and Browser Applications
+Topic overview: Design an interface, send requests, process data, and verify behavior across devices.
+
+Core idea: HTML structure describes semantic elements and the hierarchy of page content.
+Purpose: HTML structure helps teams give assistive technology and browsers meaningful structure.
+Context: In Web Development and Browser Applications, HTML structure is used while teams design an interface, send requests, process data, and verify behavior across devices.
+Example context: a browser search page requests ranked results from a local application. This illustrates how HTML structure can help teams give assistive technology and browsers meaningful structure.
+Inputs: Before using HTML structure, identify user actions, page state, request parameters, and server responses.
+Evaluation: Review HTML structure using accessibility, response time, reliability, and task completion.
+Risk review: A design involving HTML structure should be reviewed for this risk: unsafe input handling or poor layout can harm security and usability.
+Safeguard: For HTML structure, teams can validate data, use safe rendering, and test keyboard and narrow screens.
+Design contract: State the responsibility of HTML structure before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for HTML structure.
+Correctness check: Compare the output of HTML structure with an independent expected result.
+Performance check: Measure HTML structure with realistic input sizes and record the environment.
+Capacity check: Estimate how HTML structure behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving HTML structure.
+Recovery plan: Decide how to restore a safe state after HTML structure encounters a failure.
+Integration note: Document how HTML structure exchanges information with neighboring components.
+Data quality: Confirm that records used by HTML structure are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near HTML structure.
+Privacy review: Collect only information needed for the purpose of HTML structure.
+Reliability review: Identify dependencies that could interrupt HTML structure and prepare alternatives.
+Maintenance note: Keep configuration and ownership for HTML structure visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger HTML structure failure.
+Documentation note: Record assumptions that affect how HTML structure should be interpreted.
+Trade-off: Compare the benefits of HTML structure with its operational cost and added complexity.
+Usability check: Explain the result of HTML structure in terms that its intended users can understand.
+Monitoring plan: Track accessibility, response time, reliability, and task completion so changes in HTML structure are noticed before they become incidents.
+Review question: Ask whether HTML structure remains appropriate in this scenario: a browser search page requests ranked results from a local application.
+Improvement idea: Use measured evidence to refine HTML structure, rather than relying on guesswork.
+Team discussion: Explain how HTML structure supports the wider goal of Web Development and Browser Applications.
+Study takeaway: HTML structure works best when its purpose, limits, and evidence are understood.
+Core idea: CSS layout controls visual appearance, spacing, and responsive arrangement.
+Purpose: CSS layout helps teams keep content usable across screen sizes.
+Context: In Web Development and Browser Applications, CSS layout is used while teams design an interface, send requests, process data, and verify behavior across devices.
+Example context: a browser search page requests ranked results from a local application. This illustrates how CSS layout can help teams keep content usable across screen sizes.
+Inputs: Before using CSS layout, identify user actions, page state, request parameters, and server responses.
+Evaluation: Review CSS layout using accessibility, response time, reliability, and task completion.
+Risk review: A design involving CSS layout should be reviewed for this risk: unsafe input handling or poor layout can harm security and usability.
+Safeguard: For CSS layout, teams can validate data, use safe rendering, and test keyboard and narrow screens.
+Design contract: State the responsibility of CSS layout before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for CSS layout.
+Correctness check: Compare the output of CSS layout with an independent expected result.
+Performance check: Measure CSS layout with realistic input sizes and record the environment.
+Capacity check: Estimate how CSS layout behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving CSS layout.
+Recovery plan: Decide how to restore a safe state after CSS layout encounters a failure.
+Integration note: Document how CSS layout exchanges information with neighboring components.
+Data quality: Confirm that records used by CSS layout are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near CSS layout.
+Privacy review: Collect only information needed for the purpose of CSS layout.
+Reliability review: Identify dependencies that could interrupt CSS layout and prepare alternatives.
+Maintenance note: Keep configuration and ownership for CSS layout visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger CSS layout failure.
+Documentation note: Record assumptions that affect how CSS layout should be interpreted.
+Trade-off: Compare the benefits of CSS layout with its operational cost and added complexity.
+Usability check: Explain the result of CSS layout in terms that its intended users can understand.
+Monitoring plan: Track accessibility, response time, reliability, and task completion so changes in CSS layout are noticed before they become incidents.
+Review question: Ask whether CSS layout remains appropriate in this scenario: a browser search page requests ranked results from a local application.
+Improvement idea: Use measured evidence to refine CSS layout, rather than relying on guesswork.
+Team discussion: Explain how CSS layout supports the wider goal of Web Development and Browser Applications.
+Study takeaway: CSS layout works best when its purpose, limits, and evidence are understood.
+Core idea: JavaScript events respond to user input and update interface state.
+Purpose: JavaScript events helps teams provide feedback without losing current context.
+Context: In Web Development and Browser Applications, JavaScript events is used while teams design an interface, send requests, process data, and verify behavior across devices.
+Example context: a browser search page requests ranked results from a local application. This illustrates how JavaScript events can help teams provide feedback without losing current context.
+Inputs: Before using JavaScript events, identify user actions, page state, request parameters, and server responses.
+Evaluation: Review JavaScript events using accessibility, response time, reliability, and task completion.
+Risk review: A design involving JavaScript events should be reviewed for this risk: unsafe input handling or poor layout can harm security and usability.
+Safeguard: For JavaScript events, teams can validate data, use safe rendering, and test keyboard and narrow screens.
+Design contract: State the responsibility of JavaScript events before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for JavaScript events.
+Correctness check: Compare the output of JavaScript events with an independent expected result.
+Performance check: Measure JavaScript events with realistic input sizes and record the environment.
+Capacity check: Estimate how JavaScript events behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving JavaScript events.
+Recovery plan: Decide how to restore a safe state after JavaScript events encounters a failure.
+Integration note: Document how JavaScript events exchanges information with neighboring components.
+Data quality: Confirm that records used by JavaScript events are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near JavaScript events.
+Privacy review: Collect only information needed for the purpose of JavaScript events.
+Reliability review: Identify dependencies that could interrupt JavaScript events and prepare alternatives.
+Maintenance note: Keep configuration and ownership for JavaScript events visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger JavaScript events failure.
+Documentation note: Record assumptions that affect how JavaScript events should be interpreted.
+Trade-off: Compare the benefits of JavaScript events with its operational cost and added complexity.
+Usability check: Explain the result of JavaScript events in terms that its intended users can understand.
+Monitoring plan: Track accessibility, response time, reliability, and task completion so changes in JavaScript events are noticed before they become incidents.
+Review question: Ask whether JavaScript events remains appropriate in this scenario: a browser search page requests ranked results from a local application.
+Improvement idea: Use measured evidence to refine JavaScript events, rather than relying on guesswork.
+Team discussion: Explain how JavaScript events supports the wider goal of Web Development and Browser Applications.
+Study takeaway: JavaScript events works best when its purpose, limits, and evidence are understood.
+Core idea: HTTP requests exchange resources and data between clients and servers.
+Purpose: HTTP requests helps teams define clear routes, methods, and response behavior.
+Context: In Web Development and Browser Applications, HTTP requests is used while teams design an interface, send requests, process data, and verify behavior across devices.
+Example context: a browser search page requests ranked results from a local application. This illustrates how HTTP requests can help teams define clear routes, methods, and response behavior.
+Inputs: Before using HTTP requests, identify user actions, page state, request parameters, and server responses.
+Evaluation: Review HTTP requests using accessibility, response time, reliability, and task completion.
+Risk review: A design involving HTTP requests should be reviewed for this risk: unsafe input handling or poor layout can harm security and usability.
+Safeguard: For HTTP requests, teams can validate data, use safe rendering, and test keyboard and narrow screens.
+Design contract: State the responsibility of HTTP requests before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for HTTP requests.
+Correctness check: Compare the output of HTTP requests with an independent expected result.
+Performance check: Measure HTTP requests with realistic input sizes and record the environment.
+Capacity check: Estimate how HTTP requests behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving HTTP requests.
+Recovery plan: Decide how to restore a safe state after HTTP requests encounters a failure.
+Integration note: Document how HTTP requests exchanges information with neighboring components.
+Data quality: Confirm that records used by HTTP requests are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near HTTP requests.
+Privacy review: Collect only information needed for the purpose of HTTP requests.
+Reliability review: Identify dependencies that could interrupt HTTP requests and prepare alternatives.
+Maintenance note: Keep configuration and ownership for HTTP requests visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger HTTP requests failure.
+Documentation note: Record assumptions that affect how HTTP requests should be interpreted.
+Trade-off: Compare the benefits of HTTP requests with its operational cost and added complexity.
+Usability check: Explain the result of HTTP requests in terms that its intended users can understand.
+Monitoring plan: Track accessibility, response time, reliability, and task completion so changes in HTTP requests are noticed before they become incidents.
+Review question: Ask whether HTTP requests remains appropriate in this scenario: a browser search page requests ranked results from a local application.
+Improvement idea: Use measured evidence to refine HTTP requests, rather than relying on guesswork.
+Team discussion: Explain how HTTP requests supports the wider goal of Web Development and Browser Applications.
+Study takeaway: HTTP requests works best when its purpose, limits, and evidence are understood.
+Core idea: forms collect user input with labels and validation.
+Purpose: forms helps teams make common actions understandable and keyboard-accessible.
+Context: In Web Development and Browser Applications, forms is used while teams design an interface, send requests, process data, and verify behavior across devices.
+Example context: a browser search page requests ranked results from a local application. This illustrates how forms can help teams make common actions understandable and keyboard-accessible.
+Inputs: Before using forms, identify user actions, page state, request parameters, and server responses.
+Evaluation: Review forms using accessibility, response time, reliability, and task completion.
+Risk review: A design involving forms should be reviewed for this risk: unsafe input handling or poor layout can harm security and usability.
+Safeguard: For forms, teams can validate data, use safe rendering, and test keyboard and narrow screens.
+Design contract: State the responsibility of forms before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for forms.
+Correctness check: Compare the output of forms with an independent expected result.
+Performance check: Measure forms with realistic input sizes and record the environment.
+Capacity check: Estimate how forms behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving forms.
+Recovery plan: Decide how to restore a safe state after forms encounters a failure.
+Integration note: Document how forms exchanges information with neighboring components.
+Data quality: Confirm that records used by forms are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near forms.
+Privacy review: Collect only information needed for the purpose of forms.
+Reliability review: Identify dependencies that could interrupt forms and prepare alternatives.
+Maintenance note: Keep configuration and ownership for forms visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger forms failure.
+Documentation note: Record assumptions that affect how forms should be interpreted.
+Trade-off: Compare the benefits of forms with its operational cost and added complexity.
+Usability check: Explain the result of forms in terms that its intended users can understand.
+Monitoring plan: Track accessibility, response time, reliability, and task completion so changes in forms are noticed before they become incidents.
+Review question: Ask whether forms remains appropriate in this scenario: a browser search page requests ranked results from a local application.
+Improvement idea: Use measured evidence to refine forms, rather than relying on guesswork.
+Team discussion: Explain how forms supports the wider goal of Web Development and Browser Applications.
+Study takeaway: forms works best when its purpose, limits, and evidence are understood.
+Core idea: responsive design adapts layout to varying viewport dimensions.
+Purpose: responsive design helps teams preserve readability on mobile and desktop.
+Context: In Web Development and Browser Applications, responsive design is used while teams design an interface, send requests, process data, and verify behavior across devices.
+Example context: a browser search page requests ranked results from a local application. This illustrates how responsive design can help teams preserve readability on mobile and desktop.
+Inputs: Before using responsive design, identify user actions, page state, request parameters, and server responses.
+Evaluation: Review responsive design using accessibility, response time, reliability, and task completion.
+Risk review: A design involving responsive design should be reviewed for this risk: unsafe input handling or poor layout can harm security and usability.
+Safeguard: For responsive design, teams can validate data, use safe rendering, and test keyboard and narrow screens.
+Design contract: State the responsibility of responsive design before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for responsive design.
+Correctness check: Compare the output of responsive design with an independent expected result.
+Performance check: Measure responsive design with realistic input sizes and record the environment.
+Capacity check: Estimate how responsive design behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving responsive design.
+Recovery plan: Decide how to restore a safe state after responsive design encounters a failure.
+Integration note: Document how responsive design exchanges information with neighboring components.
+Data quality: Confirm that records used by responsive design are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near responsive design.
+Privacy review: Collect only information needed for the purpose of responsive design.
+Reliability review: Identify dependencies that could interrupt responsive design and prepare alternatives.
+Maintenance note: Keep configuration and ownership for responsive design visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger responsive design failure.
+Documentation note: Record assumptions that affect how responsive design should be interpreted.
+Trade-off: Compare the benefits of responsive design with its operational cost and added complexity.
+Usability check: Explain the result of responsive design in terms that its intended users can understand.
+Monitoring plan: Track accessibility, response time, reliability, and task completion so changes in responsive design are noticed before they become incidents.
+Review question: Ask whether responsive design remains appropriate in this scenario: a browser search page requests ranked results from a local application.
+Improvement idea: Use measured evidence to refine responsive design, rather than relying on guesswork.
+Team discussion: Explain how responsive design supports the wider goal of Web Development and Browser Applications.
+Study takeaway: responsive design works best when its purpose, limits, and evidence are understood.
+Core idea: accessibility supports interaction by people with different abilities.
+Purpose: accessibility helps teams use semantic controls, contrast, and keyboard focus.
+Context: In Web Development and Browser Applications, accessibility is used while teams design an interface, send requests, process data, and verify behavior across devices.
+Example context: a browser search page requests ranked results from a local application. This illustrates how accessibility can help teams use semantic controls, contrast, and keyboard focus.
+Inputs: Before using accessibility, identify user actions, page state, request parameters, and server responses.
+Evaluation: Review accessibility using accessibility, response time, reliability, and task completion.
+Risk review: A design involving accessibility should be reviewed for this risk: unsafe input handling or poor layout can harm security and usability.
+Safeguard: For accessibility, teams can validate data, use safe rendering, and test keyboard and narrow screens.
+Design contract: State the responsibility of accessibility before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for accessibility.
+Correctness check: Compare the output of accessibility with an independent expected result.
+Performance check: Measure accessibility with realistic input sizes and record the environment.
+Capacity check: Estimate how accessibility behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving accessibility.
+Recovery plan: Decide how to restore a safe state after accessibility encounters a failure.
+Integration note: Document how accessibility exchanges information with neighboring components.
+Data quality: Confirm that records used by accessibility are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near accessibility.
+Privacy review: Collect only information needed for the purpose of accessibility.
+Reliability review: Identify dependencies that could interrupt accessibility and prepare alternatives.
+Maintenance note: Keep configuration and ownership for accessibility visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger accessibility failure.
+Documentation note: Record assumptions that affect how accessibility should be interpreted.
+Trade-off: Compare the benefits of accessibility with its operational cost and added complexity.
+Usability check: Explain the result of accessibility in terms that its intended users can understand.
+Monitoring plan: Track accessibility, response time, reliability, and task completion so changes in accessibility are noticed before they become incidents.
+Review question: Ask whether accessibility remains appropriate in this scenario: a browser search page requests ranked results from a local application.
+Improvement idea: Use measured evidence to refine accessibility, rather than relying on guesswork.
+Team discussion: Explain how accessibility supports the wider goal of Web Development and Browser Applications.
+Study takeaway: accessibility works best when its purpose, limits, and evidence are understood.
+Core idea: safe rendering treats document and user text as data instead of executable markup.
+Purpose: safe rendering helps teams avoid injecting untrusted content as HTML.
+Context: In Web Development and Browser Applications, safe rendering is used while teams design an interface, send requests, process data, and verify behavior across devices.
+Example context: a browser search page requests ranked results from a local application. This illustrates how safe rendering can help teams avoid injecting untrusted content as HTML.
+Inputs: Before using safe rendering, identify user actions, page state, request parameters, and server responses.
+Evaluation: Review safe rendering using accessibility, response time, reliability, and task completion.
+Risk review: A design involving safe rendering should be reviewed for this risk: unsafe input handling or poor layout can harm security and usability.
+Safeguard: For safe rendering, teams can validate data, use safe rendering, and test keyboard and narrow screens.
+Design contract: State the responsibility of safe rendering before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for safe rendering.
+Correctness check: Compare the output of safe rendering with an independent expected result.
+Performance check: Measure safe rendering with realistic input sizes and record the environment.
+Capacity check: Estimate how safe rendering behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving safe rendering.
+Recovery plan: Decide how to restore a safe state after safe rendering encounters a failure.
+Integration note: Document how safe rendering exchanges information with neighboring components.
+Data quality: Confirm that records used by safe rendering are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near safe rendering.
+Privacy review: Collect only information needed for the purpose of safe rendering.
+Reliability review: Identify dependencies that could interrupt safe rendering and prepare alternatives.
+Maintenance note: Keep configuration and ownership for safe rendering visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger safe rendering failure.
+Documentation note: Record assumptions that affect how safe rendering should be interpreted.
+Trade-off: Compare the benefits of safe rendering with its operational cost and added complexity.
+Usability check: Explain the result of safe rendering in terms that its intended users can understand.
+Monitoring plan: Track accessibility, response time, reliability, and task completion so changes in safe rendering are noticed before they become incidents.
+Review question: Ask whether safe rendering remains appropriate in this scenario: a browser search page requests ranked results from a local application.
+Improvement idea: Use measured evidence to refine safe rendering, rather than relying on guesswork.
+Team discussion: Explain how safe rendering supports the wider goal of Web Development and Browser Applications.
+Study takeaway: safe rendering works best when its purpose, limits, and evidence are understood.
+Core idea: API design defines stable boundaries between interface and service logic.
+Purpose: API design helps teams keep request and response shapes explicit.
+Context: In Web Development and Browser Applications, API design is used while teams design an interface, send requests, process data, and verify behavior across devices.
+Example context: a browser search page requests ranked results from a local application. This illustrates how API design can help teams keep request and response shapes explicit.
+Inputs: Before using API design, identify user actions, page state, request parameters, and server responses.
+Evaluation: Review API design using accessibility, response time, reliability, and task completion.
+Risk review: A design involving API design should be reviewed for this risk: unsafe input handling or poor layout can harm security and usability.
+Safeguard: For API design, teams can validate data, use safe rendering, and test keyboard and narrow screens.
+Design contract: State the responsibility of API design before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for API design.
+Correctness check: Compare the output of API design with an independent expected result.
+Performance check: Measure API design with realistic input sizes and record the environment.
+Capacity check: Estimate how API design behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving API design.
+Recovery plan: Decide how to restore a safe state after API design encounters a failure.
+Integration note: Document how API design exchanges information with neighboring components.
+Data quality: Confirm that records used by API design are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near API design.
+Privacy review: Collect only information needed for the purpose of API design.
+Reliability review: Identify dependencies that could interrupt API design and prepare alternatives.
+Maintenance note: Keep configuration and ownership for API design visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger API design failure.
+Documentation note: Record assumptions that affect how API design should be interpreted.
+Trade-off: Compare the benefits of API design with its operational cost and added complexity.
+Usability check: Explain the result of API design in terms that its intended users can understand.
+Monitoring plan: Track accessibility, response time, reliability, and task completion so changes in API design are noticed before they become incidents.
+Review question: Ask whether API design remains appropriate in this scenario: a browser search page requests ranked results from a local application.
+Improvement idea: Use measured evidence to refine API design, rather than relying on guesswork.
+Team discussion: Explain how API design supports the wider goal of Web Development and Browser Applications.
+Study takeaway: API design works best when its purpose, limits, and evidence are understood.
+Core idea: frontend testing checks behavior, navigation, and rendering in a browser.
+Purpose: frontend testing helps teams catch errors that code inspection alone misses.
+Context: In Web Development and Browser Applications, frontend testing is used while teams design an interface, send requests, process data, and verify behavior across devices.
+Example context: a browser search page requests ranked results from a local application. This illustrates how frontend testing can help teams catch errors that code inspection alone misses.
+Inputs: Before using frontend testing, identify user actions, page state, request parameters, and server responses.
+Evaluation: Review frontend testing using accessibility, response time, reliability, and task completion.
+Risk review: A design involving frontend testing should be reviewed for this risk: unsafe input handling or poor layout can harm security and usability.
+Safeguard: For frontend testing, teams can validate data, use safe rendering, and test keyboard and narrow screens.
+Design contract: State the responsibility of frontend testing before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for frontend testing.
+Correctness check: Compare the output of frontend testing with an independent expected result.
+Performance check: Measure frontend testing with realistic input sizes and record the environment.
+Capacity check: Estimate how frontend testing behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving frontend testing.
+Recovery plan: Decide how to restore a safe state after frontend testing encounters a failure.
+Integration note: Document how frontend testing exchanges information with neighboring components.
+Data quality: Confirm that records used by frontend testing are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near frontend testing.
+Privacy review: Collect only information needed for the purpose of frontend testing.
+Reliability review: Identify dependencies that could interrupt frontend testing and prepare alternatives.
+Maintenance note: Keep configuration and ownership for frontend testing visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger frontend testing failure.
+Documentation note: Record assumptions that affect how frontend testing should be interpreted.
+Trade-off: Compare the benefits of frontend testing with its operational cost and added complexity.
+Usability check: Explain the result of frontend testing in terms that its intended users can understand.
+Monitoring plan: Track accessibility, response time, reliability, and task completion so changes in frontend testing are noticed before they become incidents.
+Review question: Ask whether frontend testing remains appropriate in this scenario: a browser search page requests ranked results from a local application.
+Improvement idea: Use measured evidence to refine frontend testing, rather than relying on guesswork.
+Team discussion: Explain how frontend testing supports the wider goal of Web Development and Browser Applications.
+Study takeaway: frontend testing works best when its purpose, limits, and evidence are understood.

@@ -1,0 +1,303 @@
+Original study notes: Robotics, Sensors, and Autonomous Systems
+Topic overview: Sense the environment, estimate state, plan motion, act, and evaluate feedback.
+
+Core idea: sensors measure selected properties such as distance, angle, or acceleration.
+Purpose: sensors helps teams understand noise, range, calibration, and blind spots.
+Context: In Robotics, Sensors, and Autonomous Systems, sensors is used while teams sense the environment, estimate state, plan motion, act, and evaluate feedback.
+Example context: a mobile robot navigates a laboratory while avoiding people and obstacles. This illustrates how sensors can help teams understand noise, range, calibration, and blind spots.
+Inputs: Before using sensors, identify sensor readings, actuator limits, a map, and task constraints.
+Evaluation: Review sensors using position error, task success, energy use, and safe operation.
+Risk review: A design involving sensors should be reviewed for this risk: sensor uncertainty or unexpected contact can cause unsafe motion.
+Safeguard: For sensors, teams can use conservative limits, emergency stops, and realistic environment tests.
+Design contract: State the responsibility of sensors before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for sensors.
+Correctness check: Compare the output of sensors with an independent expected result.
+Performance check: Measure sensors with realistic input sizes and record the environment.
+Capacity check: Estimate how sensors behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving sensors.
+Recovery plan: Decide how to restore a safe state after sensors encounters a failure.
+Integration note: Document how sensors exchanges information with neighboring components.
+Data quality: Confirm that records used by sensors are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near sensors.
+Privacy review: Collect only information needed for the purpose of sensors.
+Reliability review: Identify dependencies that could interrupt sensors and prepare alternatives.
+Maintenance note: Keep configuration and ownership for sensors visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger sensors failure.
+Documentation note: Record assumptions that affect how sensors should be interpreted.
+Trade-off: Compare the benefits of sensors with its operational cost and added complexity.
+Usability check: Explain the result of sensors in terms that its intended users can understand.
+Monitoring plan: Track position error, task success, energy use, and safe operation so changes in sensors are noticed before they become incidents.
+Review question: Ask whether sensors remains appropriate in this scenario: a mobile robot navigates a laboratory while avoiding people and obstacles.
+Improvement idea: Use measured evidence to refine sensors, rather than relying on guesswork.
+Team discussion: Explain how sensors supports the wider goal of Robotics, Sensors, and Autonomous Systems.
+Study takeaway: sensors works best when its purpose, limits, and evidence are understood.
+Core idea: actuators convert control signals into physical movement or force.
+Purpose: actuators helps teams respect power, speed, and mechanical limits.
+Context: In Robotics, Sensors, and Autonomous Systems, actuators is used while teams sense the environment, estimate state, plan motion, act, and evaluate feedback.
+Example context: a mobile robot navigates a laboratory while avoiding people and obstacles. This illustrates how actuators can help teams respect power, speed, and mechanical limits.
+Inputs: Before using actuators, identify sensor readings, actuator limits, a map, and task constraints.
+Evaluation: Review actuators using position error, task success, energy use, and safe operation.
+Risk review: A design involving actuators should be reviewed for this risk: sensor uncertainty or unexpected contact can cause unsafe motion.
+Safeguard: For actuators, teams can use conservative limits, emergency stops, and realistic environment tests.
+Design contract: State the responsibility of actuators before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for actuators.
+Correctness check: Compare the output of actuators with an independent expected result.
+Performance check: Measure actuators with realistic input sizes and record the environment.
+Capacity check: Estimate how actuators behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving actuators.
+Recovery plan: Decide how to restore a safe state after actuators encounters a failure.
+Integration note: Document how actuators exchanges information with neighboring components.
+Data quality: Confirm that records used by actuators are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near actuators.
+Privacy review: Collect only information needed for the purpose of actuators.
+Reliability review: Identify dependencies that could interrupt actuators and prepare alternatives.
+Maintenance note: Keep configuration and ownership for actuators visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger actuators failure.
+Documentation note: Record assumptions that affect how actuators should be interpreted.
+Trade-off: Compare the benefits of actuators with its operational cost and added complexity.
+Usability check: Explain the result of actuators in terms that its intended users can understand.
+Monitoring plan: Track position error, task success, energy use, and safe operation so changes in actuators are noticed before they become incidents.
+Review question: Ask whether actuators remains appropriate in this scenario: a mobile robot navigates a laboratory while avoiding people and obstacles.
+Improvement idea: Use measured evidence to refine actuators, rather than relying on guesswork.
+Team discussion: Explain how actuators supports the wider goal of Robotics, Sensors, and Autonomous Systems.
+Study takeaway: actuators works best when its purpose, limits, and evidence are understood.
+Core idea: kinematics relates robot geometry to position and movement.
+Purpose: kinematics helps teams plan feasible poses and trajectories.
+Context: In Robotics, Sensors, and Autonomous Systems, kinematics is used while teams sense the environment, estimate state, plan motion, act, and evaluate feedback.
+Example context: a mobile robot navigates a laboratory while avoiding people and obstacles. This illustrates how kinematics can help teams plan feasible poses and trajectories.
+Inputs: Before using kinematics, identify sensor readings, actuator limits, a map, and task constraints.
+Evaluation: Review kinematics using position error, task success, energy use, and safe operation.
+Risk review: A design involving kinematics should be reviewed for this risk: sensor uncertainty or unexpected contact can cause unsafe motion.
+Safeguard: For kinematics, teams can use conservative limits, emergency stops, and realistic environment tests.
+Design contract: State the responsibility of kinematics before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for kinematics.
+Correctness check: Compare the output of kinematics with an independent expected result.
+Performance check: Measure kinematics with realistic input sizes and record the environment.
+Capacity check: Estimate how kinematics behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving kinematics.
+Recovery plan: Decide how to restore a safe state after kinematics encounters a failure.
+Integration note: Document how kinematics exchanges information with neighboring components.
+Data quality: Confirm that records used by kinematics are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near kinematics.
+Privacy review: Collect only information needed for the purpose of kinematics.
+Reliability review: Identify dependencies that could interrupt kinematics and prepare alternatives.
+Maintenance note: Keep configuration and ownership for kinematics visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger kinematics failure.
+Documentation note: Record assumptions that affect how kinematics should be interpreted.
+Trade-off: Compare the benefits of kinematics with its operational cost and added complexity.
+Usability check: Explain the result of kinematics in terms that its intended users can understand.
+Monitoring plan: Track position error, task success, energy use, and safe operation so changes in kinematics are noticed before they become incidents.
+Review question: Ask whether kinematics remains appropriate in this scenario: a mobile robot navigates a laboratory while avoiding people and obstacles.
+Improvement idea: Use measured evidence to refine kinematics, rather than relying on guesswork.
+Team discussion: Explain how kinematics supports the wider goal of Robotics, Sensors, and Autonomous Systems.
+Study takeaway: kinematics works best when its purpose, limits, and evidence are understood.
+Core idea: localization estimates a robot's position from sensors and a map.
+Purpose: localization helps teams track uncertainty as the robot moves.
+Context: In Robotics, Sensors, and Autonomous Systems, localization is used while teams sense the environment, estimate state, plan motion, act, and evaluate feedback.
+Example context: a mobile robot navigates a laboratory while avoiding people and obstacles. This illustrates how localization can help teams track uncertainty as the robot moves.
+Inputs: Before using localization, identify sensor readings, actuator limits, a map, and task constraints.
+Evaluation: Review localization using position error, task success, energy use, and safe operation.
+Risk review: A design involving localization should be reviewed for this risk: sensor uncertainty or unexpected contact can cause unsafe motion.
+Safeguard: For localization, teams can use conservative limits, emergency stops, and realistic environment tests.
+Design contract: State the responsibility of localization before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for localization.
+Correctness check: Compare the output of localization with an independent expected result.
+Performance check: Measure localization with realistic input sizes and record the environment.
+Capacity check: Estimate how localization behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving localization.
+Recovery plan: Decide how to restore a safe state after localization encounters a failure.
+Integration note: Document how localization exchanges information with neighboring components.
+Data quality: Confirm that records used by localization are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near localization.
+Privacy review: Collect only information needed for the purpose of localization.
+Reliability review: Identify dependencies that could interrupt localization and prepare alternatives.
+Maintenance note: Keep configuration and ownership for localization visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger localization failure.
+Documentation note: Record assumptions that affect how localization should be interpreted.
+Trade-off: Compare the benefits of localization with its operational cost and added complexity.
+Usability check: Explain the result of localization in terms that its intended users can understand.
+Monitoring plan: Track position error, task success, energy use, and safe operation so changes in localization are noticed before they become incidents.
+Review question: Ask whether localization remains appropriate in this scenario: a mobile robot navigates a laboratory while avoiding people and obstacles.
+Improvement idea: Use measured evidence to refine localization, rather than relying on guesswork.
+Team discussion: Explain how localization supports the wider goal of Robotics, Sensors, and Autonomous Systems.
+Study takeaway: localization works best when its purpose, limits, and evidence are understood.
+Core idea: mapping builds or updates a representation of surrounding space.
+Purpose: mapping helps teams mark obstacles and areas of uncertainty.
+Context: In Robotics, Sensors, and Autonomous Systems, mapping is used while teams sense the environment, estimate state, plan motion, act, and evaluate feedback.
+Example context: a mobile robot navigates a laboratory while avoiding people and obstacles. This illustrates how mapping can help teams mark obstacles and areas of uncertainty.
+Inputs: Before using mapping, identify sensor readings, actuator limits, a map, and task constraints.
+Evaluation: Review mapping using position error, task success, energy use, and safe operation.
+Risk review: A design involving mapping should be reviewed for this risk: sensor uncertainty or unexpected contact can cause unsafe motion.
+Safeguard: For mapping, teams can use conservative limits, emergency stops, and realistic environment tests.
+Design contract: State the responsibility of mapping before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for mapping.
+Correctness check: Compare the output of mapping with an independent expected result.
+Performance check: Measure mapping with realistic input sizes and record the environment.
+Capacity check: Estimate how mapping behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving mapping.
+Recovery plan: Decide how to restore a safe state after mapping encounters a failure.
+Integration note: Document how mapping exchanges information with neighboring components.
+Data quality: Confirm that records used by mapping are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near mapping.
+Privacy review: Collect only information needed for the purpose of mapping.
+Reliability review: Identify dependencies that could interrupt mapping and prepare alternatives.
+Maintenance note: Keep configuration and ownership for mapping visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger mapping failure.
+Documentation note: Record assumptions that affect how mapping should be interpreted.
+Trade-off: Compare the benefits of mapping with its operational cost and added complexity.
+Usability check: Explain the result of mapping in terms that its intended users can understand.
+Monitoring plan: Track position error, task success, energy use, and safe operation so changes in mapping are noticed before they become incidents.
+Review question: Ask whether mapping remains appropriate in this scenario: a mobile robot navigates a laboratory while avoiding people and obstacles.
+Improvement idea: Use measured evidence to refine mapping, rather than relying on guesswork.
+Team discussion: Explain how mapping supports the wider goal of Robotics, Sensors, and Autonomous Systems.
+Study takeaway: mapping works best when its purpose, limits, and evidence are understood.
+Core idea: path planning selects a route that satisfies goals and constraints.
+Purpose: path planning helps teams balance distance, risk, and motion capability.
+Context: In Robotics, Sensors, and Autonomous Systems, path planning is used while teams sense the environment, estimate state, plan motion, act, and evaluate feedback.
+Example context: a mobile robot navigates a laboratory while avoiding people and obstacles. This illustrates how path planning can help teams balance distance, risk, and motion capability.
+Inputs: Before using path planning, identify sensor readings, actuator limits, a map, and task constraints.
+Evaluation: Review path planning using position error, task success, energy use, and safe operation.
+Risk review: A design involving path planning should be reviewed for this risk: sensor uncertainty or unexpected contact can cause unsafe motion.
+Safeguard: For path planning, teams can use conservative limits, emergency stops, and realistic environment tests.
+Design contract: State the responsibility of path planning before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for path planning.
+Correctness check: Compare the output of path planning with an independent expected result.
+Performance check: Measure path planning with realistic input sizes and record the environment.
+Capacity check: Estimate how path planning behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving path planning.
+Recovery plan: Decide how to restore a safe state after path planning encounters a failure.
+Integration note: Document how path planning exchanges information with neighboring components.
+Data quality: Confirm that records used by path planning are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near path planning.
+Privacy review: Collect only information needed for the purpose of path planning.
+Reliability review: Identify dependencies that could interrupt path planning and prepare alternatives.
+Maintenance note: Keep configuration and ownership for path planning visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger path planning failure.
+Documentation note: Record assumptions that affect how path planning should be interpreted.
+Trade-off: Compare the benefits of path planning with its operational cost and added complexity.
+Usability check: Explain the result of path planning in terms that its intended users can understand.
+Monitoring plan: Track position error, task success, energy use, and safe operation so changes in path planning are noticed before they become incidents.
+Review question: Ask whether path planning remains appropriate in this scenario: a mobile robot navigates a laboratory while avoiding people and obstacles.
+Improvement idea: Use measured evidence to refine path planning, rather than relying on guesswork.
+Team discussion: Explain how path planning supports the wider goal of Robotics, Sensors, and Autonomous Systems.
+Study takeaway: path planning works best when its purpose, limits, and evidence are understood.
+Core idea: feedback control adjusts actions using the difference between target and measured state.
+Purpose: feedback control helps teams reduce error while maintaining stability.
+Context: In Robotics, Sensors, and Autonomous Systems, feedback control is used while teams sense the environment, estimate state, plan motion, act, and evaluate feedback.
+Example context: a mobile robot navigates a laboratory while avoiding people and obstacles. This illustrates how feedback control can help teams reduce error while maintaining stability.
+Inputs: Before using feedback control, identify sensor readings, actuator limits, a map, and task constraints.
+Evaluation: Review feedback control using position error, task success, energy use, and safe operation.
+Risk review: A design involving feedback control should be reviewed for this risk: sensor uncertainty or unexpected contact can cause unsafe motion.
+Safeguard: For feedback control, teams can use conservative limits, emergency stops, and realistic environment tests.
+Design contract: State the responsibility of feedback control before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for feedback control.
+Correctness check: Compare the output of feedback control with an independent expected result.
+Performance check: Measure feedback control with realistic input sizes and record the environment.
+Capacity check: Estimate how feedback control behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving feedback control.
+Recovery plan: Decide how to restore a safe state after feedback control encounters a failure.
+Integration note: Document how feedback control exchanges information with neighboring components.
+Data quality: Confirm that records used by feedback control are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near feedback control.
+Privacy review: Collect only information needed for the purpose of feedback control.
+Reliability review: Identify dependencies that could interrupt feedback control and prepare alternatives.
+Maintenance note: Keep configuration and ownership for feedback control visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger feedback control failure.
+Documentation note: Record assumptions that affect how feedback control should be interpreted.
+Trade-off: Compare the benefits of feedback control with its operational cost and added complexity.
+Usability check: Explain the result of feedback control in terms that its intended users can understand.
+Monitoring plan: Track position error, task success, energy use, and safe operation so changes in feedback control are noticed before they become incidents.
+Review question: Ask whether feedback control remains appropriate in this scenario: a mobile robot navigates a laboratory while avoiding people and obstacles.
+Improvement idea: Use measured evidence to refine feedback control, rather than relying on guesswork.
+Team discussion: Explain how feedback control supports the wider goal of Robotics, Sensors, and Autonomous Systems.
+Study takeaway: feedback control works best when its purpose, limits, and evidence are understood.
+Core idea: sensor fusion combines readings from different sensing sources.
+Purpose: sensor fusion helps teams improve estimates when sensors fail differently.
+Context: In Robotics, Sensors, and Autonomous Systems, sensor fusion is used while teams sense the environment, estimate state, plan motion, act, and evaluate feedback.
+Example context: a mobile robot navigates a laboratory while avoiding people and obstacles. This illustrates how sensor fusion can help teams improve estimates when sensors fail differently.
+Inputs: Before using sensor fusion, identify sensor readings, actuator limits, a map, and task constraints.
+Evaluation: Review sensor fusion using position error, task success, energy use, and safe operation.
+Risk review: A design involving sensor fusion should be reviewed for this risk: sensor uncertainty or unexpected contact can cause unsafe motion.
+Safeguard: For sensor fusion, teams can use conservative limits, emergency stops, and realistic environment tests.
+Design contract: State the responsibility of sensor fusion before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for sensor fusion.
+Correctness check: Compare the output of sensor fusion with an independent expected result.
+Performance check: Measure sensor fusion with realistic input sizes and record the environment.
+Capacity check: Estimate how sensor fusion behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving sensor fusion.
+Recovery plan: Decide how to restore a safe state after sensor fusion encounters a failure.
+Integration note: Document how sensor fusion exchanges information with neighboring components.
+Data quality: Confirm that records used by sensor fusion are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near sensor fusion.
+Privacy review: Collect only information needed for the purpose of sensor fusion.
+Reliability review: Identify dependencies that could interrupt sensor fusion and prepare alternatives.
+Maintenance note: Keep configuration and ownership for sensor fusion visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger sensor fusion failure.
+Documentation note: Record assumptions that affect how sensor fusion should be interpreted.
+Trade-off: Compare the benefits of sensor fusion with its operational cost and added complexity.
+Usability check: Explain the result of sensor fusion in terms that its intended users can understand.
+Monitoring plan: Track position error, task success, energy use, and safe operation so changes in sensor fusion are noticed before they become incidents.
+Review question: Ask whether sensor fusion remains appropriate in this scenario: a mobile robot navigates a laboratory while avoiding people and obstacles.
+Improvement idea: Use measured evidence to refine sensor fusion, rather than relying on guesswork.
+Team discussion: Explain how sensor fusion supports the wider goal of Robotics, Sensors, and Autonomous Systems.
+Study takeaway: sensor fusion works best when its purpose, limits, and evidence are understood.
+Core idea: human-robot interaction coordinates robot behavior with people's expectations and actions.
+Purpose: human-robot interaction helps teams make intent and safe boundaries visible.
+Context: In Robotics, Sensors, and Autonomous Systems, human-robot interaction is used while teams sense the environment, estimate state, plan motion, act, and evaluate feedback.
+Example context: a mobile robot navigates a laboratory while avoiding people and obstacles. This illustrates how human-robot interaction can help teams make intent and safe boundaries visible.
+Inputs: Before using human-robot interaction, identify sensor readings, actuator limits, a map, and task constraints.
+Evaluation: Review human-robot interaction using position error, task success, energy use, and safe operation.
+Risk review: A design involving human-robot interaction should be reviewed for this risk: sensor uncertainty or unexpected contact can cause unsafe motion.
+Safeguard: For human-robot interaction, teams can use conservative limits, emergency stops, and realistic environment tests.
+Design contract: State the responsibility of human-robot interaction before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for human-robot interaction.
+Correctness check: Compare the output of human-robot interaction with an independent expected result.
+Performance check: Measure human-robot interaction with realistic input sizes and record the environment.
+Capacity check: Estimate how human-robot interaction behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving human-robot interaction.
+Recovery plan: Decide how to restore a safe state after human-robot interaction encounters a failure.
+Integration note: Document how human-robot interaction exchanges information with neighboring components.
+Data quality: Confirm that records used by human-robot interaction are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near human-robot interaction.
+Privacy review: Collect only information needed for the purpose of human-robot interaction.
+Reliability review: Identify dependencies that could interrupt human-robot interaction and prepare alternatives.
+Maintenance note: Keep configuration and ownership for human-robot interaction visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger human-robot interaction failure.
+Documentation note: Record assumptions that affect how human-robot interaction should be interpreted.
+Trade-off: Compare the benefits of human-robot interaction with its operational cost and added complexity.
+Usability check: Explain the result of human-robot interaction in terms that its intended users can understand.
+Monitoring plan: Track position error, task success, energy use, and safe operation so changes in human-robot interaction are noticed before they become incidents.
+Review question: Ask whether human-robot interaction remains appropriate in this scenario: a mobile robot navigates a laboratory while avoiding people and obstacles.
+Improvement idea: Use measured evidence to refine human-robot interaction, rather than relying on guesswork.
+Team discussion: Explain how human-robot interaction supports the wider goal of Robotics, Sensors, and Autonomous Systems.
+Study takeaway: human-robot interaction works best when its purpose, limits, and evidence are understood.
+Core idea: safety engineering identifies hazards and constrains risky system behavior.
+Purpose: safety engineering helps teams test emergency behavior before deployment.
+Context: In Robotics, Sensors, and Autonomous Systems, safety engineering is used while teams sense the environment, estimate state, plan motion, act, and evaluate feedback.
+Example context: a mobile robot navigates a laboratory while avoiding people and obstacles. This illustrates how safety engineering can help teams test emergency behavior before deployment.
+Inputs: Before using safety engineering, identify sensor readings, actuator limits, a map, and task constraints.
+Evaluation: Review safety engineering using position error, task success, energy use, and safe operation.
+Risk review: A design involving safety engineering should be reviewed for this risk: sensor uncertainty or unexpected contact can cause unsafe motion.
+Safeguard: For safety engineering, teams can use conservative limits, emergency stops, and realistic environment tests.
+Design contract: State the responsibility of safety engineering before implementation.
+Boundary test: Include unusual, empty, large, and incomplete cases for safety engineering.
+Correctness check: Compare the output of safety engineering with an independent expected result.
+Performance check: Measure safety engineering with realistic input sizes and record the environment.
+Capacity check: Estimate how safety engineering behaves as data volume and concurrent use increase.
+Failure signal: Define how an operator can recognize a problem involving safety engineering.
+Recovery plan: Decide how to restore a safe state after safety engineering encounters a failure.
+Integration note: Document how safety engineering exchanges information with neighboring components.
+Data quality: Confirm that records used by safety engineering are current, valid, and consistently represented.
+Security review: Limit access and protect sensitive information handled near safety engineering.
+Privacy review: Collect only information needed for the purpose of safety engineering.
+Reliability review: Identify dependencies that could interrupt safety engineering and prepare alternatives.
+Maintenance note: Keep configuration and ownership for safety engineering visible to future developers.
+Debugging technique: Reproduce a small case before investigating a larger safety engineering failure.
+Documentation note: Record assumptions that affect how safety engineering should be interpreted.
+Trade-off: Compare the benefits of safety engineering with its operational cost and added complexity.
+Usability check: Explain the result of safety engineering in terms that its intended users can understand.
+Monitoring plan: Track position error, task success, energy use, and safe operation so changes in safety engineering are noticed before they become incidents.
+Review question: Ask whether safety engineering remains appropriate in this scenario: a mobile robot navigates a laboratory while avoiding people and obstacles.
+Improvement idea: Use measured evidence to refine safety engineering, rather than relying on guesswork.
+Team discussion: Explain how safety engineering supports the wider goal of Robotics, Sensors, and Autonomous Systems.
+Study takeaway: safety engineering works best when its purpose, limits, and evidence are understood.
